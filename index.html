@@ -1,1871 +1,584 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mythreyan S — Aspiring Full-Stack Developer | DevOps &amp; Automation</title>
-  <meta name="description" content="Portfolio of Mythreyan S, final-year B.E. Computer Science student, Full-Stack Developer &amp; DevOps explorer. Building web platforms with Python, Django, React.js, Docker, and CI/CD pipelines.">
-  <meta name="keywords" content="Mythreyan S, Full-Stack Developer, DevOps, Docker, GitHub Actions, CI/CD, React.js, Django, Flask, FastAPI, Python, Web Developer Portfolio, Chennai, Vaniyambadi">
-  <meta name="author" content="Mythreyan S">
-  <meta name="theme-color" content="#070709" id="meta-theme-color">
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mythreyan26.github.io/Portfolio/">
-  <meta property="og:title" content="Mythreyan S — Aspiring Full-Stack Developer | DevOps &amp; Automation">
-  <meta property="og:description" content="Final-year B.E. Computer Science student focused on full-stack web development with Python, Django, JavaScript and React.js, exploring DevOps &amp; automation.">
-  <meta property="og:image" content="https://raw.githubusercontent.com/mythreyan26/mythreyan26/main/preview.png">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mythreyan S — Aspiring Full-Stack Developer | DevOps &amp; Automation">
-  <meta name="twitter:description" content="Final-year B.E. Computer Science student focused on full-stack web development with Python, Django, JavaScript and React.js, exploring DevOps &amp; automation.">
-
-  <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070709'/%3E%3Ccircle cx='32' cy='32' r='28' stroke='rgba(255,255,255,0.1)' stroke-width='2' fill='none'/%3E%3Cpath d='M18 46V18l14 18 14-18v28' fill='none' stroke='%2338bdf8' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='46' cy='46' r='3.5' fill='%2338bdf8'/%3E%3C/svg%3E" type="image/svg+xml">
-
-  <!-- Fonts: Inter & JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
-</head>
-<body class="loading">
-
-  <!-- Accessible Skip Link -->
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <!-- Premium Preloader -->
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader-content">
-      <div class="preloader-monogram">
-        <span class="preloader-text">MS</span>
-        <div class="preloader-ring"></div>
-      </div>
-      <div class="preloader-bar-wrap">
-        <div class="preloader-bar" id="preloader-bar"></div>
-      </div>
-      <div class="preloader-status" id="preloader-status">INITIALIZING SYSTEM</div>
-    </div>
-  </div>
-
-  <!-- SVG Icon Library -->
-  <svg width="0" height="0" style="position:absolute; display:none;" aria-hidden="true">
-    <symbol id="icon-github" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-    </symbol>
-    <symbol id="icon-linkedin" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-    </symbol>
-    <symbol id="icon-mail" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/>
-    </symbol>
-    <symbol id="icon-phone" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-    </symbol>
-    <symbol id="icon-map" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-      <circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
-    </symbol>
-    <symbol id="icon-download" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
-    </symbol>
-    <symbol id="icon-external" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
-    </symbol>
-    <symbol id="icon-sun" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-    </symbol>
-    <symbol id="icon-moon" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-    </symbol>
-    <symbol id="icon-check" viewBox="0 0 24 24">
-      <polyline points="20 6 9 17 4 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
-      <line x1="5" y1="12" x2="19" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-      <polyline points="12 5 19 12 12 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-copy" viewBox="0 0 24 24">
-      <rect x="9" y="9" width="13" height="13" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="1.8"/>
-    </symbol>
-    <symbol id="icon-docker" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.186.185.186zm0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.186.185.186zm-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.186.185.186zm-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.186.186.186zm5.893 2.715h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185zm-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.186v1.888c0 .102.083.185.185.185zm-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.185-.186H5.136a.186.186 0 00-.186.186v1.888c0 .102.084.185.186.185zm-2.928 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.185-.186H2.208a.186.186 0 00-.186.186v1.888c0 .102.084.185.186.185zM23.792 11.66c-.527-.406-1.558-.475-2.316-.24-.17-.745-.589-1.424-1.22-1.928l-.348-.28-.27.356c-.53.69-.738 1.583-.574 2.457-.457.25-1.155.45-1.933.45H1.356a.43.43 0 00-.43.43c.046 2.378.89 4.63 2.376 6.34 1.748 2.012 4.195 3.12 6.892 3.12 7.07 0 12.875-5.32 13.563-12.338.56-.217 1.05-.62 1.344-1.144l.245-.44-.554-.033z"/>
-    </symbol>
-  </svg>
-
-  <!-- Sticky Dynamic Navigation -->
-  <header class="navbar-wrapper" id="navbar">
-    <div class="navbar-container">
-      <a href="#hero" class="nav-brand" aria-label="Mythreyan S Portfolio Home">
-        <span class="brand-monogram">MS</span>
-        <span class="brand-name">Mythreyan<span class="brand-dot">.</span></span>
-      </a>
-
-      <!-- Desktop Navigation Links -->
-      <nav class="nav-links" id="desktop-nav" aria-label="Main Navigation">
-        <a href="#hero" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#capabilities" class="nav-link">Capabilities</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </nav>
-
-      <!-- Right Control Actions -->
-      <div class="nav-actions">
-        <!-- Theme Toggle -->
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle Dark/Light mode">
-          <svg class="theme-icon light-icon"><use href="#icon-sun"/></svg>
-          <svg class="theme-icon dark-icon"><use href="#icon-moon"/></svg>
-        </button>
-
-        <!-- Resume Modal Trigger -->
-        <button class="btn btn-outline btn-sm nav-resume-btn" id="open-resume-btn" aria-label="Preview Resume">
-          <span>Resume</span>
-          <svg class="icon-sm"><use href="#icon-external"/></svg>
-        </button>
-
-        <!-- Mobile Menu Hamburger -->
-        <button class="menu-burger" id="menu-burger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-          <span class="burger-bar"></span>
-          <span class="burger-bar"></span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile Drawer Menu -->
-  <div class="mobile-drawer" id="mobile-nav" aria-hidden="true">
-    <div class="mobile-drawer-backdrop" id="mobile-backdrop"></div>
-    <div class="mobile-drawer-panel">
-      <div class="mobile-drawer-header">
-        <span class="brand-monogram">MS</span>
-        <button class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close menu">&times;</button>
-      </div>
-      <nav class="mobile-nav-links">
-        <a href="#hero" class="mobile-link">Home</a>
-        <a href="#about" class="mobile-link">About</a>
-        <a href="#capabilities" class="mobile-link">Capabilities</a>
-        <a href="#projects" class="mobile-link">Featured Projects</a>
-        <a href="#experience" class="mobile-link">Experience</a>
-        <a href="#education" class="mobile-link">Education</a>
-        <a href="#certifications" class="mobile-link">Certifications</a>
-        <a href="#contact" class="mobile-link">Contact</a>
-      </nav>
-      <div class="mobile-drawer-footer">
-        <a href="assets/MYTHREYAN_S_ResumeNew.pdf" class="btn btn-primary btn-block" download="MYTHREYAN_S_ResumeNew.pdf">
-          <svg><use href="#icon-download"/></svg>
-          <span>Download Resume</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <main id="main-content">
-
-    <!-- 01 HERO SECTION -->
-    <section class="hero-section" id="hero">
-      <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
-      <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
-      <div class="hero-grid-pattern" aria-hidden="true"></div>
-
-      <div class="container hero-container">
-        <!-- Status Pill -->
-        <div class="hero-pill-badge hero-entrance-0">
-          <span class="status-indicator"></span>
-          <span class="status-text">Seeking Entry-Level Full-Stack, Python &amp; Software Developer Roles</span>
-        </div>
-
-        <!-- Hero Headline -->
-        <div class="hero-typography">
-          <h1 class="hero-title">
-            <span class="hero-name-eyebrow hero-entrance-1">MYTHREYAN S</span>
-            <span class="hero-main-title text-gradient hero-entrance-2">Aspiring Full-Stack Developer</span>
-          </h1>
-          <p class="hero-subtitle hero-entrance-3">
-            Exploring DevOps &amp; Automation · Final-year B.E. Computer Science student focused on full-stack web development with Python, Django, JavaScript and React.js.
-          </p>
-        </div>
-
-        <!-- Action CTAs -->
-        <div class="hero-cta-group hero-entrance-4">
-          <a href="#projects" class="btn btn-primary magnetic-btn hero-primary-cta">
-            <span>View Projects</span>
-            <svg class="icon-sm"><use href="#icon-arrow-right"/></svg>
-          </a>
-          <a href="assets/MYTHREYAN_S_ResumeNew.pdf" class="btn btn-secondary magnetic-btn" download="MYTHREYAN_S_ResumeNew.pdf">
-            <svg class="icon-sm"><use href="#icon-download"/></svg>
-            <span>Download Resume</span>
-          </a>
-          <button class="btn btn-ghost magnetic-btn" id="hero-preview-resume-btn" aria-label="Open Resume Preview">
-            <svg class="icon-sm"><use href="#icon-external"/></svg>
-            <span>Preview CV</span>
-          </button>
-        </div>
-
-        <!-- Social Proof Bar -->
-        <div class="hero-social-strip hero-entrance-5">
-          <div class="social-links">
-            <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer" class="social-item" aria-label="GitHub Profile">
-              <svg><use href="#icon-github"/></svg>
-              <span>github.com/mythreyan26</span>
-            </a>
-            <span class="social-separator">/</span>
-            <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer" class="social-item" aria-label="LinkedIn Profile">
-              <svg><use href="#icon-linkedin"/></svg>
-              <span>linkedin.com/in/mythreyan26</span>
-            </a>
-            <span class="social-separator">/</span>
-            <a href="mailto:mythreyan.vnb@gmail.com" class="social-item" aria-label="Email Mythreyan">
-              <svg><use href="#icon-mail"/></svg>
-              <span>mythreyan.vnb@gmail.com</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Interactive Hero Architecture Telemetry Console -->
-        <div class="hero-console hero-entrance-6" aria-label="Interactive Developer Telemetry">
-          <div class="console-header">
-            <div class="console-dots">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-amber"></span>
-              <span class="dot dot-green"></span>
-            </div>
-            <div class="console-title">mythreyan-s-runtime — zsh — 80x24</div>
-            <div class="console-badge">CORE STACK</div>
-          </div>
-          <div class="console-body">
-            <div class="console-line">
-              <span class="prompt-symbol">$</span>
-              <span class="cmd-text">curl -s https://api.mythreyan.dev/v1/engineer/status | jq .</span>
-            </div>
-            <div class="console-response">
-              <span class="json-bracket">{</span>
-              <div class="json-indent">
-                <span class="json-key">"engineer"</span>: <span class="json-string">"Mythreyan S"</span>,<br>
-                <span class="json-key">"education"</span>: <span class="json-string">"B.E. Computer Science &amp; Engineering (2023–2027)"</span>,<br>
-                <span class="json-key">"specialization"</span>: <span class="json-bracket">[</span><span class="json-string">"Full-Stack Web Development"</span>, <span class="json-string">"DevOps &amp; Automation"</span><span class="json-bracket">]</span>,<br>
-                <span class="json-key">"core_stack"</span>: <span class="json-bracket">{</span><br>
-                &nbsp;&nbsp;<span class="json-key">"backend"</span>: <span class="json-bracket">[</span><span class="json-string">"Django"</span>, <span class="json-string">"Flask"</span>, <span class="json-string">"FastAPI"</span>, <span class="json-string">"REST APIs"</span><span class="json-bracket">]</span>,<br>
-                &nbsp;&nbsp;<span class="json-key">"frontend"</span>: <span class="json-bracket">[</span><span class="json-string">"React.js"</span>, <span class="json-string">"Tailwind CSS"</span>, <span class="json-string">"Alpine.js"</span><span class="json-bracket">]</span>,<br>
-                &nbsp;&nbsp;<span class="json-key">"devops"</span>: <span class="json-bracket">[</span><span class="json-string">"Git"</span>, <span class="json-string">"GitHub Actions"</span>, <span class="json-string">"Docker"</span>, <span class="json-string">"Docker Hub"</span>, <span class="json-string">"CI/CD"</span><span class="json-bracket">]</span>,<br>
-                &nbsp;&nbsp;<span class="json-key">"databases"</span>: <span class="json-bracket">[</span><span class="json-string">"SQLite"</span>, <span class="json-string">"MySQL"</span>, <span class="json-string">"PostgreSQL"</span><span class="json-bracket">]</span><br>
-                <span class="json-bracket">}</span>,<br>
-                <span class="json-key">"featured_projects"</span>: <span class="json-bracket">[</span><span class="json-string">"ShopKart (E-Commerce &amp; Admin Suite)"</span>, <span class="json-string">"CI/CD Pipeline (Docker &amp; Actions)"</span>, <span class="json-string">"KIN (Autonomous AI Agent)"</span><span class="json-bracket">]</span>,<br>
-                <span class="json-key">"status"</span>: <span class="json-string text-emerald">"SEEKING_ENTRY_LEVEL_ROLES"</span>
-              </div>
-              <span class="json-bracket">}</span>
-            </div>
-            <div class="console-footer">
-              <span class="footer-item"><span class="ping-pulse"></span> VERIFIED ACADEMIC PROFILE</span>
-              <span class="footer-item">LOCATION: Vaniyambadi, Tamil Nadu, India</span>
-              <span class="footer-item">CGPA: 7.5 / 10</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 02 ABOUT SECTION -->
-    <section class="section-wrapper" id="about">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">01 / PHILOSOPHY &amp; BACKGROUND</span>
-          <h2 class="section-title">Engineered with Intent.</h2>
-          <p class="section-lead">A disciplined approach to building resilient full-stack web applications, automated DevOps pipelines, and polished user experiences.</p>
-        </div>
-
-        <div class="about-grid">
-          <!-- Story Block -->
-          <div class="about-narrative-card reveal">
-            <h3 class="card-headline">About Mythreyan</h3>
-            <p class="paragraph-lg">
-              I am a final-year <strong>B.E. Computer Science and Engineering</strong> student at <strong>P.S.V. College of Engineering and Technology</strong> (2023–2027) focused on full-stack web development with <strong>Python, Django, JavaScript, and React.js</strong>.
-            </p>
-            <p class="paragraph">
-              I built <strong>ShopKart</strong>, a complete full-stack e-commerce platform with a customer storefront, administrative management portal, and REST JSON API. Currently, I am actively developing <strong>DevOps and Automation</strong> as an additional specialization through a <strong>DevOps Internship at Elevate Labs</strong> and a hands-on CI/CD pipeline project leveraging <strong>Git, GitHub Actions, Docker, Docker Compose, and Docker Hub</strong>.
-            </p>
-            <p class="paragraph">
-              With hands-on experience spanning three distinct internships—<strong>DevOps</strong> at Elevate Labs, <strong>UI/UX Design</strong> at SkillSync, and <strong>Web Development</strong> at NSIC Technical Services Centre—I bridge system reliability, containerization, and backend architecture with user-centered frontend craftsmanship. I am actively seeking entry-level <strong>Full-Stack Developer, Python Developer, and Software Developer</strong> roles.
-            </p>
-
-            <div class="about-key-points">
-              <div class="key-point-item">
-                <div class="key-icon"><svg><use href="#icon-check"/></svg></div>
-                <div>
-                  <strong>Full-Stack Web Development</strong>
-                  <span>Python, Django, Flask, FastAPI, React.js, Tailwind CSS, Alpine.js, and REST APIs.</span>
-                </div>
-              </div>
-              <div class="key-point-item">
-                <div class="key-icon"><svg><use href="#icon-check"/></svg></div>
-                <div>
-                  <strong>DevOps &amp; Containerization</strong>
-                  <span>Automated CI/CD with GitHub Actions, Docker, Docker Compose, Docker Hub &amp; Pytest.</span>
-                </div>
-              </div>
-              <div class="key-point-item">
-                <div class="key-icon"><svg><use href="#icon-check"/></svg></div>
-                <div>
-                  <strong>UI/UX &amp; Autonomous AI</strong>
-                  <span>Figma user research &amp; wireframing, and Gemini API task planning agents.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Verified Factual Metrics -->
-          <div class="about-metrics-col">
-            <div class="metric-card reveal">
-              <span class="metric-value">7.5</span>
-              <span class="metric-label">Academic CGPA</span>
-              <span class="metric-sub">P.S.V. College of Engineering &amp; Technology</span>
-            </div>
-            <div class="metric-card reveal">
-              <span class="metric-value">3</span>
-              <span class="metric-label">Industry Internships</span>
-              <span class="metric-sub">DevOps (Elevate Labs), UI/UX (SkillSync), Web Dev (NSIC)</span>
-            </div>
-            <div class="metric-card reveal">
-              <span class="metric-value">3</span>
-              <span class="metric-label">Featured Projects</span>
-              <span class="metric-sub">ShopKart, CI/CD Pipeline &amp; KIN AI Agent</span>
-            </div>
-            <div class="metric-card reveal">
-              <span class="metric-value">2023–2027</span>
-              <span class="metric-label">Academic Batch</span>
-              <span class="metric-sub">Final-Year B.E. Computer Science</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 CAPABILITIES & SKILLS SECTION -->
-    <section class="section-wrapper" id="capabilities">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">02 / TECHNICAL CAPABILITIES</span>
-          <h2 class="section-title">The Engineering Toolkit.</h2>
-          <p class="section-lead">A comprehensive overview of programming languages, frontend/backend frameworks, databases, and DevOps tools from production builds.</p>
-        </div>
-
-        <!-- Capability Tabs / Filters -->
-        <div class="capability-tabs reveal" role="tablist" aria-label="Skill Categories">
-          <button class="capability-tab active" data-category="all" role="tab" aria-selected="true">All Technologies</button>
-          <button class="capability-tab" data-category="frontend" role="tab" aria-selected="false">Frontend</button>
-          <button class="capability-tab" data-category="backend" role="tab" aria-selected="false">Backend &amp; APIs</button>
-          <button class="capability-tab" data-category="devops" role="tab" aria-selected="false">DevOps &amp; Containerization</button>
-          <button class="capability-tab" data-category="database" role="tab" aria-selected="false">Databases</button>
-          <button class="capability-tab" data-category="tools" role="tab" aria-selected="false">Tools &amp; AI</button>
-        </div>
-
-        <!-- Capability Grid -->
-        <div class="capability-grid" id="capability-grid">
-
-          <!-- Card 1: Frontend -->
-          <div class="capability-card reveal" data-category="frontend">
-            <div class="card-top">
-              <div class="tech-icon-badge">FE</div>
-              <span class="tech-card-category">Frontend Architecture</span>
-            </div>
-            <h3 class="tech-card-title">Modern Client-Side Engineering</h3>
-            <p class="tech-card-desc">Building responsive, accessible, and high-performance digital interfaces with modern component architectures, reactive state, and utility styling.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">React.js</span>
-              <span class="tech-tag">Tailwind CSS</span>
-              <span class="tech-tag">Alpine.js</span>
-              <span class="tech-tag">Responsive Web Design</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
-            </div>
-            <div class="tech-card-footer">
-              <span class="highlight-label">Applied in:</span>
-              <span class="highlight-val">ShopKart Storefront, SkillSync UI, Web Dashboard</span>
-            </div>
-          </div>
-
-          <!-- Card 2: Backend -->
-          <div class="capability-card reveal" data-category="backend">
-            <div class="card-top">
-              <div class="tech-icon-badge">BE</div>
-              <span class="tech-card-category">Backend Systems</span>
-            </div>
-            <h3 class="tech-card-title">Scalable Web Frameworks &amp; REST APIs</h3>
-            <p class="tech-card-desc">Architecting robust RESTful API endpoints, server-side data workflows, administrative portals, and high-performance Python services.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Django</span>
-              <span class="tech-tag">Flask</span>
-              <span class="tech-tag">FastAPI</span>
-              <span class="tech-tag">REST APIs</span>
-              <span class="tech-tag">Gunicorn</span>
-            </div>
-            <div class="tech-card-footer">
-              <span class="highlight-label">Applied in:</span>
-              <span class="highlight-val">ShopKart Django Engine &amp; Admin, CI/CD Flask API, KIN Agent</span>
-            </div>
-          </div>
-
-          <!-- Card 3: DevOps (Developing Specialization) -->
-          <div class="capability-card reveal" data-category="devops">
-            <div class="card-top">
-              <div class="tech-icon-badge">OPS</div>
-              <span class="tech-card-category">DevOps &amp; Containerization (Developing Specialization)</span>
-            </div>
-            <h3 class="tech-card-title">Automated Pipelines &amp; Container Workflows</h3>
-            <p class="tech-card-desc">Implementing automated two-stage CI/CD pipelines, containerizing applications with Docker, managing multi-container setups with Docker Compose, and publishing images to Docker Hub.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">Git</span>
-              <span class="tech-tag">GitHub</span>
-              <span class="tech-tag">GitHub Actions</span>
-              <span class="tech-tag">Docker</span>
-              <span class="tech-tag">Docker Compose</span>
-              <span class="tech-tag">Docker Hub</span>
-              <span class="tech-tag">CI/CD Pipelines</span>
-              <span class="tech-tag">Linux CLI</span>
-            </div>
-            <div class="tech-card-footer">
-              <span class="highlight-label">Applied in:</span>
-              <span class="highlight-val">Elevate Labs Internship, CI/CD Automated Pipeline Project</span>
-            </div>
-          </div>
-
-          <!-- Card 4: Databases -->
-          <div class="capability-card reveal" data-category="database">
-            <div class="card-top">
-              <div class="tech-icon-badge">DB</div>
-              <span class="tech-card-category">Data Persistence</span>
-            </div>
-            <h3 class="tech-card-title">Relational Databases &amp; SQL Modeling</h3>
-            <p class="tech-card-desc">Designing normalized relational schemas, handling transactional integrity for payments and orders, and writing optimized SQL queries.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">SQLite</span>
-              <span class="tech-tag">MySQL</span>
-              <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">SQL</span>
-              <span class="tech-tag">ORM Mapping</span>
-              <span class="tech-tag">Schema Design</span>
-            </div>
-            <div class="tech-card-footer">
-              <span class="highlight-label">Applied in:</span>
-              <span class="highlight-val">ShopKart Relational DB, Order &amp; Inventory Management</span>
-            </div>
-          </div>
-
-          <!-- Card 5: Tools & AI -->
-          <div class="capability-card reveal" data-category="tools">
-            <div class="card-top">
-              <div class="tech-icon-badge">DEV</div>
-              <span class="tech-card-category">Developer Tools &amp; AI Systems</span>
-            </div>
-            <h3 class="tech-card-title">Engineering Tools &amp; Autonomous Agents</h3>
-            <p class="tech-card-desc">Streamlining full-stack engineering with modern developer tools, Figma wireframes &amp; prototypes, Postman API testing, and Google Gemini API integration.</p>
-            <div class="tech-tags">
-              <span class="tech-tag">VS Code</span>
-              <span class="tech-tag">Figma</span>
-              <span class="tech-tag">Postman</span>
-              <span class="tech-tag">Linux CLI</span>
-              <span class="tech-tag">Google Gemini API</span>
-              <span class="tech-tag">Pytest</span>
-            </div>
-            <div class="tech-card-footer">
-              <span class="highlight-label">Applied in:</span>
-              <span class="highlight-val">KIN Autonomous AI Agent, SkillSync Prototypes, API Test Suites</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 FEATURED PROJECTS (APPLE-STYLE STORYTELLING) -->
-    <section class="section-wrapper projects-section" id="projects">
-      <!-- Antigravity Subtle Ambient Canvas -->
-      <div id="antigravity-ambient-canvas" class="antigravity-ambient-layer" aria-hidden="true"></div>
-
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">03 / FEATURED PRODUCTIONS</span>
-          <h2 class="section-title">Engineered from the Ground Up.</h2>
-          <p class="section-lead">Deep-dive product storytelling into full-stack architecture, real-time event streaming, and autonomous AI systems.</p>
-        </div>
-
-        <!-- Project Quick Switcher -->
-        <div class="project-switcher-wrap reveal">
-          <div class="project-switcher" role="tablist" aria-label="Featured Projects Quick Switcher">
-            <button type="button" class="project-switch-btn active" data-target="project-shopkart" role="tab" aria-selected="true">
-              <span class="switch-idx">01</span>
-              <span class="switch-name">SHOPKART</span>
-              <span class="switch-tag">E-Commerce &amp; Admin Suite</span>
-            </button>
-            <button type="button" class="project-switch-btn" data-target="project-cicd" role="tab" aria-selected="false">
-              <span class="switch-idx">02</span>
-              <span class="switch-name">CI/CD PIPELINE</span>
-              <span class="switch-tag">Docker &amp; GitHub Actions</span>
-            </button>
-            <button type="button" class="project-switch-btn" data-target="project-kin" role="tab" aria-selected="false">
-              <span class="switch-idx">03</span>
-              <span class="switch-name">KIN</span>
-              <span class="switch-tag">Autonomous AI Agent</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- ======================================================== -->
-        <!-- PROJECT 1: SHOPKART (Cinematic E-Commerce Storytelling) -->
-        <!-- ======================================================== -->
-        <article class="project-showcase project-shopkart reveal" id="project-shopkart">
-          
-          <!-- Opening View -->
-          <div class="project-opening-block">
-            <div class="project-eyebrow-line">
-              <span class="badge-pill">FEATURED PROJECT 01</span>
-              <span class="project-cat-label">Full-Stack Web Architecture · Progressive Web App</span>
-            </div>
-            
-            <h3 class="project-display-title">ShopKart: Full-Stack E-Commerce Platform &amp; Admin Suite</h3>
-            <p class="project-display-tagline">Customer Storefront · Admin Portal · REST API</p>
-            <p class="project-display-desc">"Built a Django storefront with live search, cart, coupons, checkout, reviews and order tracking styled with Tailwind CSS and Alpine.js, an admin portal with sales analytics backed by a REST JSON API under /api/, and an installable PWA with service-worker caching and offline fallback."</p>
-
-            <!-- Subtle Tech Stack -->
-            <div class="project-tech-minimal">
-              <span class="tech-pill-subtle">Python</span>
-              <span class="tech-pill-subtle">Django</span>
-              <span class="tech-pill-subtle">JavaScript</span>
-              <span class="tech-pill-subtle">Tailwind CSS</span>
-              <span class="tech-pill-subtle">Alpine.js</span>
-              <span class="tech-pill-subtle">SQLite</span>
-              <span class="tech-pill-subtle">REST API</span>
-              <span class="tech-pill-subtle">PWA</span>
-            </div>
-
-            <!-- Direct Verified GitHub Link -->
-            <div class="project-action-row">
-              <a href="https://github.com/mythreyan26/ShopKart" target="_blank" rel="noopener noreferrer" class="btn btn-primary magnetic-btn">
-                <svg class="icon-sm"><use href="#icon-github"/></svg>
-                <span>View GitHub Repository</span>
-              </a>
-              <span class="project-repo-link">github.com/mythreyan26/ShopKart</span>
-            </div>
-          </div>
-
-          <!-- Continuous Scroll-Driven 5-Stage Story -->
-          <div class="project-story-flow">
-
-            <!-- STAGE 01: Storefront -->
-            <section class="story-chapter" id="shopkart-stage-1">
-              <div class="chapter-narrative">
-                <span class="chapter-number">01</span>
-                <h4 class="chapter-heading">Storefront</h4>
-                <p class="chapter-sub">"Responsive product browsing and shopping experience."</p>
-              </div>
-
-              <!-- Prominent Storefront Visual -->
-              <div class="chapter-visual-wrapper">
-                <div class="storefront-canvas-frame">
-                  <div class="canvas-header-bar">
-                    <div class="canvas-traffic-dots"><span></span><span></span><span></span></div>
-                    <div class="canvas-url-bar">https://shopkart.mythreyan.local/catalog</div>
-                    <div class="canvas-cart-status">
-                      <span>🛒 Cart:</span> <span id="cart-item-count" class="cart-num-pill">0 items</span>
-                    </div>
-                  </div>
-
-                  <div class="storefront-grid-presentation">
-                    <!-- Product 1 -->
-                    <div class="mockup-product-card" data-product-id="1">
-                      <div class="product-thumb thumb-1">
-                        <span class="stock-pill in-stock">8 units in stock</span>
-                      </div>
-                      <div class="product-info">
-                        <h5>Acoustic Studio ANC Pro</h5>
-                        <div class="price-row">
-                          <span class="price">$249.00</span>
-                          <button type="button" class="btn-mock-add">Add to Cart</button>
-                        </div>
-                      </div>
-                    </div>
-
-                    <!-- Product 2 -->
-                    <div class="mockup-product-card" data-product-id="2">
-                      <div class="product-thumb thumb-2">
-                        <span class="stock-pill limited-stock">Only 2 left!</span>
-                      </div>
-                      <div class="product-info">
-                        <h5>Mechanical Linear Keyboard</h5>
-                        <div class="price-row">
-                          <span class="price">$129.00</span>
-                          <button type="button" class="btn-mock-add">Add to Cart</button>
-                        </div>
-                      </div>
-                    </div>
-
-                    <!-- Product 3 -->
-                    <div class="mockup-product-card" data-product-id="3">
-                      <div class="product-thumb thumb-3">
-                        <span class="stock-pill in-stock">15 units in stock</span>
-                      </div>
-                      <div class="product-info">
-                        <h5>Ultra-Wide 4K IPS Display</h5>
-                        <div class="price-row">
-                          <span class="price">$599.00</span>
-                          <button type="button" class="btn-mock-add">Add to Cart</button>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="chapter-technical-notes">
-                <div class="tech-spec">
-                  <span class="spec-label">Storefront Architecture</span>
-                  <span class="spec-detail">Built with Django, Tailwind CSS, and Alpine.js. Features live search filtering, reactive cart sessions, coupon code redemptions, customer reviews, and end-to-end order tracking.</span>
-                </div>
-                <div class="tech-spec">
-                  <span class="spec-label">Progressive Web App (PWA)</span>
-                  <span class="spec-detail">Shipped as an installable PWA with service-worker background caching and an offline fallback page, enabling seamless shopping even in low-connectivity conditions.</span>
-                </div>
-              </div>
-            </section>
-
-            <!-- STAGE 02: Authentication & Role-Based Access -->
-            <section class="story-chapter" id="shopkart-stage-2">
-              <div class="chapter-narrative">
-                <span class="chapter-number">02</span>
-                <h4 class="chapter-heading">Authentication &amp; Role-Based Access</h4>
-                <p class="chapter-sub">"Architectural privilege separation between authenticated shoppers and store administrators."</p>
-              </div>
-
-              <!-- Interactive Distinction View: Customer vs Merchant -->
-              <div class="chapter-visual-wrapper">
-                <div class="rbac-interactive-container">
-                  <div class="rbac-switch-header">
-                    <span class="rbac-switch-label">Select Active Security Context:</span>
-                    <div class="rbac-toggle-group" role="tablist">
-                      <button type="button" class="rbac-toggle-btn active" id="btn-role-customer" role="tab" aria-selected="true">
-                        <span class="role-icon">👤</span> Customer Context
-                      </button>
-                      <button type="button" class="rbac-toggle-btn" id="btn-role-merchant" role="tab" aria-selected="false">
-                        <span class="role-icon">🛡️</span> Merchant / Admin Context
-                      </button>
-                    </div>
-                  </div>
-
-                  <!-- Customer Panel -->
-                  <div class="rbac-card-panel" id="panel-role-customer">
-                    <div class="panel-meta-bar">
-                      <span class="badge-role customer">Role: Authenticated Customer</span>
-                      <span class="panel-scope">Scope: Browse, cart sessions, personal orders, invoice retrieval</span>
-                    </div>
-                    <div class="role-capability-grid">
-                      <div class="cap-box">
-                        <svg class="icon-sm text-emerald"><use href="#icon-check"/></svg>
-                        <div>
-                          <h6>Real-Time Catalog Access</h6>
-                          <p>Inspect product inventories and active promotional pricing stream.</p>
-                        </div>
-                      </div>
-                      <div class="cap-box">
-                        <svg class="icon-sm text-emerald"><use href="#icon-check"/></svg>
-                        <div>
-                          <h6>Transactional Cart Holding</h6>
-                          <p>Hold item units during checkout with automatic session expiration.</p>
-                        </div>
-                      </div>
-                      <div class="cap-box">
-                        <svg class="icon-sm text-emerald"><use href="#icon-check"/></svg>
-                        <div>
-                          <h6>Order History &amp; Receipts</h6>
-                          <p>Access historical purchases and download verified invoice PDFs.</p>
-                        </div>
-                      </div>
-                      <div class="cap-box">
-                        <svg class="icon-sm text-emerald"><use href="#icon-check"/></svg>
-                        <div>
-                          <h6>Voluntary Cancellation</h6>
-                          <p>Cancel active checkout sessions with instantaneous inventory release.</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Merchant Panel -->
-                  <div class="rbac-card-panel hidden" id="panel-role-merchant">
-                    <div class="panel-meta-bar">
-                      <span class="badge-role admin">Role: Store Administrator / Merchant</span>
-                      <span class="panel-scope">Scope: Catalog mutations, SSE price broadcasts, order state control</span>
-                    </div>
-                    <div class="role-capability-grid">
-                      <div class="cap-box">
-                        <svg class="icon-sm text-cyan"><use href="#icon-check"/></svg>
-                        <div>
-                          <h6>Catalog CRUD Operations</h6>
-                          <p>Create new SKUs, update specifications, and modify stock thresholds.</p>
-                        </div>
-                      </div>
-                      <div class="cap-box">
-                        <svg class="icon-sm text-cyan"><use href="#icon-check"/></svg>
-                        <div>
-                          <h6>Live Price Broadcast Dispatcher</h6>
-                          <p>Push markdown adjustments broadcast immediately to all active SSE clients.</p>
-                        </div>
-                      </div>
-                      <div class="cap-box">
-                        <svg class="icon-sm text-cyan"><use href="#icon-check"/></svg>
-                        <div>
-                          <h6>Order State Transitions</h6>
-                          <p>Advance order records through verified states: Placed → Processing → Shipped.</p>
-                        </div>
-                      </div>
-                      <div class="cap-box">
-                        <svg class="icon-sm text-cyan"><use href="#icon-check"/></svg>
-                        <div>
-                          <h6>Restoration Audit Inspection</h6>
-                          <p>Review automatic inventory rollback events triggered by checkout timeouts.</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="chapter-technical-notes">
-                <div class="tech-spec">
-                  <span class="spec-label">Admin Management Portal</span>
-                  <span class="spec-detail">Dedicated administrative dashboard for real-time inventory adjustments, order fulfillment workflows, and comprehensive sales analytics metrics.</span>
-                </div>
-                <div class="tech-spec">
-                  <span class="spec-label">REST JSON API under /api/</span>
-                  <span class="spec-detail">Clean decoupled endpoints serving structured JSON responses for catalog querying, cart mutations, and admin dashboard reporting.</span>
-                </div>
-              </div>
-            </section>
-
-            <!-- STAGE 03: Real-Time SSE -->
-            <section class="story-chapter" id="shopkart-stage-3">
-              <div class="chapter-narrative">
-                <span class="chapter-number">03</span>
-                <h4 class="chapter-heading">Real-Time Inventory</h4>
-                <p class="chapter-sub">"Server-Sent Events keep inventory and pricing updates synchronized in real time."</p>
-              </div>
-
-              <!-- Truthful SSE Architecture Visualization: Server ↓ SSE Stream ↓ Client -->
-              <div class="chapter-visual-wrapper">
-                <div class="sse-architecture-layout">
-                  <div class="sse-flow-diagram">
-                    <div class="flow-box">
-                      <span class="flow-badge">BACKEND</span>
-                      <h6>Django Server</h6>
-                      <p>SSE generator yielding events on inventory/price mutations</p>
-                    </div>
-
-                    <div class="flow-stream-connector">
-                      <span class="stream-badge">text/event-stream</span>
-                      <div class="stream-line-active">
-                        <span class="stream-pulse-dot"></span>
-                      </div>
-                      <span class="stream-label">Unidirectional HTTP Stream</span>
-                    </div>
-
-                    <div class="flow-box active-glow">
-                      <span class="flow-badge active">EVENT SOURCE</span>
-                      <h6>SSE Channel</h6>
-                      <p>Persistent HTTP connection with automatic browser reconnect</p>
-                    </div>
-
-                    <div class="flow-stream-connector">
-                      <span class="stream-badge">EventSource API</span>
-                      <div class="stream-line-active">
-                        <span class="stream-pulse-dot delay"></span>
-                      </div>
-                      <span class="stream-label">Zero Polling Overhead</span>
-                    </div>
-
-                    <div class="flow-box">
-                      <span class="flow-badge">FRONTEND</span>
-                      <h6>React Client</h6>
-                      <p>Listens and updates catalog state instantly without page reloads</p>
-                    </div>
-                  </div>
-
-                  <!-- Live Stream Feed Simulation with Truthful Demonstration Label -->
-                  <div class="sse-console-box">
-                    <div class="sse-console-header">
-                      <div class="stream-status-pill">
-                        <span class="ping-pulse"></span>
-                        <span>STREAM ACTIVE: /api/v1/events/inventory-stream</span>
-                      </div>
-                      <button type="button" class="btn-demo-trigger" id="sse-simulate-btn">
-                        <span>Broadcast Simulated Event</span>
-                      </button>
-                    </div>
-
-                    <div class="sse-disclaimer-note">
-                      <span class="disc-icon">ℹ️</span>
-                      <span>Interactive Architecture Demonstration: Simulates client-side SSE packet reception to showcase real-time DOM reactivity.</span>
-                    </div>
-
-                    <div class="sse-event-log" id="sse-log-container">
-                      <div class="log-item"><span class="log-time">18:48:10</span> <span class="log-ev">EVENT [stock_update]</span>: Product #101 (Acoustic Studio ANC Pro) stock updated: 8 → 7 (Order #9042 checkout reserved).</div>
-                      <div class="log-item"><span class="log-time">18:48:25</span> <span class="log-ev">EVENT [price_tick]</span>: Flash discount applied to Product #201 (-10% off). Broadcast to 18 active listeners.</div>
-                      <div class="log-item highlight"><span class="log-time">18:48:42</span> <span class="log-ev">EVENT [auto_restore]</span>: Unpaid session #8821 expired. 1 unit restored to Product #102 automatically.</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="chapter-technical-notes">
-                <div class="tech-spec">
-                  <span class="spec-label">Why SSE over WebSockets</span>
-                  <span class="spec-detail">Unidirectional HTTP streaming uses standard HTTP/2 transport with built-in reconnect. Ideal for server-to-client notifications without duplex overhead.</span>
-                </div>
-                <div class="tech-spec">
-                  <span class="spec-label">Zero Polling Drift</span>
-                  <span class="spec-detail">Eliminates high-frequency client polling timers. Stock levels update within milliseconds of database signal triggers.</span>
-                </div>
-              </div>
-            </section>
-
-            <!-- STAGE 04: Checkout & Invoices -->
-            <section class="story-chapter" id="shopkart-stage-4">
-              <div class="chapter-narrative">
-                <span class="chapter-number">04</span>
-                <h4 class="chapter-heading">Checkout &amp; Invoices</h4>
-                <p class="chapter-sub">"Transactional order verification and instantaneous invoice record generation."</p>
-              </div>
-
-              <!-- Premium Checkout/Invoice UI Representation: Cart → Checkout → Invoice → Order -->
-              <div class="chapter-visual-wrapper">
-                <div class="checkout-lifecycle-container">
-                  <div class="lifecycle-steps-row">
-                    <div class="life-step completed">
-                      <span class="step-circle">01</span>
-                      <span class="step-label">Cart</span>
-                    </div>
-                    <div class="life-arrow">→</div>
-                    <div class="life-step completed">
-                      <span class="step-circle">02</span>
-                      <span class="step-label">Checkout</span>
-                    </div>
-                    <div class="life-arrow">→</div>
-                    <div class="life-step active">
-                      <span class="step-circle">03</span>
-                      <span class="step-label">Invoice</span>
-                    </div>
-                    <div class="life-arrow">→</div>
-                    <div class="life-step">
-                      <span class="step-circle">04</span>
-                      <span class="step-label">Order</span>
-                    </div>
-                  </div>
-
-                  <!-- Clean Invoice Document -->
-                  <div class="invoice-sheet">
-                    <div class="invoice-sheet-top">
-                      <div>
-                        <span class="inv-brand-mark">SHOPKART INVOICE</span>
-                        <div class="inv-serial">REF: INV-2026-0894 · PAID</div>
-                      </div>
-                      <div class="inv-stamp">
-                        <svg class="icon-xs text-emerald"><use href="#icon-check"/></svg>
-                        <span>TRANSACTION VERIFIED</span>
-                      </div>
-                    </div>
-
-                    <div class="invoice-table-grid">
-                      <div class="inv-head-row">
-                        <span>Item Description</span>
-                        <span>Quantity</span>
-                        <span>Unit Rate</span>
-                        <span class="text-right">Amount</span>
-                      </div>
-                      <div class="inv-item-row">
-                        <span>Acoustic Studio ANC Pro</span>
-                        <span>1</span>
-                        <span>$249.00</span>
-                        <span class="text-right">$249.00</span>
-                      </div>
-                      <div class="inv-item-row">
-                        <span>Express Courier Delivery</span>
-                        <span>1</span>
-                        <span>$15.00</span>
-                        <span class="text-right">$15.00</span>
-                      </div>
-                      <div class="inv-total-row">
-                        <span>Total Paid</span>
-                        <span></span>
-                        <span></span>
-                        <span class="text-right total-accent">$264.00</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="chapter-technical-notes">
-                <div class="tech-spec">
-                  <span class="spec-label">Transactional Integrity</span>
-                  <span class="spec-detail">Uses Django database transactions (`transaction.atomic`) to ensure orders, stock deductions, and invoice generation succeed or rollback as a unified unit.</span>
-                </div>
-                <div class="tech-spec">
-                  <span class="spec-label">Receipt Architecture</span>
-                  <span class="spec-detail">Order records store immutable snapshot pricing and customer shipping data for verifiable receipt and PDF generation.</span>
-                </div>
-              </div>
-            </section>
-
-            <!-- STAGE 05: Stock Restoration -->
-            <section class="story-chapter" id="shopkart-stage-5">
-              <div class="chapter-narrative">
-                <span class="chapter-number">05</span>
-                <h4 class="chapter-heading">Automated Stock Restoration</h4>
-                <p class="chapter-sub">"Resilient order lifecycle state machine that handles cancellations and timeouts by rolling back inventory immediately."</p>
-              </div>
-
-              <!-- State Transition: Order → Stock Reserved → Transaction Failure → Stock Restored -->
-              <div class="chapter-visual-wrapper">
-                <div class="rollback-state-container">
-                  <div class="state-pipeline-row">
-                    <div class="state-node">
-                      <div class="state-index">1</div>
-                      <h6>Order Initiated</h6>
-                      <p>Checkout session begins; stock held on reserve.</p>
-                      <span class="state-tag held">Stock Reserved (-1)</span>
-                    </div>
-
-                    <div class="state-connector">→</div>
-
-                    <div class="state-node">
-                      <div class="state-index">2</div>
-                      <h6>Active Hold</h6>
-                      <p>Session timer counts down during payment step.</p>
-                      <span class="state-tag active">Timer Running</span>
-                    </div>
-
-                    <div class="state-connector">→</div>
-
-                    <div class="state-node warn-node">
-                      <div class="state-index warn">3</div>
-                      <h6>Transaction Failure</h6>
-                      <p>Customer cancels session or payment times out.</p>
-                      <span class="state-tag warn">Session Expired</span>
-                    </div>
-
-                    <div class="state-connector">→</div>
-
-                    <div class="state-node success-node">
-                      <div class="state-index success">4</div>
-                      <h6>Stock Restored</h6>
-                      <p>Django signal triggers atomic stock increment.</p>
-                      <span class="state-tag success">Stock Restored (+1)</span>
-                    </div>
-                  </div>
-
-                  <!-- Interactive Demonstration Trigger -->
-                  <div class="restoration-test-row">
-                    <div class="test-expl">
-                      <strong>Interactive State Machine Test</strong>
-                      <span>Trigger an automatic rollback simulation to observe instant stock restoration.</span>
-                    </div>
-                    <button type="button" class="btn btn-secondary btn-sm" id="btn-test-rollback">
-                      <span>Simulate Cart Timeout</span>
-                    </button>
-                    <div class="restoration-live-state" id="rollback-status-text">
-                      <span class="live-dot"></span> State: In Sync (Catalog Stock Verified)
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="chapter-technical-notes">
-                <div class="tech-spec">
-                  <span class="spec-label">Resilience Mechanism</span>
-                  <span class="spec-detail">Signal-based inventory restitution prevents phantom inventory shortages caused by abandoned carts.</span>
-                </div>
-                <div class="tech-spec">
-                  <span class="spec-label">SSE Broadcaster Integration</span>
-                  <span class="spec-detail">When restitution completes, an SSE packet notifies all active browsing customers of the newly restored inventory unit.</span>
-                </div>
-              </div>
-            </section>
-
-          </div>
-        </article>
-
-        <!-- ======================================================== -->
-        <!-- PROJECT 2: CI/CD PIPELINE (GitHub Actions & Docker) -->
-        <!-- ======================================================== -->
-        <article class="project-showcase project-cicd reveal" id="project-cicd">
-          
-          <!-- Opening View -->
-          <div class="project-opening-block">
-            <div class="project-eyebrow-line">
-              <span class="badge-pill">FEATURED PROJECT 02</span>
-              <span class="project-cat-label">DevOps &amp; Containerization · Automated CI/CD</span>
-            </div>
-
-            <h3 class="project-display-title">CI/CD Pipeline with GitHub Actions &amp; Docker</h3>
-            <p class="project-display-tagline">Automated Testing, Hardened Containerization &amp; Continuous Deployment</p>
-            <p class="project-display-desc">"Built an automated two-stage GitHub Actions pipeline: a Pytest suite (24/24 passing) gates the Docker image build and its publish to Docker Hub. Developed a Flask REST API with health and info endpoints, plus an interactive web dashboard for health monitoring and API testing. Kept credentials in GitHub Actions secrets; the container runs as a non-root user with a Docker health check."</p>
-
-            <!-- Subtle Tech Stack -->
-            <div class="project-tech-minimal">
-              <span class="tech-pill-subtle">Python 3.12</span>
-              <span class="tech-pill-subtle">Flask</span>
-              <span class="tech-pill-subtle">Pytest</span>
-              <span class="tech-pill-subtle">Gunicorn</span>
-              <span class="tech-pill-subtle">Docker</span>
-              <span class="tech-pill-subtle">Docker Compose</span>
-              <span class="tech-pill-subtle">GitHub Actions</span>
-              <span class="tech-pill-subtle">Docker Hub</span>
-            </div>
-
-            <!-- Verified Links Row -->
-            <div class="project-action-row">
-              <a href="https://github.com/mythreyan26/devops-cicd-project" target="_blank" rel="noopener noreferrer" class="btn btn-primary magnetic-btn">
-                <svg class="icon-sm"><use href="#icon-github"/></svg>
-                <span>View on GitHub</span>
-              </a>
-              <a href="https://hub.docker.com/u/mythreyan26" target="_blank" rel="noopener noreferrer" class="btn btn-secondary magnetic-btn">
-                <svg class="icon-sm"><use href="#icon-docker"/></svg>
-                <span>Docker Hub Registry</span>
-              </a>
-              <span class="project-repo-link">github.com/mythreyan26/devops-cicd-project</span>
-            </div>
-          </div>
-
-          <!-- The Cinematic CI/CD Workflow -->
-          <div class="cicd-architecture-flow">
-            <div class="cicd-flow-header">
-              <span class="section-eyebrow">AUTOMATED DEVOPS PIPELINE</span>
-              <h4 class="cicd-pipeline-title">Two-Stage Gated Delivery Architecture</h4>
-              <p class="cicd-pipeline-sub">Every git push triggers an automated execution workflow. Zero code reaches production without passing the complete test suite and container security checks.</p>
-            </div>
-
-            <!-- Two-Stage Visual Track -->
-            <div class="cicd-pipeline-track">
-              <div class="pipeline-stages-container">
-                
-                <!-- Stage 1: Automated Testing -->
-                <div class="pipeline-stage-box stage-active" id="pipeline-stage-1">
-                  <div class="stage-top-meta">
-                    <span class="stage-badge">STAGE 01 · GATING</span>
-                    <span class="stage-status-indicator" id="stage-1-status">
-                      <span class="ping-pulse"></span> 24/24 PASSING
-                    </span>
-                  </div>
-                  <h5 class="stage-name">Pytest Automated Suite</h5>
-                  <p class="stage-desc">Runs isolated unit and integration test matrix on Python 3.12. Validates REST API routes, schemas, exception handling, and contract endpoints.</p>
-                  <div class="stage-spec-chips">
-                    <span class="stage-chip pass">✓ test_health_probe</span>
-                    <span class="stage-chip pass">✓ test_info_endpoint</span>
-                    <span class="stage-chip pass">✓ test_non_root_runtime</span>
-                    <span class="stage-chip pass">✓ test_docker_healthcheck</span>
-                  </div>
-                </div>
-
-                <!-- Connector Gate -->
-                <div class="pipeline-stage-connector">
-                  <div class="gate-pill">GATED BY 100% TESTS</div>
-                  <div class="connector-line" style="height:28px; width:2px; background:var(--border-medium); margin-block:6px;"></div>
-                  <svg class="icon-sm text-emerald"><use href="#icon-check"/></svg>
-                </div>
-
-                <!-- Stage 2: Docker Build & Publish -->
-                <div class="pipeline-stage-box stage-active" id="pipeline-stage-2">
-                  <div class="stage-top-meta">
-                    <span class="stage-badge build">STAGE 02 · PUBLISH</span>
-                    <span class="stage-status-indicator" id="stage-2-status">
-                      <span class="ping-pulse"></span> DOCKER HUB SYNC
-                    </span>
-                  </div>
-                  <h5 class="stage-name">Multi-Stage Docker &amp; Registry</h5>
-                  <p class="stage-desc">Builds minimal production image, provisions non-root application user, embeds native HEALTHCHECK directive, and pushes tagged release to Docker Hub.</p>
-                  <div class="stage-spec-chips">
-                    <span class="stage-chip">Docker 25+</span>
-                    <span class="stage-chip">Alpine Base</span>
-                    <span class="stage-chip">Non-Root User</span>
-                    <span class="stage-chip">Gunicorn WSGI</span>
-                    <span class="stage-chip">Docker Hub Publish</span>
-                  </div>
-                </div>
-
-              </div>
-
-              <!-- Interactive Controls & Live Probing Bar -->
-              <div class="pipeline-controls-bar">
-                <div class="pipeline-interactive-actions">
-                  <button type="button" class="btn btn-primary btn-sm" id="btn-run-pipeline">
-                    <span>Simulate Pipeline Run</span>
-                    <svg class="icon-sm"><use href="#icon-arrow-right"/></svg>
-                  </button>
-                  <div class="api-probe-group">
-                    <span class="chips-label">Probe Live Endpoints:</span>
-                    <button type="button" class="probe-btn active" data-endpoint="health">GET /api/health</button>
-                    <button type="button" class="probe-btn" data-endpoint="info">GET /api/info</button>
-                    <button type="button" class="probe-btn" data-endpoint="container">DOCKER STATUS</button>
-                  </div>
-                </div>
-                <div class="restoration-live-state" id="pipeline-telemetry-status">
-                  <span class="live-dot"></span> Pipeline Status: Gated &amp; Green
-                </div>
-              </div>
-
-              <!-- Live Output Terminal -->
-              <div class="agent-output-terminal">
-                <div class="terminal-bar">
-                  <div class="terminal-dots"><span></span><span></span><span></span></div>
-                  <span class="terminal-title" id="cicd-terminal-title">curl -s http://localhost:5000/api/health</span>
-                  <span class="terminal-latency" id="cicd-latency">HTTP/1.1 200 OK · 12ms</span>
-                </div>
-                <pre class="terminal-code"><code id="cicd-terminal-output">{
-  "status": "healthy",
-  "service": "flask-rest-api",
-  "timestamp": "2026-11-17T14:15:00Z",
-  "version": "1.0.0",
-  "python": "3.12",
-  "checks": {
-    "pytest_suite": "24/24 PASSING (100%)",
-    "container_security": "non-root user (appuser:10001)",
-    "docker_healthcheck": "PASSING",
-    "secrets_management": "GitHub Actions Secrets (zero leak)"
-  },
-  "deployment": {
-    "engine": "Gunicorn / Flask",
-    "registry": "Docker Hub (mythreyan26/flask-cicd-api:latest)",
-    "orchestration": "Docker Compose"
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mythreyan S – Full-Stack Developer (Python, Django, React) with DevOps</title>
+<meta name="description" content="Mythreyan S builds full-stack web apps with Python, Django and React.js and ships them with Docker and GitHub Actions. Final-year B.E. CSE student open to entry-level roles and internships.">
+<link rel="canonical" href="https://mythreyan26.github.io/Portfolio/">
+<meta name="theme-color" content="#1D2FD6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C0F1A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mythreyan S – Full-Stack Developer with DevOps">
+<meta property="og:description" content="Python, Django, React.js, Docker and GitHub Actions CI/CD. Live project: ShopKart.">
+<meta property="og:url" content="https://mythreyan26.github.io/Portfolio/">
+<meta property="og:image" content="https://mythreyan26.github.io/Portfolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mythreyan S — Full-Stack Developer & DevOps portfolio preview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mythreyan S – Full-Stack Developer with DevOps">
+<meta name="twitter:description" content="Python, Django, React.js, Docker and GitHub Actions CI/CD. Live project: ShopKart.">
+<meta name="twitter:image" content="https://mythreyan26.github.io/Portfolio/assets/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D2FD6'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' fill='%23FFD23F' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=optional">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=optional">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mythreyan S","url":"https://mythreyan26.github.io/Portfolio/","jobTitle":"Full-Stack Developer","email":"mailto:mythreyan.vnb@gmail.com","telephone":"+91 8524046750","address":{"@type":"PostalAddress","addressLocality":"Vaniyambadi","addressRegion":"Tamil Nadu","addressCountry":"IN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"P.S.V. College of Engineering and Technology"},"sameAs":["https://github.com/mythreyan26","https://linkedin.com/in/mythreyan26"]}</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --blue:#1D2FD6;
+  --blue-accent:#1D2FD6;
+  --ink:#0C0F1A;
+  --bg:#FFFFFF;
+  --surface:#FFFFFF;
+  --mute:#4D5568;
+  --line:#DCE0EA;
+  --soft:#F2F4FA;
+  --sun:#FFD23F;
+  --frame-border:#0C0F1A;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#0C0F1A;
+    --surface:#131828;
+    --ink:#F3F5FC;
+    --mute:#B8C2D9;
+    --line:#27304A;
+    --soft:#121726;
+    --blue-accent:#7C8DFF;
+    --frame-border:#2E3856;
   }
-}</code></pre>
-              </div>
-
-            </div>
-
-            <!-- Architecture Specifications -->
-            <div class="cicd-architecture-specs">
-              <div class="tech-spec">
-                <span class="spec-label">Automated Two-Stage Pipeline</span>
-                <span class="spec-detail">Automated GitHub Actions workflow gates the container build strictly on 24/24 passing Pytest tests. Any regression immediately halts the job and blocks image publication.</span>
-              </div>
-              <div class="tech-spec">
-                <span class="spec-label">Hardened Container Security</span>
-                <span class="spec-detail">Containers run strictly as an unprivileged non-root user. Sensitive tokens and Docker Hub credentials remain locked in encrypted GitHub Actions secrets.</span>
-              </div>
-              <div class="tech-spec">
-                <span class="spec-label">Health Monitoring Dashboard</span>
-                <span class="spec-detail">Couples a Flask REST API with dedicated /health and /info endpoints, Docker HEALTHCHECK directives, and an interactive web dashboard for real-time uptime monitoring.</span>
-              </div>
-            </div>
-
-          </div>
-        </article>
-
-        <!-- ======================================================== -->
-        <!-- PROJECT 3: KIN (Cinematic Autonomous AI Agent Showcase) -->
-        <!-- ======================================================== -->
-        <article class="project-showcase project-kin reveal" id="project-kin">
-          
-          <!-- Opening View -->
-          <div class="project-opening-block">
-            <div class="project-eyebrow-line">
-              <span class="badge-pill">FEATURED PROJECT 03</span>
-              <span class="project-cat-label">Autonomous AI Agent · Google Gemini API</span>
-            </div>
-
-            <h3 class="project-display-title">KIN: Autonomous AI Agent</h3>
-            <p class="project-display-tagline">Task Planning, Web Search &amp; Sandboxed Execution Agent</p>
-            <p class="project-display-desc">"Built an agent that plans tasks, searches the web, runs Python and manages files, with sandboxed file access, execution timeouts, an iteration cap and audit logging."</p>
-
-            <!-- Subtle Tech Stack -->
-            <div class="project-tech-minimal">
-              <span class="tech-pill-subtle">Python</span>
-              <span class="tech-pill-subtle">Google Gemini API</span>
-              <span class="tech-pill-subtle">Sandboxed Runner</span>
-              <span class="tech-pill-subtle">Web Search</span>
-              <span class="tech-pill-subtle">Audit Logging</span>
-              <span class="tech-pill-subtle">FastAPI</span>
-            </div>
-
-            <!-- Direct Verified GitHub Link -->
-            <div class="project-action-row">
-              <a href="https://github.com/mythreyan26/KIN" target="_blank" rel="noopener noreferrer" class="btn btn-primary magnetic-btn">
-                <svg class="icon-sm"><use href="#icon-github"/></svg>
-                <span>View GitHub Repository</span>
-              </a>
-              <span class="project-repo-link">github.com/mythreyan26/KIN</span>
-            </div>
-          </div>
-
-          <!-- The Cinematic AI Workflow -->
-          <div class="kin-architecture-flow">
-            
-            <div class="kin-flow-header">
-              <span class="section-eyebrow">DAG EXECUTION PIPELINE</span>
-              <h4 class="kin-pipeline-title">Autonomous Task Planning &amp; Sandboxed Execution</h4>
-              <p class="kin-pipeline-sub">Transforms unconstrained natural prompts into a verified multi-step plan, leveraging Google Gemini API, live web search, sandboxed Python code execution, and persistent audit logging.</p>
-              
-              <!-- Interactive Prompt Triggers -->
-              <div class="prompt-chips-wrap">
-                <span class="chips-label">Run interactive test scenario:</span>
-                <button type="button" class="prompt-chip active" data-prompt="research">"Search web &amp; summarize latest AI models"</button>
-                <button type="button" class="prompt-chip" data-prompt="python">"Execute sandboxed Python script for data stats"</button>
-                <button type="button" class="prompt-chip" data-prompt="timeout">"Simulate timeout guard &amp; iteration cap enforcement"</button>
-              </div>
-
-              <div class="custom-prompt-row">
-                <input type="text" id="custom-prompt-input" class="custom-prompt-field" placeholder="Or enter custom prompt, e.g. 'Plan multi-step task and analyze files with Gemini API'...">
-                <button type="button" id="custom-prompt-btn" class="btn btn-primary btn-sm">
-                  <span>Run Workflow</span>
-                  <svg class="icon-sm"><use href="#icon-arrow-right"/></svg>
-                </button>
-              </div>
-            </div>
-
-            <!-- Five Progressive Nodes: TASK PLANNING ↓ WEB SEARCH ↓ SANDBOXED RUNNER ↓ TIMEOUT GUARDS ↓ AUDIT LOGGING -->
-            <div class="workflow-dag" id="workflow-dag">
-              <!-- Node 1 -->
-              <div class="dag-node active" id="node-1">
-                <div class="node-indicator">01</div>
-                <div class="node-content">
-                  <span class="node-type">TASK PLANNER</span>
-                  <h5 class="node-title">GEMINI PLANNING</h5>
-                  <p class="node-desc">Google Gemini API decomposes prompt into structured execution steps.</p>
-                  <div class="node-data" id="dag-data-1">"Search &amp; summarize AI models..."</div>
-                </div>
-              </div>
-
-              <div class="dag-connector"><div class="connector-line"></div></div>
-
-              <!-- Node 2 -->
-              <div class="dag-node" id="node-2">
-                <div class="node-indicator">02</div>
-                <div class="node-content">
-                  <span class="node-type">RESEARCH ENGINE</span>
-                  <h5 class="node-title">WEB SEARCH</h5>
-                  <p class="node-desc">Retrieves real-time external sources and live web documentation.</p>
-                  <div class="node-data" id="dag-data-2">Source: Live Web Query</div>
-                </div>
-              </div>
-
-              <div class="dag-connector"><div class="connector-line"></div></div>
-
-              <!-- Node 3 -->
-              <div class="dag-node" id="node-3">
-                <div class="node-indicator">03</div>
-                <div class="node-content">
-                  <span class="node-type">CODE RUNNER</span>
-                  <h5 class="node-title">SANDBOXED PYTHON</h5>
-                  <p class="node-desc">Executes generated Python scripts with restricted file access.</p>
-                  <div class="node-data" id="dag-data-3">Env: Sandboxed Runner</div>
-                </div>
-              </div>
-
-              <div class="dag-connector"><div class="connector-line"></div></div>
-
-              <!-- Node 4 -->
-              <div class="dag-node" id="node-4">
-                <div class="node-indicator">04</div>
-                <div class="node-content">
-                  <span class="node-type">SAFETY CONTROLS</span>
-                  <h5 class="node-title">TIMEOUT &amp; CAPS</h5>
-                  <p class="node-desc">Guards resources with execution timeouts and strict iteration caps.</p>
-                  <div class="node-data" id="dag-data-4">Limit: 10 Iterations Max</div>
-                </div>
-              </div>
-
-              <div class="dag-connector"><div class="connector-line"></div></div>
-
-              <!-- Node 5 -->
-              <div class="dag-node" id="node-5">
-                <div class="node-indicator">05</div>
-                <div class="node-content">
-                  <span class="node-type">OBSERVABILITY</span>
-                  <h5 class="node-title">AUDIT LOGGING</h5>
-                  <p class="node-desc">Records verified step-by-step traces and structured JSON results.</p>
-                  <div class="node-data" id="dag-data-5">Log: Audit Trail Saved</div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Terminal Output Preview -->
-            <div class="agent-output-terminal">
-              <div class="terminal-bar">
-                <div class="terminal-dots"><span></span><span></span><span></span></div>
-                <span class="terminal-title">kin_gemini_agent.json</span>
-                <span class="terminal-latency" id="kin-latency">LATENCY: 220ms · STATUS: 200 OK</span>
-              </div>
-              <pre class="terminal-code"><code id="kin-json-output">{
-  "status": "success",
-  "workflow_id": "wf_gemini_kin_9021",
-  "agent": "KIN-Gemini-Autonomous-Core",
-  "model": "Google Gemini API",
-  "steps_executed": [
-    { "step": 1, "task": "Plan multi-step task", "tool": "Gemini-Planner", "status": "COMPLETED" },
-    { "step": 2, "task": "Search web for source data", "tool": "WebSearchTool", "status": "COMPLETED" },
-    { "step": 3, "task": "Execute sandboxed Python script", "tool": "SandboxedPythonRunner", "status": "COMPLETED" },
-    { "step": 4, "task": "Verify timeout & iteration caps", "tool": "ResourceGuard", "status": "PASSED" },
-    { "step": 5, "task": "Persist audit log & output", "tool": "AuditLogger", "status": "SAVED" }
-  ],
-  "result": {
-    "summary": "Task planned and executed with sandboxed safety constraints.",
-    "iterations_used": 3,
-    "max_iteration_cap": 10,
-    "timeout_seconds": 30,
-    "audit_log_path": "logs/audit_9021.jsonl"
-  },
-  "sandbox_violations": 0
-}</code></pre>
-            </div>
-
-            <!-- Architecture Specifications -->
-            <div class="kin-architecture-specs">
-              <div class="tech-spec">
-                <span class="spec-label">Google Gemini API &amp; Task Planning</span>
-                <span class="spec-detail">Uses Gemini API to autonomously break down complex natural language goals into ordered sub-tasks, dynamically selecting web search and file management tools.</span>
-              </div>
-              <div class="tech-spec">
-                <span class="spec-label">Sandboxed Python &amp; Resource Guards</span>
-                <span class="spec-detail">Runs generated Python routines inside a sandboxed environment with restricted filesystem access, strict execution timeouts, and an iteration cap to prevent runaway processes.</span>
-              </div>
-              <div class="tech-spec">
-                <span class="spec-label">Comprehensive Audit Logging</span>
-                <span class="spec-detail">Maintains persistent audit logs recording every planned step, external search query, code execution output, and file modification for verification.</span>
-              </div>
-            </div>
-
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- 05 INTERNSHIP EXPERIENCE SECTION -->
-    <section class="section-wrapper" id="experience">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">04 / PRACTICAL WORK</span>
-          <h2 class="section-title">Internship Experience.</h2>
-          <p class="section-lead">Industry contributions across DevOps &amp; automation pipelines, UI/UX interface design, and full-stack web engineering.</p>
-        </div>
-
-        <div class="timeline-wrapper">
-          <!-- Timeline Item 1: Elevate Labs (DevOps) -->
-          <div class="timeline-card reveal">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-content">
-              <div class="timeline-meta-bar">
-                <span class="timeline-period">Sep 28, 2026 | 45 days</span>
-                <span class="timeline-type">Remote Internship</span>
-              </div>
-              <h3 class="timeline-role">DevOps Intern</h3>
-              <h4 class="timeline-company">Elevate Labs</h4>
-
-              <p class="timeline-summary">
-                Gaining practical exposure to DevOps concepts and workflows, containerization, and automated deployment architectures.
-              </p>
-
-              <ul class="timeline-bullets">
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Gaining practical exposure to DevOps concepts and workflows, including CI/CD pipeline implementation using <strong>GitHub Actions</strong>.</span>
-                </li>
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Developing hands-on skills in <strong>Docker</strong> and containerization, exploring deployment automation and cloud infrastructure concepts.</span>
-                </li>
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Project deliverable: Implemented a CI/CD pipeline using GitHub Actions and Docker, with automated two-stage pipeline execution and <strong>Docker Hub</strong> image publishing.</span>
-                </li>
-              </ul>
-
-              <div class="timeline-skills">
-                <span class="skill-chip">GitHub Actions</span>
-                <span class="skill-chip">Docker</span>
-                <span class="skill-chip">CI/CD Pipelines</span>
-                <span class="skill-chip">Docker Hub</span>
-                <span class="skill-chip">Docker Compose</span>
-                <span class="skill-chip">Deployment Automation</span>
-                <span class="skill-chip">Git</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Timeline Item 2: SkillSync (UI/UX) -->
-          <div class="timeline-card reveal">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-content">
-              <div class="timeline-meta-bar">
-                <span class="timeline-period">December 2025 – January 2026</span>
-                <span class="timeline-type">Remote Internship</span>
-              </div>
-              <h3 class="timeline-role">UI/UX Design Intern</h3>
-              <h4 class="timeline-company">SkillSync</h4>
-
-              <p class="timeline-summary">
-                Executed UI/UX design projects, user research, wireframes, and prototypes for modern web applications.
-              </p>
-
-              <ul class="timeline-bullets">
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Executed UI/UX design projects during an internship at SkillSync.</span>
-                </li>
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Conducted user research to gather insights and inform design decisions.</span>
-                </li>
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Collaborated with designers to create wireframes and prototypes for web applications using <strong>Figma</strong>.</span>
-                </li>
-              </ul>
-
-              <div class="timeline-skills">
-                <span class="skill-chip">Figma</span>
-                <span class="skill-chip">User Research</span>
-                <span class="skill-chip">Wireframing</span>
-                <span class="skill-chip">Prototypes</span>
-                <span class="skill-chip">UI/UX Design</span>
-                <span class="skill-chip">Design Systems</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Timeline Item 3: NSIC Technical Services Centre (Web Dev) -->
-          <div class="timeline-card reveal">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-            </div>
-            <div class="timeline-content">
-              <div class="timeline-meta-bar">
-                <span class="timeline-period">March 2024</span>
-                <span class="timeline-type">Chennai, Tamil Nadu, India</span>
-              </div>
-              <h3 class="timeline-role">Web Development Intern</h3>
-              <h4 class="timeline-company">NSIC Technical Services Centre</h4>
-
-              <p class="timeline-summary">
-                Gained hands-on experience in web development during a one-week internship, developing responsive web applications and resolving technical issues.
-              </p>
-
-              <ul class="timeline-bullets">
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Gained hands-on experience in web development during a one-week internship at NSIC.</span>
-                </li>
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Developed responsive web applications using <strong>HTML, CSS, and JavaScript</strong> to enhance user experience.</span>
-                </li>
-                <li>
-                  <svg class="bullet-icon"><use href="#icon-check"/></svg>
-                  <span>Collaborated with team members to troubleshoot and resolve technical issues in web projects.</span>
-                </li>
-              </ul>
-
-              <div class="timeline-skills">
-                <span class="skill-chip">HTML5</span>
-                <span class="skill-chip">CSS3</span>
-                <span class="skill-chip">JavaScript</span>
-                <span class="skill-chip">Responsive Web Design</span>
-                <span class="skill-chip">Technical Troubleshooting</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 EDUCATION & CERTIFICATIONS -->
-    <section class="section-wrapper" id="education">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">05 / ACADEMIC &amp; CREDENTIALS</span>
-          <h2 class="section-title">Education &amp; Certifications.</h2>
-          <p class="section-lead">Verified academic foundation in Computer Science and industry certifications in full-stack and cloud AI.</p>
-        </div>
-
-        <div class="edu-certs-grid">
-          <!-- Column 1: Education -->
-          <div class="edu-column">
-            <h3 class="col-title reveal">Formal Education</h3>
-
-            <div class="credential-card reveal">
-              <div class="cred-year">2023 – 2027 (Final Year)</div>
-              <h4 class="cred-heading">B.E. in Computer Science &amp; Engineering</h4>
-              <p class="cred-institute">P.S.V. College of Engineering and Technology, Krishnagiri</p>
-              <div class="cred-score-pill">
-                <span class="score-label">Cumulative GPA:</span>
-                <span class="score-value">7.5 / 10</span>
-              </div>
-              <p class="cred-detail">
-                Key subjects: Data Structures &amp; Algorithms, Object-Oriented Programming (Java/Python), Database Management Systems (SQL), Operating Systems, Computer Networks, and Software Engineering.
-              </p>
-            </div>
-
-            <div class="credential-card reveal">
-              <div class="cred-year">Completed May 2023</div>
-              <h4 class="cred-heading">Higher Secondary Certificate (HSC)</h4>
-              <p class="cred-institute">Adarsh Matric Hr. Sec. School, Vaniyambadi</p>
-              <div class="cred-score-pill">
-                <span class="score-label">Final Score:</span>
-                <span class="score-value">70.5%</span>
-              </div>
-              <p class="cred-detail">
-                Strong focus on Mathematics, Physics, Chemistry, and Computer Science fundamentals.
-              </p>
-            </div>
-          </div>
-
-          <!-- Column 2: Certifications -->
-          <div class="certs-column" id="certifications">
-            <h3 class="col-title reveal">Professional Certifications</h3>
-
-            <div class="credential-card cert-card reveal">
-              <div class="cert-icon-strip">
-                <span class="cert-badge-type">DIPLOMA</span>
-              </div>
-              <h4 class="cred-heading">Full Stack Developer Diploma (HDFD)</h4>
-              <p class="cred-institute">CSC Computer Education</p>
-              <p class="cred-detail">
-                Comprehensive practical training covering full-stack web architectures, frontend UI development, database schema modeling, and backend web application programming.
-              </p>
-            </div>
-
-            <div class="credential-card cert-card reveal">
-              <div class="cert-icon-strip">
-                <span class="cert-badge-type cloud">ORACLE CLOUD</span>
-              </div>
-              <h4 class="cred-heading">Oracle Cloud Infrastructure 2025</h4>
-              <p class="cred-institute">AI Foundations Associate</p>
-              <p class="cred-detail">
-                Certified foundational knowledge in artificial intelligence paradigms, machine learning concepts, generative AI workflows, and Oracle Cloud AI infrastructure services.
-              </p>
-            </div>
-
-            <div class="credential-card cert-card reveal">
-              <div class="cert-icon-strip">
-                <span class="cert-badge-type hack">HACKATHON</span>
-              </div>
-              <h4 class="cred-heading">Data Analytics Hackathon</h4>
-              <p class="cred-institute">Adroit Technologies (Naan Mudhalvan)</p>
-              <p class="cred-detail">
-                Competitive data analysis, query modeling, problem-solving, and practical technical presentation under rapid turnaround conditions.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 07 DEVELOPER ACTIVITY & OPEN SOURCE -->
-    <section class="section-wrapper github-section" id="codebases">
-      <div class="container">
-        <div class="github-card reveal">
-          <div class="github-header">
-            <div>
-              <span class="section-eyebrow">06 / OPEN SOURCE &amp; CODEBASES</span>
-              <h3 class="gh-headline">Verified Repositories</h3>
-              <p class="gh-sub">Public, inspectable codebases demonstrating full-stack engineering, CI/CD automation pipelines, and autonomous AI systems.</p>
-            </div>
-            <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer" class="btn btn-outline magnetic-btn">
-              <svg class="icon-sm"><use href="#icon-github"/></svg>
-              <span>Explore @mythreyan26</span>
-            </a>
-          </div>
-
-          <!-- Verified Repositories Grid -->
-          <div class="repo-showcase-grid">
-            <div class="verified-repo-card">
-              <div class="repo-card-top">
-                <div class="repo-name-group">
-                  <svg class="repo-icon"><use href="#icon-github"/></svg>
-                  <a href="https://github.com/mythreyan26/ShopKart" target="_blank" rel="noopener noreferrer" class="repo-title">mythreyan26/ShopKart</a>
-                </div>
-                <span class="repo-badge">Public</span>
-              </div>
-              <p class="repo-desc">
-                Full-stack e-commerce platform &amp; admin suite with Django storefront, live search, cart, coupons, checkout, reviews, order tracking, REST API under /api/, and installable PWA.
-              </p>
-              <div class="repo-card-footer">
-                <span class="repo-lang"><span class="lang-dot python"></span> Python &amp; JavaScript</span>
-                <a href="https://github.com/mythreyan26/ShopKart" target="_blank" rel="noopener noreferrer" class="repo-link">
-                  <span>View Repository</span>
-                  <svg class="icon-sm"><use href="#icon-arrow-right"/></svg>
-                </a>
-              </div>
-            </div>
-
-            <div class="verified-repo-card">
-              <div class="repo-card-top">
-                <div class="repo-name-group">
-                  <svg class="repo-icon"><use href="#icon-github"/></svg>
-                  <a href="https://github.com/mythreyan26/devops-cicd-project" target="_blank" rel="noopener noreferrer" class="repo-title">mythreyan26/devops-cicd-project</a>
-                </div>
-                <span class="repo-badge">Public</span>
-              </div>
-              <p class="repo-desc">
-                Automated two-stage CI/CD pipeline with GitHub Actions &amp; Docker. Pytest suite (24/24 passing) gates Docker build and Docker Hub publish; Flask REST API with health probes and non-root execution.
-              </p>
-              <div class="repo-card-footer">
-                <span class="repo-lang"><span class="lang-dot docker"></span> Python &amp; Docker</span>
-                <a href="https://github.com/mythreyan26/devops-cicd-project" target="_blank" rel="noopener noreferrer" class="repo-link">
-                  <span>View Repository</span>
-                  <svg class="icon-sm"><use href="#icon-arrow-right"/></svg>
-                </a>
-              </div>
-            </div>
-
-            <div class="verified-repo-card">
-              <div class="repo-card-top">
-                <div class="repo-name-group">
-                  <svg class="repo-icon"><use href="#icon-github"/></svg>
-                  <a href="https://github.com/mythreyan26/KIN" target="_blank" rel="noopener noreferrer" class="repo-title">mythreyan26/KIN</a>
-                </div>
-                <span class="repo-badge">Public</span>
-              </div>
-              <p class="repo-desc">
-                Autonomous AI agent powered by Python and Google Gemini API. Plans tasks, performs live web search, executes sandboxed Python, enforces timeouts, iteration caps, and detailed audit logs.
-              </p>
-              <div class="repo-card-footer">
-                <span class="repo-lang"><span class="lang-dot python"></span> Python &amp; Gemini API</span>
-                <a href="https://github.com/mythreyan26/KIN" target="_blank" rel="noopener noreferrer" class="repo-link">
-                  <span>View Repository</span>
-                  <svg class="icon-sm"><use href="#icon-arrow-right"/></svg>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Technical Summary -->
-          <div class="github-stats-row">
-            <div class="gh-stat">
-              <span class="gh-num">Python · JS · SQL</span>
-              <span class="gh-label">Core Languages</span>
-            </div>
-            <div class="gh-stat">
-              <span class="gh-num">Full-Stack &amp; DevOps</span>
-              <span class="gh-label">Primary Focus</span>
-            </div>
-            <div class="gh-stat">
-              <span class="gh-num">3 Featured Projects</span>
-              <span class="gh-label">ShopKart, CI/CD &amp; KIN</span>
-            </div>
-            <div class="gh-stat">
-              <span class="gh-num">Tamil &amp; English</span>
-              <span class="gh-label">Language Proficiency</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 08 CONTACT CTA SECTION -->
-    <section class="section-wrapper contact-section" id="contact">
-      <div class="ambient-glow ambient-glow-contact" aria-hidden="true"></div>
-      <div class="container">
-        <div class="contact-card reveal">
-          <div class="contact-header">
-            <span class="section-eyebrow">07 / GET IN TOUCH</span>
-            <h2 class="contact-headline">Let's build something.</h2>
-            <p class="contact-lead">
-              Open to software development opportunities, internships, and interesting technical projects.
-            </p>
-          </div>
-
-          <div class="contact-grid">
-            <!-- Left Info Panel -->
-            <div class="contact-info-panel">
-              <div class="contact-channel">
-                <div class="channel-icon"><svg><use href="#icon-mail"/></svg></div>
-                <div class="channel-details">
-                  <span class="channel-label">Email</span>
-                  <a href="mailto:mythreyan.vnb@gmail.com" class="channel-link">mythreyan.vnb@gmail.com</a>
-                </div>
-                <button class="btn-copy" data-copy="mythreyan.vnb@gmail.com" title="Copy Email" aria-label="Copy Email address">
-                  <svg><use href="#icon-copy"/></svg>
-                </button>
-              </div>
-
-              <div class="contact-channel">
-                <div class="channel-icon"><svg><use href="#icon-phone"/></svg></div>
-                <div class="channel-details">
-                  <span class="channel-label">Phone</span>
-                  <a href="tel:+918524046750" class="channel-link">+91 8524046750</a>
-                </div>
-                <button class="btn-copy" data-copy="+918524046750" title="Copy Phone Number" aria-label="Copy Phone number">
-                  <svg><use href="#icon-copy"/></svg>
-                </button>
-              </div>
-
-              <div class="contact-channel">
-                <div class="channel-icon"><svg><use href="#icon-linkedin"/></svg></div>
-                <div class="channel-details">
-                  <span class="channel-label">LinkedIn</span>
-                  <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer" class="channel-link">linkedin.com/in/mythreyan26</a>
-                </div>
-              </div>
-
-              <div class="contact-channel">
-                <div class="channel-icon"><svg><use href="#icon-github"/></svg></div>
-                <div class="channel-details">
-                  <span class="channel-label">GitHub</span>
-                  <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer" class="channel-link">github.com/mythreyan26</a>
-                </div>
-              </div>
-
-              <div class="contact-channel">
-                <div class="channel-icon"><svg><use href="#icon-map"/></svg></div>
-                <div class="channel-details">
-                  <span class="channel-label">Location</span>
-                  <span class="channel-text">Vaniyambadi, Tamil Nadu, India</span>
-                </div>
-              </div>
-
-              <div class="contact-cta-buttons">
-                <a href="mailto:mythreyan.vnb@gmail.com" class="btn btn-primary btn-block magnetic-btn">
-                  <svg class="icon-sm"><use href="#icon-mail"/></svg>
-                  <span>Email Me Directly</span>
-                </a>
-                <a href="assets/MYTHREYAN_S_ResumeNew.pdf" class="btn btn-secondary btn-block magnetic-btn" download="MYTHREYAN_S_ResumeNew.pdf">
-                  <svg class="icon-sm"><use href="#icon-download"/></svg>
-                  <span>Download Resume PDF</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Right Message Composer Form -->
-            <div class="contact-form-panel">
-              <form class="quick-form" id="contact-form" novalidate>
-                <h4 class="form-title">Send a Quick Message</h4>
-                <p class="form-sub">Fills and triggers your preferred mail client with structured inquiry data.</p>
-
-                <div class="form-group">
-                  <label for="form-name" class="form-label">Your Name</label>
-                  <input type="text" id="form-name" name="name" class="form-input" placeholder="e.g. Alex Johnson" required autocomplete="name">
-                </div>
-
-                <div class="form-group">
-                  <label for="form-email" class="form-label">Your Email</label>
-                  <input type="email" id="form-email" name="email" class="form-input" placeholder="e.g. alex@company.com" required autocomplete="email">
-                </div>
-
-                <div class="form-group">
-                  <label for="form-subject" class="form-label">Inquiry Subject</label>
-                  <select id="form-subject" name="subject" class="form-select">
-                    <option value="Internship / Full-Time Software Opportunity">Software Engineering Opportunity</option>
-                    <option value="Technical Project Collaboration">Project Collaboration</option>
-                    <option value="General Technical Inquiry">General Inquiry</option>
-                  </select>
-                </div>
-
-                <div class="form-group">
-                  <label for="form-message" class="form-label">Message</label>
-                  <textarea id="form-message" name="message" rows="4" class="form-textarea" placeholder="Hello Mythreyan, we'd like to discuss..." required></textarea>
-                </div>
-
-                <button type="submit" class="btn btn-primary btn-block magnetic-btn">
-                  <span>Send Message via Email</span>
-                  <svg class="icon-sm"><use href="#icon-arrow-right"/></svg>
-                </button>
-                <p class="form-disclaimer" id="form-status" role="status">
-                  Generates an email addressed to <strong>mythreyan.vnb@gmail.com</strong>.
-                </p>
-              </form>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- 09 FOOTER -->
-  <footer class="site-footer">
-    <div class="container footer-container">
-      <div class="footer-left">
-        <span class="footer-brand">MYTHREYAN S</span>
-        <p class="footer-tagline">Aspiring Full-Stack Developer · Exploring DevOps &amp; Automation · Final-Year B.E. CSE 2027</p>
-        <p class="footer-copy">© 2026 Mythreyan S. Designed with Apple-inspired architectural precision.</p>
-      </div>
-
-      <div class="footer-nav">
-        <a href="#hero">Home</a>
-        <a href="#about">About</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </div>
-
-      <div class="footer-right">
-        <div class="footer-socials">
-          <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg><use href="#icon-github"/></svg></a>
-          <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg><use href="#icon-linkedin"/></svg></a>
-          <a href="mailto:mythreyan.vnb@gmail.com" aria-label="Email"><svg><use href="#icon-mail"/></svg></a>
-        </div>
-        <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
-          <span>Back to Top</span>
-          <svg class="icon-sm"><use href="#icon-arrow-right"/></svg>
-        </button>
-      </div>
-    </div>
-  </footer>
-
-  <!-- RESUME PREVIEW MODAL -->
-  <div class="resume-modal" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" aria-hidden="true">
-    <div class="modal-backdrop" id="resume-modal-backdrop"></div>
-    <div class="modal-container">
-      <div class="modal-header">
-        <div class="modal-title-wrap">
-          <h3 id="resume-modal-title">Mythreyan S — Curriculum Vitae</h3>
-          <span class="modal-badge">B.E. CSE · Full-Stack &amp; DevOps</span>
-        </div>
-        <div class="modal-controls">
-          <a href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" title="Open PDF in new tab">
-            <svg class="icon-sm"><use href="#icon-external"/></svg>
-            <span>Open in Tab</span>
-          </a>
-          <a href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf" class="btn btn-primary btn-sm" title="Download PDF file">
-            <svg class="icon-sm"><use href="#icon-download"/></svg>
-            <span>Download</span>
-          </a>
-          <button class="modal-close-btn" id="resume-modal-close" aria-label="Close modal">&times;</button>
-        </div>
-      </div>
-      <div class="modal-body">
-        <div class="pdf-mobile-banner">
-          <span>Mobile preview: View directly in new tab or download:</span>
-          <div class="pdf-mobile-actions">
-            <a href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open Fullscreen</a>
-            <a href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf" class="btn btn-secondary btn-sm">Download</a>
-          </div>
-        </div>
-        <iframe src="assets/MYTHREYAN_S_ResumeNew.pdf" class="resume-iframe" title="Mythreyan S Resume Preview"></iframe>
-      </div>
-    </div>
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:400 1.0625rem/1.62 var(--body);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{color:inherit}
+a:focus-visible,button:focus-visible{
+  outline:3px solid var(--blue-accent);
+  outline-offset:3px;
+  border-radius:6px;
+}
+header a:focus-visible,
+.hero a:focus-visible,
+.hero button:focus-visible,
+.contact a:focus-visible,
+.contact button:focus-visible,
+footer a:focus-visible{
+  outline-color:var(--sun);
+}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(.9rem,4vw,2rem)}
+.skip{
+  position:absolute;left:-9999px;top:.5rem;
+  background:var(--sun);color:#0C0F1A;font-weight:700;
+  padding:.6rem 1rem;border-radius:6px;z-index:80;text-decoration:none;
+}
+.skip:focus{left:.75rem}
+
+/* Sticky Navigation */
+header{position:sticky;top:0;z-index:50;background:var(--blue);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+header .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:.5rem;min-height:58px;padding-top:env(safe-area-inset-top);
+}
+.logo{font:800 1.05rem var(--head);text-decoration:none;white-space:nowrap;flex-shrink:0}
+nav{
+  display:flex;align-items:center;gap:.15rem;
+  overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  max-width:100%;
+}
+nav::-webkit-scrollbar{display:none}
+nav a{
+  display:inline-flex;align-items:center;min-height:40px;
+  padding:.35rem .72rem;border-radius:99px;text-decoration:none;
+  font-weight:600;font-size:.9375rem;white-space:nowrap;opacity:.9;
+  transition:background-color .18s var(--ease),opacity .18s var(--ease);
+}
+nav a:hover,nav a.on{background:rgba(255,255,255,.18);opacity:1}
+@media(max-width:660px){
+  .logo{display:none}
+  nav{width:100%;justify-content:space-between;gap:0}
+  nav a{padding:.35rem .34rem;font-size:clamp(.76rem,3vw,.9rem)}
+}
+
+/* Typography */
+h1,h2,h3{font-family:var(--head);margin:0;letter-spacing:-.025em;line-height:1.06}
+
+/* Hero */
+.hero{background:var(--blue);color:#fff;padding:clamp(2.5rem,6vw,4.75rem) 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:end}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+h1{font-size:clamp(2.85rem,9.5vw,6.75rem);font-weight:800;line-height:.94}
+.role{font:600 clamp(1.15rem,2.4vw,1.55rem)/1.3 var(--head);margin:1.3rem 0 .85rem;max-width:34ch}
+.hero p.intro{max-width:54ch;opacity:.94;margin:0 0 1.6rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:46px;padding:.72rem 1.35rem;border-radius:99px;
+  font:600 1rem var(--body);text-decoration:none;
+  border:2px solid currentColor;background:none;color:inherit;cursor:pointer;
+  transition:transform .18s var(--ease),filter .18s var(--ease),background-color .18s var(--ease);
+}
+.btn.p{background:var(--sun);border-color:var(--sun);color:#0C0F1A;font-weight:700}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn:active{transform:translateY(0)}
+.me{
+  width:min(280px,68vw);height:auto;aspect-ratio:4/5;object-fit:cover;
+  border-radius:18px 18px 0 0;display:block;align-self:end;
+  background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.22);border-bottom:0;
+}
+.strip{background:#0C0F1A;color:#fff;margin-top:clamp(2.25rem,5vw,3.5rem);border-top:1px solid rgba(255,255,255,.1)}
+.strip ul{list-style:none;margin:0;padding:1rem 0;display:flex;flex-wrap:wrap;gap:.55rem 2rem;font-weight:600;font-size:.97rem}
+.strip li{position:relative;padding-left:1.05rem}
+.strip li:before{content:"";position:absolute;left:0;top:.58em;width:.5rem;height:.5rem;border-radius:50%;background:var(--sun)}
+.strip a{text-decoration:underline;text-underline-offset:3px}
+
+/* Sections */
+section{padding:clamp(3rem,6.5vw,5.25rem) 0}
+h2{font-size:clamp(2rem,5vw,3.35rem);font-weight:800;margin-bottom:.85rem}
+.lead{font-size:1.15rem;color:var(--mute);max-width:62ch;margin:0 0 2.2rem}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.75rem,5vw,4.5rem)}
+@media(max-width:780px){.two{grid-template-columns:1fr}}
+.two p{margin:0 0 1rem}
+
+.skills{margin:0}
+.skills div{display:grid;grid-template-columns:7.2rem 1fr;gap:.8rem;padding:.85rem 0;border-bottom:1px solid var(--line)}
+.skills dt{font:700 1rem var(--head)}.skills dd{margin:0;color:var(--mute)}
+@media(max-width:520px){.skills div{grid-template-columns:1fr;gap:.15rem}}
+
+/* Projects */
+.work{background:var(--soft)}
+.case{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4.5vw,3.5rem);
+  align-items:center;padding:clamp(1.75rem,4.5vw,3rem) 0;border-top:2px solid var(--frame-border);
+}
+.case:nth-of-type(even) figure{order:2}
+@media(max-width:860px){.case{grid-template-columns:1fr}.case:nth-of-type(even) figure{order:0}}
+.case figure{
+  margin:0;border-radius:12px;overflow:hidden;border:2px solid var(--frame-border);
+  background:var(--surface);box-shadow:8px 8px 0 var(--blue);
+  transition:transform .22s var(--ease),box-shadow .22s var(--ease);
+}
+.case figure:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--blue)}
+.figbar{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  min-height:30px;padding:.25rem .75rem;background:#0C0F1A;color:#DCE0EA;
+  font-size:.78rem;font-weight:600;
+}
+.figdots{display:inline-flex;align-items:center;gap:6px}
+.figdots i{display:block;width:8px;height:8px;border-radius:50%;background:#FF6B5E}
+.figdots i:nth-child(2){background:var(--sun)}
+.figdots i:nth-child(3){background:#34D399}
+.shot-tabs{display:inline-flex;gap:.3rem}
+.shot-tab{
+  padding:.18rem .55rem;border-radius:99px;border:1px solid rgba(255,255,255,.22);
+  background:transparent;color:#DCE0EA;font:600 .75rem var(--body);cursor:pointer;
+}
+.shot-tab[aria-pressed="true"]{background:var(--sun);border-color:var(--sun);color:#0C0F1A}
+.case picture,.case img{width:100%;height:auto;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top center}
+
+.num{font:800 .92rem var(--head);color:var(--blue-accent);text-transform:uppercase;letter-spacing:.03em}
+.case h3{font-size:clamp(1.6rem,3.3vw,2.25rem);margin:.3rem 0 .75rem}
+.case p{margin:0 0 .8rem;max-width:54ch}
+.case ul{margin:.75rem 0 1.1rem;padding-left:1.15rem}
+.case li{margin:.35rem 0}
+.challenge{
+  margin:.9rem 0 1rem;padding:.7rem .95rem;
+  border-left:4px solid var(--blue-accent);background:var(--surface);
+  border-radius:0 8px 8px 0;font-size:.97rem;
+}
+.stack{color:var(--mute);font-size:.95rem;margin:0 0 1.1rem!important}
+.links{display:flex;flex-wrap:wrap;gap:.6rem}
+.links a{
+  display:inline-flex;align-items:center;min-height:42px;
+  font-weight:600;padding:.45rem 1.05rem;border-radius:99px;
+  border:2px solid var(--ink);text-decoration:none;font-size:.95rem;
+  transition:background-color .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease),transform .18s var(--ease);
+}
+.links a.p{background:var(--ink);color:var(--bg)}
+.links a:hover{background:var(--blue);border-color:var(--blue);color:#fff;transform:translateY(-1px)}
+
+/* Timeline & Education */
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:11.5rem 1fr;gap:1.5rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+@media(max-width:640px){.tl li{grid-template-columns:1fr;gap:.35rem}}
+.tl time{color:var(--mute);font-weight:600;font-size:.95rem}
+.tl h3{font-size:1.35rem}
+.tl .org{color:var(--blue-accent);font-weight:600;margin-top:.15rem}
+.tl p{margin:.5rem 0 0;max-width:60ch}
+.cert{list-style:none;margin:0;padding:0}
+.cert li{padding:1rem 0;border-top:1px solid var(--line)}
+.cert b{display:block;font:700 1.1rem var(--head)}
+.cert span{color:var(--mute)}
+
+/* Contact & Footer */
+.contact{background:var(--blue);color:#fff}
+.big{
+  display:inline-block;font:800 clamp(1.4rem,5.5vw,4rem)/1.12 var(--head);
+  letter-spacing:-.02em;text-decoration:none;border-bottom:4px solid var(--sun);
+  word-break:break-word;margin-bottom:1.6rem;
+}
+.contact .lead{color:#fff;opacity:.94}
+.info{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin:1.6rem 0 0;opacity:.94}
+.copy-msg{margin:.8rem 0 0;font-size:.95rem;min-height:1.4em;color:var(--sun);font-weight:600}
+footer{background:#0C0F1A;color:#fff;padding:1.35rem 0;font-size:.95rem;border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem}
+
+/* Motion (hero entrance + reduced-motion support) */
+.rise>*{animation:up .36s var(--ease) both}
+.rise>*:nth-child(2){animation-delay:.05s}
+.rise>*:nth-child(3){animation-delay:.1s}
+.rise>*:nth-child(4){animation-delay:.15s}
+@keyframes up{from{opacity:.96;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* Printable Resume Layout */
+@media print{
+  @page{margin:1.2cm}
+  body{background:#fff!important;color:#000!important;font-size:10.5pt;line-height:1.42}
+  header,.skip,.strip,.btns,.figbar,figure,.shot-tabs,footer,.copy-msg{display:none!important}
+  .hero,.work,.contact{background:#fff!important;color:#000!important;padding:0 0 12pt!important}
+  .hero .wrap{grid-template-columns:1fr!important}
+  h1{font-size:24pt!important;line-height:1.1!important}
+  h2{font-size:15pt!important;margin:12pt 0 6pt!important;border-bottom:1pt solid #000;padding-bottom:2pt}
+  h3{font-size:11.5pt!important}
+  section{padding:8pt 0!important}
+  .role,.lead,.mute,.stack,.tl time,.cert span,.tl .org,.num{color:#222!important}
+  .case{grid-template-columns:1fr!important;padding:6pt 0!important;border-top:1pt solid #ccc!important;break-inside:avoid}
+  .tl li,.cert li{padding:5pt 0!important;break-inside:avoid}
+  .links a{border:0!important;padding:0 8pt 0 0!important;color:#000!important;text-decoration:underline!important}
+  .links a:after{content:" (" attr(href) ")";font-size:9pt;color:#444}
+  .big{font-size:12pt!important;border-bottom:0!important;margin-bottom:4pt!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Mythreyan S</a>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
+</header>
 
-  <!-- Toast Notification Container -->
-  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="rise">
+        <h1>Mythreyan S</h1>
+        <p class="role">I build full-stack web apps and I’m learning to ship them with Docker and CI/CD.</p>
+        <p class="intro">Final-year Computer Science student working in Python, Django and React.js. I’m looking for a Full-Stack, Python or Software Developer role or internship, and I’m open to remote work.</p>
+        <div class="btns">
+          <a class="btn p" href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf">Download resume</a>
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn" href="#contact">Email me</a>
+        </div>
+      </div>
+      <img class="me" src="assets/me.jpg" alt="Portrait of Mythreyan S" width="300" height="375" decoding="async" hidden onload="this.hidden=false" onerror="this.remove()">
+    </div>
+    <div class="strip">
+      <div class="wrap">
+        <ul>
+          <li><a href="https://shopkart-t2mv.onrender.com/" target="_blank" rel="noopener noreferrer">ShopKart is live</a> (Render free tier; ~30–60s cold start)</li>
+          <li>24/24 Pytest tests gate every Docker Hub publish</li>
+          <li>Open to remote roles &amp; internships</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  <script src="script.js"></script>
-  <script type="module" src="assets/antigravity.bundle.js"></script>
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p class="lead">I like projects where things work end to end: a storefront that updates live, a build pipeline that stops broken code, and an agent constrained by explicit guardrails.</p>
+      <div class="two">
+        <div>
+          <p>I’m a final-year B.E. Computer Science and Engineering student at P.S.V. College of Engineering and Technology (2023–2027), CGPA 7.5/10, based in Vaniyambadi, Tamil Nadu. My primary focus is full-stack development with Python, Django, JavaScript, and React.js.</p>
+          <p>DevOps is a newly developing specialization for me. I built a two-stage GitHub Actions pipeline with Docker and Docker Hub, and I’m completing a 45-day remote DevOps internship at Elevate Labs.</p>
+          <p>Earlier internships in UI/UX design and front-end web development taught me to care about interface clarity alongside backend reliability.</p>
+        </div>
+        <dl class="skills" aria-label="Technical skills">
+          <div><dt>Backend</dt><dd>Python, Java, Django, Flask, FastAPI, REST APIs, Gunicorn</dd></div>
+          <div><dt>Frontend</dt><dd>React.js, JavaScript, Tailwind CSS, Alpine.js, HTML5, CSS3</dd></div>
+          <div><dt>DevOps</dt><dd>Git, GitHub Actions, Docker, Docker Compose, Docker Hub, CI/CD, Linux CLI</dd></div>
+          <div><dt>Databases</dt><dd>PostgreSQL (Neon), MySQL, SQLite, SQL</dd></div>
+          <div><dt>Tools &amp; AI</dt><dd>Pytest, Postman, Figma, VS Code, Google Gemini API</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="lead">Three projects with public code and real captures below. ShopKart is live on Render.</p>
+
+      <!-- Project 1: ShopKart -->
+      <article class="case">
+        <figure>
+          <div class="figbar">
+            <span class="figdots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="shot-tabs" role="group" aria-label="ShopKart screenshots">
+              <button type="button" class="shot-tab" data-shot-target="shopkart" data-shot-mode="storefront" aria-pressed="true">Storefront</button>
+              <button type="button" class="shot-tab" data-shot-target="shopkart" data-shot-mode="product" aria-pressed="false">Product page</button>
+            </div>
+          </div>
+          <picture data-shot-panel="shopkart-storefront">
+            <source srcset="assets/screenshots/shopkart.webp" type="image/webp">
+            <img src="assets/screenshots/shopkart.png" alt="Live ShopKart storefront showing fashion banner, category navigation, trending products, Live Sync indicator, and Gemini AI assistant button" width="1440" height="900" loading="lazy" decoding="async">
+          </picture>
+          <picture data-shot-panel="shopkart-product" hidden>
+            <source srcset="assets/screenshots/shopkart-product.webp" type="image/webp">
+            <img src="assets/screenshots/shopkart-product.png" alt="Live ShopKart product detail page showing product gallery, INR pricing, stock indicator, and Add to Cart / Buy Now actions" width="1440" height="900" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <div>
+          <span class="num">Full-stack web app</span>
+          <h3>ShopKart — E-Commerce Platform</h3>
+          <p>Full-featured Django 5.1+ storefront, isolated staff admin portal, REST JSON APIs under <code>/api/</code>, installable PWA, and a companion React Native (Expo) codebase.</p>
+          <ul>
+            <li>Customer flows: category/brand/price filtering, debounced search autocomplete, color variants with independent INR pricing, coupons, checkout, reviews, wishlist, 4-step order tracking, and printable HTML invoices.</li>
+            <li>Real-time Server-Sent Events stream (<code>/api/live-sync/stream/</code>) driven by Django model signals pushes product, stock, pricing, and order changes; Neon serverless PostgreSQL runs in production with local SQLite fallback.</li>
+            <li>Order and item cancellation adds stock back automatically (while demo checkout leaves catalogue stock untouched so visitors can test orders freely); installable PWA caches assets and serves an offline page.</li>
+          </ul>
+          <p class="challenge"><strong>Challenge and fix:</strong> After deploying ShopKart to Render, the live shop came up empty. Exported and loaded a clean 179-object catalogue fixture (<code>catalog_fixtures.json</code>) into Neon PostgreSQL so products and categories render cleanly without shipping demo user accounts.</p>
+          <p class="stack">Python 3.12, Django 5.1+, JavaScript, Tailwind CSS, Alpine.js, PostgreSQL (Neon), SQLite, WhiteNoise, React Native (Expo)</p>
+          <div class="links">
+            <a class="p" href="https://shopkart-t2mv.onrender.com/" target="_blank" rel="noopener noreferrer">Open live site</a>
+            <a href="https://github.com/mythreyan26/ShopKart" target="_blank" rel="noopener noreferrer">Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: CI/CD -->
+      <article class="case">
+        <figure>
+          <div class="figbar">
+            <span class="figdots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>GitHub Actions · CI/CD Run</span>
+          </div>
+          <picture>
+            <source srcset="assets/screenshots/cicd.webp" type="image/webp">
+            <img src="assets/screenshots/cicd.png" alt="Successful GitHub Actions workflow run for mythreyan26/devops-cicd-project showing Continuous Integration (Lint and Test) passing before Continuous Deployment (Docker Hub)" width="1440" height="900" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <div>
+          <span class="num">DevOps (Python &amp; Flask)</span>
+          <h3>CI/CD Pipeline with GitHub Actions &amp; Docker</h3>
+          <p>Two-stage automated pipeline built for an Elevate Labs DevOps internship project: Pytest tests gate building and publishing a Python Flask container image to Docker Hub.</p>
+          <ul>
+            <li>Stage 1 runs all 24 Pytest tests across unit math, API validation, health/info probes, and the monitoring dashboard on pushes and pull requests to <code>main</code> (with secrets isolated from PRs).</li>
+            <li>Stage 2 runs on <code>main</code> pushes only when tests pass, logging in via GitHub Actions secrets (<code>DOCKERHUB_USERNAME</code>, <code>DOCKERHUB_TOKEN</code>) to publish <code>:latest</code> and commit-SHA tags to <code>mythreyan26/devops-cicd-service</code>.</li>
+            <li>Flask 3.1 + Gunicorn app serves <code>/health</code>, <code>/api/v1/info</code>, <code>/api/v1/calculate</code>, and <code>/dashboard</code> inside a slim <code>python:3.12-slim</code> image running as non-root <code>appuser</code> (UID 1000) with a Docker <code>HEALTHCHECK</code> and Docker Compose.</li>
+          </ul>
+          <p class="challenge"><strong>Challenge and fix:</strong> Pytest initially failed importing the <code>app</code> module inside GitHub Actions CI runners; resolved by adding <code>pytest.ini</code> (<code>pythonpath = .</code>) and updating the workflow to invoke <code>python -m pytest -v</code>.</p>
+          <p class="stack">Python 3.12, Flask 3.1, Pytest (24 tests), Gunicorn, Docker, Docker Compose, GitHub Actions, Docker Hub</p>
+          <div class="links">
+            <a class="p" href="https://github.com/mythreyan26/devops-cicd-project" target="_blank" rel="noopener noreferrer">Source code</a>
+            <a href="https://hub.docker.com/u/mythreyan26" target="_blank" rel="noopener noreferrer">Docker Hub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: KIN -->
+      <article class="case">
+        <figure>
+          <div class="figbar">
+            <span class="figdots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>github.com/mythreyan26/KIN</span>
+          </div>
+          <picture>
+            <source srcset="assets/screenshots/kin.webp" type="image/webp">
+            <img src="assets/screenshots/kin.png" alt="KIN Autonomous AI Agent GitHub README documenting ReAct features, safety guardrails, and project layout" width="1440" height="900" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <div>
+          <span class="num">AI agent</span>
+          <h3>KIN — Autonomous AI Agent</h3>
+          <p>Python ReAct agent across a FastAPI SSE web cockpit (<code>server.py</code>), CLI runner (<code>agent.py</code>), and Streamlit UI (<code>app.py</code>) that plans tasks, searches the web, runs Python, and manages files.</p>
+          <ul>
+            <li>Uses Google Gemini APIs (via <code>google-genai</code>, with optional Groq client fallback) and DuckDuckGo search (<code>ddgs</code>) to research and verify calculations with Python scripts.</li>
+            <li>Enforces explicit guardrails verified in <code>test_tools.py</code>: <code>workspace/</code> path-traversal blocking, a 10-second subprocess execution timeout, a 15-iteration loop cap, and HTTP 429 exponential backoff.</li>
+            <li>Saves timestamped tool calls and observations to dated audit logs (<code>logs/run_YYYYMMDD.log</code>).</li>
+          </ul>
+          <p class="stack">Python, FastAPI, Google Gemini API, DuckDuckGo (ddgs), Streamlit, Pydantic</p>
+          <div class="links">
+            <a class="p" href="https://github.com/mythreyan26/KIN" target="_blank" rel="noopener noreferrer">Source code</a>
+            <a href="https://github.com/mythreyan26?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="tl">
+        <li>
+          <time>Sep 28, 2026<br>45 days, remote</time>
+          <div>
+            <h3>DevOps Intern</h3>
+            <div class="org">Elevate Labs</div>
+            <p>Practiced CI/CD automation with GitHub Actions, Docker containerization, Docker Compose, and Docker Hub registry publishing. Deliverable: a two-stage GitHub Actions + Docker CI/CD pipeline.</p>
+          </div>
+        </li>
+        <li>
+          <time>Dec 2025 to Jan 2026<br>Remote</time>
+          <div>
+            <h3>UI/UX Design Intern</h3>
+            <div class="org">SkillSync</div>
+            <p>Conducted user research and translated findings into wireframes and interactive prototypes for web applications in Figma.</p>
+          </div>
+        </li>
+        <li>
+          <time>Mar 2024<br>One week, Chennai</time>
+          <div>
+            <h3>Web Development Intern</h3>
+            <div class="org">NSIC Technical Services Centre</div>
+            <p>Built responsive web pages using semantic HTML, CSS, and JavaScript and helped debug front-end layout issues.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="education" style="padding-top:0">
+    <div class="wrap">
+      <h2>Education &amp; Certifications</h2>
+      <div class="two">
+        <ol class="tl">
+          <li style="grid-template-columns:1fr">
+            <div>
+              <time>2023 to 2027</time>
+              <h3>B.E. Computer Science and Engineering</h3>
+              <div class="org">P.S.V. College of Engineering and Technology</div>
+              <p>CGPA 7.5 of 10. Data structures, OOP, databases, operating systems, computer networks, and software engineering.</p>
+            </div>
+          </li>
+          <li style="grid-template-columns:1fr">
+            <div>
+              <time>Completed May 2023</time>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <div class="org">Adarsh Matric Hr. Sec. School, Vaniyambadi</div>
+              <p>70.5%.</p>
+            </div>
+          </li>
+        </ol>
+        <ul class="cert">
+          <li><b>Full Stack Developer Diploma</b><span>CSC Computer Education</span></li>
+          <li><b>Oracle Cloud Infrastructure 2025 AI Foundations Associate</b><span>Oracle</span></li>
+          <li><b>Data Analytics Hackathon</b><span>Adroit Technologies (Naan Mudhalvan)</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Let’s talk</h2>
+      <p class="lead">I’m open to entry-level roles and internships in full-stack, Python, and software development (remote OK). Email is the fastest way to reach me.</p>
+      <a class="big" href="mailto:mythreyan.vnb@gmail.com">mythreyan.vnb@gmail.com</a>
+      <div class="btns">
+        <button class="btn p" id="copy" type="button">Copy email</button>
+        <a class="btn" href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf">Resume</a>
+      </div>
+      <p id="copy-msg" class="copy-msg" aria-live="polite"></p>
+      <p class="info">
+        <span>Phone: <a href="tel:+918524046750">+91 85240 46750</a></span>
+        <span>Vaniyambadi, Tamil Nadu, India</span>
+        <span>Tamil and English</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Mythreyan S</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var copyBtn = document.getElementById('copy');
+  var copyMsg = document.getElementById('copy-msg');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      function show(btnText, statusText) {
+        copyBtn.textContent = btnText;
+        if (copyMsg) copyMsg.textContent = statusText;
+        window.setTimeout(function () {
+          copyBtn.textContent = 'Copy email';
+        }, 2200);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('mythreyan.vnb@gmail.com').then(
+          function () { show('Email copied', 'Copied mythreyan.vnb@gmail.com to clipboard.'); },
+          function () { show('Copy failed', 'Unable to copy automatically. Address: mythreyan.vnb@gmail.com'); }
+        );
+      } else {
+        show('Copy failed', 'Clipboard unavailable. Address: mythreyan.vnb@gmail.com');
+      }
+    });
+  }
+
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a'));
+  if ('IntersectionObserver' in window && navLinks.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle('on', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -52% 0px' });
+    navLinks.forEach(function (a) {
+      var target = document.querySelector(a.getAttribute('href'));
+      if (target) io.observe(target);
+    });
+  }
+
+  var shotTabs = Array.prototype.slice.call(document.querySelectorAll('[data-shot-target]'));
+  shotTabs.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.getAttribute('data-shot-target');
+      var mode = btn.getAttribute('data-shot-mode');
+      document.querySelectorAll('[data-shot-target="' + target + '"]').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b === btn));
+      });
+      document.querySelectorAll('[data-shot-panel^="' + target + '-"]').forEach(function (panel) {
+        panel.hidden = panel.getAttribute('data-shot-panel') !== target + '-' + mode;
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
