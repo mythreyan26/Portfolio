@@ -1,149 +1,475 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mythreyan S | Software Engineer | Full Stack Development | DevOps</title>
-<meta name="description" content="Mythreyan S is a Software Engineer focused on full-stack development and DevOps. He builds web apps with Python, Django and React and ships them with Docker and GitHub Actions. Open to entry-level roles and internships.">
+<title>Mythreyan S | Software Engineer | Full-Stack Development &amp; DevOps</title>
+<meta name="description" content="Mythreyan S is a final-year B.E. Computer Science student and aspiring Software Engineer building full-stack web apps with Python, Django, FastAPI and React.js, and shipping them with Docker and GitHub Actions.">
+<meta name="author" content="Mythreyan S">
 <link rel="canonical" href="https://mythreyan26.github.io/Portfolio/">
 <meta name="theme-color" content="#F8F9FC">
-<meta property="og:type" content="website"><meta property="og:title" content="Mythreyan S | Software Engineer | Full Stack Development | DevOps">
-<meta property="og:description" content="Python, Django, React, Docker and CI/CD. Live project: ShopKart.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mythreyan S | Software Engineer | Full-Stack Development &amp; DevOps">
+<meta property="og:description" content="Full-stack web apps in Python, Django and React.js shipped with Docker and GitHub Actions CI/CD. Explore ShopKart, CI/CD Pipeline and KIN.">
 <meta property="og:url" content="https://mythreyan26.github.io/Portfolio/">
+<meta property="og:image" content="https://mythreyan26.github.io/Portfolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mythreyan S — Software Engineer portfolio preview">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233347E0'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mythreyan S","url":"https://mythreyan26.github.io/Portfolio/","jobTitle":"Software Engineer","email":"mailto:mythreyan.vnb@gmail.com","sameAs":["https://github.com/mythreyan26","https://linkedin.com/in/mythreyan26"],"alumniOf":"P.S.V. College of Engineering and Technology"}</script>
+<meta name="twitter:title" content="Mythreyan S | Software Engineer | Full-Stack Development &amp; DevOps">
+<meta name="twitter:description" content="Python, Django, React.js, Docker and GitHub Actions CI/CD. Live project: ShopKart.">
+<meta name="twitter:image" content="https://mythreyan26.github.io/Portfolio/assets/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234F46E5'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<script>
+try {
+  var saved = localStorage.getItem('pf-theme');
+  var theme = saved === 'dark' || saved === 'light'
+    ? saved
+    : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.setAttribute('data-theme', theme);
+  var meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', theme === 'dark' ? '#0D1017' : '#F8F9FC');
+} catch (_) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mythreyan S",
+  "url": "https://mythreyan26.github.io/Portfolio/",
+  "jobTitle": "Software Engineer",
+  "email": "mailto:mythreyan.vnb@gmail.com",
+  "telephone": "+91 8524046750",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Vaniyambadi",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "sameAs": [
+    "https://github.com/mythreyan26",
+    "https://linkedin.com/in/mythreyan26"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "P.S.V. College of Engineering and Technology"
+  }
+}
+</script>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 <style>
-:root{--bg:#F8F9FC;--card:#FFFFFF;--line:#B7BFD98c;--ink:#121317;--mute:#45474D;--soft:#6A6A71;--a1:#121317;--a2:#45474D;--t1:#B7BFD926;--t2:#B7BFD94d;--head:"Google Sans Flex","Segoe UI",system-ui,sans-serif;--body:"Google Sans Flex","Segoe UI",system-ui,sans-serif}
+:root{
+  color-scheme:light;
+  --bg:#F8F9FC;
+  --card:#FFFFFF;
+  --surface-alt:#EEF1F7;
+  --chrome-bg:#E9EDF5;
+  --line:#D4DBE8;
+  --line-strong:#B8C2D6;
+  --ink:#1F2430;
+  --mute:#4B5565;
+  --soft:#5C667A;
+  --accent:#4F46E5;
+  --accent-hover:#4338CA;
+  --accent-link:#4F46E5;
+  --accent-ink:#FFFFFF;
+  --accent-soft:rgba(79,70,229,.1);
+  --accent-border:rgba(79,70,229,.28);
+  --ok:#15803D;
+  --err:#B91C1C;
+  --header-bg:rgba(248,249,252,.88);
+  --dock-bg:rgba(255,255,255,.92);
+  --shadow-sm:0 2px 10px rgba(31,36,48,.05);
+  --shadow-md:0 12px 28px -8px rgba(31,36,48,.14);
+  --head:"Google Sans Flex","Segoe UI",system-ui,-apple-system,sans-serif;
+  --body:"Google Sans Flex","Segoe UI",system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0D1017;
+  --card:#151A25;
+  --surface-alt:#1C2230;
+  --chrome-bg:#1E2536;
+  --line:#283044;
+  --line-strong:#38435E;
+  --ink:#E6EAF2;
+  --mute:#A7B1C6;
+  --soft:#8D97AE;
+  --accent:#4F46E5;
+  --accent-hover:#6366F1;
+  --accent-link:#A5B4FC;
+  --accent-ink:#FFFFFF;
+  --accent-soft:rgba(79,70,229,.22);
+  --accent-border:rgba(165,180,252,.35);
+  --ok:#22C55E;
+  --err:#F87171;
+  --header-bg:rgba(13,16,23,.88);
+  --dock-bg:rgba(21,26,37,.92);
+  --shadow-sm:0 2px 12px rgba(0,0,0,.35);
+  --shadow-md:0 14px 32px -10px rgba(0,0,0,.6);
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--body);-webkit-font-smoothing:antialiased;padding-bottom:96px}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:400 1rem/1.62 var(--body);
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:104px;
+  overflow-x:hidden;
+  transition:background-color .22s var(--ease),color .22s var(--ease);
+}
 a{color:inherit}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--a2);outline-offset:3px}
-svg.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.wrap{max-width:1040px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2rem)}
-section{padding:clamp(3.5rem,8vw,6rem) 0;scroll-margin-top:10px}
-h1,h2,h3{font-family:var(--head);margin:0;letter-spacing:-.02em;line-height:1.1}
-h2{font-size:clamp(2rem,5vw,3rem);font-weight:550;text-align:center;margin-bottom:.6rem}
-h1>span:not(.sw){color:var(--ink)}
-h2>span:not(.sw){color:var(--soft)}
-.sub{text-align:center;color:var(--mute);max-width:56ch;margin:0 auto 2.6rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:36px;padding:clamp(1.4rem,3vw,2rem);box-shadow:rgba(18,19,23,.04) 0 2px 8px}
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.3rem;border-radius:9999px;font:600 1rem var(--body);text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.btn.p{background:var(--a1);border-color:var(--a1);color:#fff}
-.btn{transition:background-color .15s,border-color .15s,color .15s,box-shadow .15s,transform .18s cubic-bezier(0.165,0.84,0.44,1)}
-.btn:hover{border-color:var(--a1);transform:translateY(-1px)}
-.btn:active{transform:none}
-.card{transition:border-color .2s,background-color .2s,box-shadow .2s}
-.card:hover{border-color:#B7BFD9;box-shadow:rgba(18,19,23,.06) 0 4px 16px}
-.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;text-align:center;position:relative;overflow:hidden;padding:4rem 0}
-.hero .wrap{position:relative;z-index:1;width:100%;min-width:0}
-.sw{display:inline-block;overflow:hidden;vertical-align:top;padding:.08em 0 .14em;margin:-.08em 0 -.14em}
-.sw>i{display:inline-block;font-style:normal;transform:translateY(108%);transition:transform .9s cubic-bezier(0.22,1,0.36,1);transition-delay:calc(var(--i)*55ms)}
-.go .sw>i,.on .sw>i{transform:none}
-.in>h1{animation:none}
-#pf{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-#pf{opacity:0;transition:opacity .8s ease}
-#pf.on{opacity:1}
-.photo{width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid var(--a1);margin:0 auto 1.4rem;display:block}
-h1{font-size:clamp(3rem,9vw,5rem);font-weight:450;line-height:1.02;letter-spacing:-.03em}
-.role{font:450 clamp(1.1rem,2.6vw,1.5rem) var(--head);color:var(--mute);margin:1rem 0 .3rem;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;row-gap:.2rem}
-.tag2{color:var(--a2);font-weight:600;margin:0 0 1rem}
-.role i{font-style:normal;color:var(--a1);margin:0 .55rem;opacity:.8}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:3px;
+  border-radius:8px;
+}
+.skip{
+  position:fixed;left:-9999px;top:1rem;z-index:100;
+  background:var(--accent);color:var(--accent-ink);
+  padding:.6rem 1rem;border-radius:9999px;font-weight:700;text-decoration:none;
+}
+.skip:focus{left:1rem}
+svg.i{width:1.12em;height:1.12em;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+section{padding:clamp(3.25rem,7.5vw,5.5rem) 0;scroll-margin-top:68px}
+h1,h2,h3{font-family:var(--head);margin:0;letter-spacing:-.025em;line-height:1.08}
+h2{font-size:clamp(1.95rem,4.8vw,2.85rem);font-weight:600;text-align:center;margin-bottom:.55rem}
+h1>span,h2>span:first-child{color:var(--ink)}
+h2>span{color:var(--soft)}
+.sub{text-align:center;color:var(--mute);max-width:56ch;margin:0 auto 2.5rem;font-size:1.03rem}
+.text-link{color:var(--accent-link);text-decoration:underline;text-underline-offset:3px;font-weight:600;transition:color .18s var(--ease)}
+.text-link:hover{color:var(--accent-hover)}
+
+/* Top Header */
+.topbar{
+  position:sticky;top:0;z-index:55;
+  background:var(--header-bg);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:60px;padding-top:env(safe-area-inset-top);
+}
+.brand{
+  display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;
+  font:700 .98rem var(--head);letter-spacing:-.01em;flex-shrink:0;
+}
+.brand:hover{color:var(--accent-link)}
+.brand-badge{
+  display:grid;place-items:center;width:32px;height:32px;border-radius:10px;
+  background:var(--ink);color:var(--bg);font-size:.82rem;font-weight:800;
+}
+.top-nav{display:none;align-items:center;gap:.2rem}
+.top-nav a{
+  padding:.42rem .78rem;border-radius:9999px;text-decoration:none;
+  font-size:.9rem;font-weight:600;color:var(--mute);
+  transition:background-color .16s,color .16s;
+}
+.top-nav a:hover{color:var(--accent-link)}
+.top-nav a.on{background:var(--accent-soft);color:var(--accent-link)}
+@media(min-width:820px){.top-nav{display:flex}}
+.top-actions{display:flex;align-items:center;gap:.5rem}
+.icon-btn{
+  display:grid;place-items:center;width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;
+  transition:border-color .18s,color .18s,transform .18s var(--ease);
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent-link);transform:translateY(-2px)}
+
+/* Cards & Buttons */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:24px;
+  padding:clamp(1.35rem,3vw,1.9rem);box-shadow:var(--shadow-sm);
+  transition:border-color .22s var(--ease),background-color .22s var(--ease),box-shadow .22s var(--ease),transform .22s var(--ease);
+}
+.card:hover{border-color:var(--line-strong)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  min-height:44px;padding:.65rem 1.25rem;border-radius:9999px;
+  font:600 .96rem var(--body);text-decoration:none;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;
+  transition:background-color .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease),box-shadow .18s var(--ease),transform .18s var(--ease);
+}
+.btn:hover{border-color:var(--accent);color:var(--accent-link);transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.p:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:var(--accent-ink);transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.btn:active{transform:translateY(-1px)}
+.btn.sm{min-height:38px;padding:.42rem .92rem;font-size:.88rem}
+
+/* Hero */
+.hero{
+  min-height:calc(100svh - 60px);
+  display:grid;grid-template-columns:minmax(0,1fr);place-items:center;
+  text-align:center;padding:3rem 0 4rem;
+}
+.hero .wrap{width:100%;min-width:0}
+.hero-fade{animation:heroIn .55s var(--ease) both}
+.hero-fade-sub{animation:heroIn .65s var(--ease) .1s both}
+@keyframes heroIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.avatar-wrap{margin:0 auto 1.25rem;width:clamp(92px,18vw,116px);height:clamp(92px,18vw,116px);position:relative}
+.avatar-fallback{
+  width:100%;height:100%;border-radius:50%;display:grid;place-items:center;
+  background:var(--surface-alt);border:3px solid var(--line-strong);
+  color:var(--ink);font:700 2rem var(--head);letter-spacing:-.03em;
+  box-shadow:var(--shadow-md);
+}
+.photo{
+  position:absolute;inset:0;width:100%;height:100%;border-radius:50%;
+  object-fit:cover;border:3px solid var(--line-strong);display:block;
+  box-shadow:var(--shadow-md);
+}
+h1{font-size:clamp(2.6rem,8vw,4.5rem);font-weight:600;line-height:1.03;letter-spacing:-.03em}
+.role{
+  font:500 clamp(1.06rem,2.4vw,1.42rem) var(--head);color:var(--mute);
+  margin:.9rem 0 .45rem;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;row-gap:.2rem;
+}
+.role i{font-style:normal;color:var(--soft);margin:0 .55rem;opacity:.85}
 .role span{white-space:nowrap}
-.chip{display:inline-block;margin:0 0 1.8rem;padding:.3rem .9rem;border-radius:9999px;border:1px solid var(--line);background:var(--card);font-size:.92rem;color:var(--mute)}
-.chip:before{content:"";display:inline-block;width:.5rem;height:.5rem;border-radius:50%;background:#121317;margin-right:.55rem}
+.tag2{color:var(--soft);font-weight:600;font-size:.96rem;margin:0 0 1.05rem}
+.chip{
+  display:inline-flex;align-items:center;gap:.55rem;margin:0 auto 1.65rem;max-width:100%;
+  padding:.36rem .95rem;border-radius:9999px;border:1px solid var(--line);
+  background:var(--card);font-size:.9rem;color:var(--mute);box-shadow:var(--shadow-sm);
+}
+.chip-dot{width:.52rem;height:.52rem;border-radius:50%;background:var(--ok);flex-shrink:0}
 .btns{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
-.soc{display:flex;gap:.8rem;justify-content:center;margin-top:1.6rem}
-.soc a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:1.15rem}
-.soc a:hover{border-color:var(--a1);color:var(--a1)}
-.scroll{position:absolute;bottom:110px;left:50%;transform:translateX(-50%);z-index:1;color:var(--mute);font-size:.85rem;display:grid;justify-items:center;gap:.4rem}
-.scroll b{width:22px;height:34px;border:2px solid var(--mute);border-radius:9999px;position:relative}
-.scroll b:after{content:"";position:absolute;left:50%;top:6px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--a1);animation:wheel 1.8s infinite}
-@keyframes wheel{50%{transform:translateY(8px);opacity:.3}}
-@media(max-height:620px){.scroll{display:none}}
-.in>*{animation:up .8s cubic-bezier(0.22,1,0.36,1) both}.in>*:nth-child(2){animation-delay:.08s}.in>*:nth-child(3){animation-delay:.16s}.in>*:nth-child(4){animation-delay:.24s}.in>*:nth-child(5){animation-delay:.32s}.in>*:nth-child(6){animation-delay:.4s}
-@keyframes up{from{opacity:0;transform:translateY(18px)}}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .3s ease-out,transform .5s cubic-bezier(0.22,1,0.36,1)}.rv.on{opacity:1;transform:none}
-.about{display:grid;grid-template-columns:2fr 1fr;gap:1.2rem}
+.soc{display:flex;gap:.75rem;justify-content:center;margin-top:1.4rem}
+.soc a{
+  display:grid;place-items:center;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  transition:border-color .18s var(--ease),color .18s var(--ease),transform .18s var(--ease),box-shadow .18s var(--ease);
+}
+.soc a:hover{border-color:var(--accent);color:var(--accent-link);transform:translateY(-4px);box-shadow:var(--shadow-md)}
+
+/* Scroll Reveal (staggered by 80ms per group item) */
+.rv{
+  opacity:0;
+  transform:translateY(18px);
+  transition:opacity .48s var(--ease),transform .48s var(--ease);
+  transition-delay:calc(var(--stagger,0) * 80ms);
+}
+.rv.on{opacity:1;transform:none}
+
+/* About */
+.about{display:grid;grid-template-columns:1.85fr 1fr;gap:1.25rem}
 @media(max-width:780px){.about{grid-template-columns:1fr}}
-.about h3,.side h3{font-size:1.25rem;color:var(--a1);margin-bottom:.8rem}
+.about h3,.side h3{font-size:1.2rem;color:var(--ink);margin-bottom:.75rem}
 .about p{margin:0 0 .9rem}
-.side a{display:flex;align-items:center;gap:.6rem;padding:.6rem .8rem;border-radius:9999px;text-decoration:none;background:var(--t1);margin-bottom:.5rem}
-.side a:hover{color:var(--a1)}
-.kv{margin-top:1rem;font-size:.95rem}.kv b{display:block;color:var(--a1);font-size:.85rem;margin-top:.6rem}
-.tl{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line);display:grid;gap:1.2rem}
+.about-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin-top:1.2rem;
+  padding-top:1.1rem;border-top:1px solid var(--line);
+}
+@media(max-width:480px){.about-stats{grid-template-columns:1fr}}
+.stat b{display:block;font:700 1.35rem var(--head);color:var(--ink)}
+.stat span{font-size:.86rem;color:var(--mute)}
+.side a{
+  display:flex;align-items:center;gap:.6rem;min-height:42px;
+  padding:.55rem .9rem;border-radius:9999px;text-decoration:none;
+  background:var(--surface-alt);color:var(--accent-link);margin-bottom:.5rem;font-weight:600;font-size:.94rem;
+  border:1px solid transparent;
+  transition:background-color .18s var(--ease),border-color .18s var(--ease),transform .18s var(--ease);
+}
+.side a:hover{background:var(--accent-soft);border-color:var(--accent-border);transform:translateY(-2px)}
+.kv{margin-top:1rem;font-size:.94rem;color:var(--mute)}
+.kv b{display:block;color:var(--ink);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;margin-top:.7rem}
+
+/* Experience Timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line);display:grid;gap:1.25rem}
 .tl>li{position:relative}
-.tl>li:before{content:"";position:absolute;left:calc(-1.6rem - 7px);top:1.6rem;width:12px;height:12px;border-radius:50%;background:var(--a1);box-shadow:0 0 0 4px var(--bg)}
+.tl>li:before{
+  content:"";position:absolute;left:calc(-1.6rem - 7px);top:1.55rem;
+  width:12px;height:12px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px var(--bg);
+}
 .top{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;align-items:flex-start}
-.top h3{font-size:1.25rem;color:var(--a1)}
-.meta{color:var(--mute);font-size:.92rem;text-align:right}
-.pill{display:inline-block;font-size:.78rem;font-weight:600;padding:.15rem .6rem;border-radius:9999px;background:var(--t2);margin-bottom:.3rem}
-.org{font:550 1.05rem var(--head);margin:.2rem 0 .5rem}
+.top h3{font-size:1.22rem;color:var(--ink)}
+.meta{color:var(--mute);font-size:.9rem;text-align:right}
+@media(max-width:560px){.meta{text-align:left}}
+.pill{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.18rem .65rem;
+  border-radius:9999px;background:var(--surface-alt);color:var(--mute);margin-bottom:.35rem;border:1px solid var(--line);
+}
+.org{font:600 1.02rem var(--head);color:var(--mute);margin:.2rem 0 .5rem}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0;padding:0;list-style:none}
-.chips li{font-size:.82rem;padding:.2rem .65rem;border-radius:9999px;background:var(--t2);color:var(--a1);border:1px solid #B7BFD9}
-.tabs{display:flex;gap:.3rem;padding:.3rem;background:var(--card);border:1px solid var(--line);border-radius:9999px;width:max-content;max-width:100%;overflow-x:auto;margin:0 auto 1.8rem}
-.tabs button{border:0;background:none;color:var(--mute);font:600 .95rem var(--body);padding:.5rem 1rem;border-radius:9999px;cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--t2);color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.2rem}
+.chips li{
+  font-size:.82rem;font-weight:600;padding:.22rem .68rem;border-radius:9999px;
+  background:var(--accent-soft);color:var(--accent-link);border:1px solid var(--accent-border);
+}
+
+/* Projects */
+.tabs{
+  display:flex;gap:.3rem;padding:.32rem;background:var(--card);border:1px solid var(--line);
+  border-radius:9999px;width:max-content;max-width:100%;overflow-x:auto;margin:0 auto 1.8rem;
+}
+.tabs button{
+  border:0;background:none;color:var(--mute);font:600 .92rem var(--body);
+  padding:.48rem 1rem;border-radius:9999px;cursor:pointer;white-space:nowrap;
+  transition:background-color .16s,color .16s;
+}
+.tabs button:hover{color:var(--accent-link)}
+.tabs button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.25rem}
 .pc{display:flex;flex-direction:column;padding:0;overflow:hidden}
 .pc[hidden]{display:none}
-.pc img{width:100%;height:240px;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--line);transition:transform .4s}
-.pc:hover>img{transform:scale(1.04)}
-.pb{padding:1.3rem;display:flex;flex-direction:column;flex:1;position:relative;background:var(--card)}
-dialog{width:min(920px,94vw);max-height:90svh;padding:0;border:1px solid var(--line);border-radius:36px;background:var(--card);color:var(--ink)}
-dialog::backdrop{background:#141824aa;backdrop-filter:blur(4px)}
-.dh{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
-.dh h3{font-size:1.15rem}
-.dg{display:grid;gap:1rem;padding:1.2rem}
-.dg img{width:100%;border-radius:36px;border:1px solid var(--line);display:block}
-.pb h3{font-size:1.3rem;margin-bottom:.5rem}
-.pb p{margin:0 0 .5rem;color:var(--mute);font-size:1rem}
-.pb ul.f{margin:.2rem 0 0;padding-left:1.1rem;color:var(--mute);font-size:.97rem}
+.pc:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--accent-border)}
+
+/* Pure CSS Browser Window Frame for 16:10 Screenshots */
+.browser-frame{
+  margin:1rem 1rem 0;
+  border:1px solid var(--line);
+  border-radius:14px;
+  overflow:hidden;
+  background:var(--surface-alt);
+  box-shadow:var(--shadow-sm);
+}
+.browser-bar{
+  display:flex;align-items:center;gap:.55rem;
+  height:28px;padding:0 .75rem;
+  background:var(--chrome-bg);
+  border-bottom:1px solid var(--line);
+}
+.browser-dots{
+  position:relative;display:inline-block;width:36px;height:10px;flex-shrink:0;
+}
+.browser-dots,.browser-dots::before,.browser-dots::after{
+  width:9px;height:9px;border-radius:50%;background:var(--line-strong);
+}
+.browser-dots{margin-right:26px}
+.browser-dots::before{content:"";position:absolute;left:13px;top:0}
+.browser-dots::after{content:"";position:absolute;left:26px;top:0}
+.browser-title{
+  font-size:.75rem;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.browser-frame picture,.browser-frame img{
+  width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center;display:block;
+}
+.pipeline-slot{
+  margin-top:.65rem;padding:.55rem .8rem;border-radius:10px;
+  border:1px dashed var(--line-strong);background:var(--surface-alt);
+  font-size:.82rem;color:var(--mute);
+}
+.pipeline-slot strong{color:var(--ink)}
+
+.pb{padding:1.25rem 1.35rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.pb h3{font-size:1.28rem;margin-bottom:.45rem}
+.pb p{margin:0 0 .55rem;color:var(--mute);font-size:.98rem}
+.pb ul.f{margin:.2rem 0 0;padding-left:1.15rem;color:var(--mute);font-size:.94rem}
+.pb ul.f li{margin:.28rem 0}
 .pb .btns{justify-content:flex-start;margin-top:auto;padding-top:1.1rem}
-.pb .btn{padding:.55rem 1rem;font-size:.95rem}
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.pb .btn{padding:.48rem .95rem;min-height:40px;font-size:.9rem}
+
+/* Media Modal */
+dialog{
+  width:min(920px,94vw);max-height:90svh;padding:0;border:1px solid var(--line);
+  border-radius:20px;background:var(--card);color:var(--ink);box-shadow:var(--shadow-md);
+}
+dialog::backdrop{background:rgba(13,16,23,.68);backdrop-filter:blur(4px)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:.95rem 1.25rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
+.dh h3{font-size:1.1rem}
+.dg{display:grid;gap:1rem;padding:1.2rem}
+.dg img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block;box-shadow:var(--shadow-sm)}
+.dg-note{margin:0;padding:.75rem 1rem;border-radius:12px;border:1px dashed var(--line-strong);background:var(--surface-alt);font-size:.9rem;color:var(--mute)}
+
+/* Skills & Education */
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.15rem}
 .sk .card{text-align:center}
-.sk .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;margin:0 auto .8rem;background:var(--t2);color:var(--a1);font-size:1.3rem}
-.sk h3{font-size:1.1rem;margin-bottom:.7rem}
+.sk .ic{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  margin:0 auto .85rem;background:var(--surface-alt);color:var(--ink);border:1px solid var(--line);
+}
+.sk h3{font-size:1.08rem;margin-bottom:.7rem}
 .sk .chips{justify-content:center;margin:0}
-.sk .chips li{background:var(--t1);color:var(--ink);border-color:var(--line)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
 @media(max-width:780px){.two{grid-template-columns:1fr}}
-.two h3{font-size:1.15rem;color:var(--a1);margin-bottom:.4rem}
-.two p{margin:.1rem 0 1rem;color:var(--mute)}
+.two h3{font-size:1.15rem;color:var(--ink);margin-bottom:.6rem}
+.two p{margin:.15rem 0 .95rem;color:var(--mute)}
 .two p b{color:var(--ink);display:block}
-.contact{display:grid;grid-template-columns:1fr 1.7fr;gap:1.2rem}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1fr 1.65fr;gap:1.25rem}
 @media(max-width:820px){.contact{grid-template-columns:1fr}}
-.cinfo{display:grid;gap:1rem;align-content:start}
-.cinfo .card h3{display:flex;align-items:center;gap:.6rem;font-size:1.1rem;margin-bottom:.3rem}
-.cinfo .card h3 svg{color:var(--a1)}
-.cinfo p{margin:0;color:var(--mute);word-break:break-word}
-form h3{font-size:1.3rem;margin-bottom:1rem}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.cinfo{display:grid;gap:.9rem;align-content:start}
+.cinfo .card{padding:1.15rem 1.3rem}
+.cinfo-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+.cinfo .card h3{display:flex;align-items:center;gap:.55rem;font-size:1.02rem;margin-bottom:.25rem;color:var(--ink)}
+.cinfo p{margin:0;color:var(--mute);word-break:break-word;font-size:.96rem}
+
+form h3{font-size:1.25rem;margin-bottom:1rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
 @media(max-width:560px){.row{grid-template-columns:1fr}}
-label{display:block;font-weight:600;font-size:.92rem;margin:0 0 1rem}
-input,textarea{display:block;width:100%;margin-top:.35rem;padding:.7rem .8rem;background:var(--t1);border:1px solid var(--line);border-radius:9999px;color:var(--ink);font:400 1rem var(--body)}
-textarea{min-height:130px;resize:vertical;border-radius:36px}
-input,textarea{padding-left:1.2rem;padding-right:1.2rem}
+label{display:block;font-weight:600;font-size:.9rem;margin:0 0 .95rem}
+input,textarea{
+  display:block;width:100%;margin-top:.35rem;padding:.72rem 1rem;
+  background:var(--surface-alt);border:1px solid var(--line);border-radius:12px;
+  color:var(--ink);font:400 .98rem var(--body);
+  transition:border-color .16s,background-color .16s;
+}
+input:focus,textarea:focus{border-color:var(--accent);background:var(--card);outline:none}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:var(--err)}
+textarea{min-height:124px;resize:vertical}
 form .btn{width:100%;justify-content:center}
-#fs{color:var(--mute);font-size:.92rem;margin:.8rem 0 0;min-height:1.4em}
-footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px solid var(--line);font-size:.95rem}
-.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:50;display:flex;gap:.3rem;padding:.4rem;border-radius:9999px;background:#ffffffd9;backdrop-filter:blur(14px);border:1px solid var(--line)}
-.dock a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:var(--mute);text-decoration:none;font-size:1.25rem;position:relative}
-.dock a:hover{color:var(--ink)}
-.dock a.on{background:var(--t2);color:var(--a1)}
-.dock a span{position:absolute;bottom:58px;background:var(--card);border:1px solid var(--line);padding:.2rem .7rem;border-radius:9999px;font-size:.8rem;color:var(--ink);opacity:0;pointer-events:none;transition:opacity .2s;white-space:nowrap}
+#fs{color:var(--mute);font-size:.9rem;margin:.8rem 0 0;min-height:1.4em}
+#fs.is-err{color:var(--err)}
+#fs.is-ok{color:var(--ok)}
+.mailto-fallback{margin:.55rem 0 0;font-size:.9rem;color:var(--mute)}
+
+footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px solid var(--line);font-size:.94rem}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:1.1rem;margin-bottom:.5rem}
+.footer-links a{text-decoration:none;font-weight:600;color:var(--accent-link)}
+.footer-links a:hover{color:var(--accent-hover)}
+
+/* Floating Dock */
+.dock{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:50;
+  display:flex;gap:.25rem;padding:.38rem;border-radius:9999px;
+  background:var(--dock-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid var(--line);box-shadow:var(--shadow-md);
+}
+.dock a{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  color:var(--mute);text-decoration:none;position:relative;
+  transition:background-color .16s,color .16s;
+}
+.dock a:hover{color:var(--accent-link)}
+.dock a.on{background:var(--accent-soft);color:var(--accent-link)}
+.dock a span{
+  position:absolute;bottom:54px;background:var(--card);border:1px solid var(--line);
+  padding:.22rem .72rem;border-radius:9999px;font-size:.78rem;font-weight:600;color:var(--ink);
+  opacity:0;pointer-events:none;transition:opacity .18s;white-space:nowrap;box-shadow:var(--shadow-sm);
+}
 .dock a:hover span,.dock a:focus-visible span{opacity:1}
-.sr{position:absolute;left:-999px}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
-@media print{.dock,.scroll,.hero:before,.hero:after{display:none}body{background:#fff;color:#000}.card{border-color:#999}}
+
+.sr{position:absolute;left:-9999px}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+}
+@media print{
+  @page{margin:1.2cm}
+  .topbar,.dock,.tabs,.btns,.browser-frame,form,.soc,.skip,.pipeline-slot,.mailto-fallback{display:none!important}
+  body{background:#fff!important;color:#000!important;padding-bottom:0!important;font-size:10.5pt}
+  section{padding:10pt 0!important}
+  .hero{min-height:auto!important;padding:0 0 10pt!important;text-align:left!important}
+  .role,.chip,.btns{justify-content:flex-start!important}
+  .card{border:1px solid #ccc!important;box-shadow:none!important;border-radius:8px!important;padding:10pt!important;break-inside:avoid}
+  h1{font-size:22pt!important}h2{font-size:14pt!important;text-align:left!important}
+  .rv{opacity:1!important;transform:none!important}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
 <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
@@ -161,283 +487,484 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <symbol id="box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></symbol>
 <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
 <symbol id="tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 005 5L21 12.6 12.6 21 3 11.4 11.4 3zM6 15l3 3"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 009 9 9 9 0 11-9-9z"/></symbol>
 </defs></svg>
 
-<main>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#home" aria-label="Mythreyan S home">
+      <span class="brand-badge" aria-hidden="true">MS</span>
+      <span>Mythreyan S</span>
+    </a>
+    <nav class="top-nav" aria-label="Top navigation">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="icon-btn" id="theme-btn" aria-label="Switch to dark theme" aria-pressed="false" title="Toggle color theme">
+        <svg class="i" data-th-icon="moon"><use href="#moon"/></svg>
+        <svg class="i" data-th-icon="sun" hidden><use href="#sun"/></svg>
+      </button>
+      <a class="btn sm p" href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf">
+        <svg class="i"><use href="#dl"/></svg><span>Resume</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
 <section class="hero" id="home">
-<canvas id="pf" aria-hidden="true"></canvas>
-<div class="wrap in">
-<img class="photo" src="assets/me.jpg" alt="Portrait of Mythreyan S" width="132" height="132" onerror="this.remove()">
-<h1><span>Mythreyan S</span></h1>
-<p class="role"><span>Software Engineer</span><i>|</i><span>Full Stack Development</span><i>|</i><span>DevOps</span></p>
-<p class="tag2">Python · Django · React · Docker · GitHub Actions</p><p class="chip">Open to entry-level roles and internships · Remote friendly</p>
-<div class="btns"><a class="btn p" href="assets/MYTHREYAN_S_ResumeNew.pdf" download><svg class="i"><use href="#dl"/></svg>Download CV</a><a class="btn" href="#contact"><svg class="i"><use href="#mail"/></svg>Get in touch</a></div>
-<div class="soc"><a href="https://github.com/mythreyan26" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#gh"/></svg></a><a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#in"/></svg></a><a href="mailto:mythreyan.vnb@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a></div>
-</div>
-<div class="scroll" aria-hidden="true"><b></b>Scroll down</div>
+  <div class="wrap">
+    <div class="avatar-wrap hero-fade">
+      <div class="avatar-fallback" aria-hidden="true">MS</div>
+      <!-- Optional hero portrait slot: add assets/me.jpg and uncomment below -->
+      <!-- <img class="photo" src="assets/me.jpg" alt="Portrait of Mythreyan S" width="116" height="116" loading="lazy"> -->
+    </div>
+    <h1 class="hero-fade"><span>Mythreyan S</span></h1>
+    <p class="role hero-fade-sub"><span>Software Engineer (Fresher)</span><i>|</i><span>Full Stack Development</span><i>|</i><span>DevOps</span></p>
+    <p class="tag2 hero-fade-sub">Python &middot; Django &middot; React.js &middot; Docker &middot; GitHub Actions</p>
+    <p class="chip hero-fade-sub"><span class="chip-dot" aria-hidden="true"></span><span>Open to entry-level roles and internships &middot; Remote friendly</span></p>
+    <div class="btns hero-fade-sub">
+      <a class="btn p" href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf"><svg class="i"><use href="#dl"/></svg>Download CV</a>
+      <a class="btn" href="#projects"><svg class="i"><use href="#grid"/></svg>View projects</a>
+      <a class="btn" href="#contact"><svg class="i"><use href="#mail"/></svg>Get in touch</a>
+    </div>
+    <div class="soc hero-fade-sub">
+      <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="i"><use href="#gh"/></svg></a>
+      <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg class="i"><use href="#in"/></svg></a>
+      <a href="mailto:mythreyan.vnb@gmail.com" aria-label="Send email"><svg class="i"><use href="#mail"/></svg></a>
+    </div>
+  </div>
 </section>
 
-<section id="about"><div class="wrap">
-<h2 class="rv">About <span>me</span></h2>
-<p class="sub rv">Full-stack engineering with a DevOps mindset: build it, test it, ship it.</p>
-<div class="about rv">
-<div class="card"><h3>Professional summary</h3>
-<p>Software engineer in training, finishing a B.E. in Computer Science and Engineering at P.S.V. College of Engineering and Technology (2023–2027, CGPA 7.5). I design and build complete web applications, from database and API to user interface, using Python, Django, FastAPI, React and Tailwind CSS.</p>
-<p>I deploy what I build. My projects use Docker, GitHub Actions and Docker Hub, with automated tests gating every release, and I’m completing a remote DevOps internship at Elevate Labs.</p>
-<p>I’m seeking an entry-level Software Engineer role or internship across full-stack development and DevOps. Remote work is welcome.</p></div>
-<div class="card side"><h3>Connect with me</h3>
-<a href="https://github.com/mythreyan26" target="_blank" rel="noopener"><svg class="i"><use href="#gh"/></svg>GitHub</a>
-<a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg>LinkedIn</a>
-<a href="mailto:mythreyan.vnb@gmail.com"><svg class="i"><use href="#mail"/></svg>Email</a>
-<div class="kv"><b>Location</b>Vaniyambadi, Tamil Nadu · Remote OK<b>Languages</b>Tamil and English</div></div>
-</div></div></section>
+<section id="about">
+  <div class="wrap">
+    <h2 class="rv">About <span>me</span></h2>
+    <p class="sub rv">Full-stack engineering paired with practical automation: build clearly, test thoroughly, ship reliably.</p>
+    <div class="about">
+      <div class="card rv" style="--stagger:0">
+        <h3>Professional summary</h3>
+        <p>I’m a final-year B.E. Computer Science and Engineering student at P.S.V. College of Engineering and Technology (2023–2027, CGPA 7.5). I build full-stack web applications end to end—from relational schemas and REST APIs to responsive user interfaces—using Python, Django, FastAPI, React.js, and Tailwind CSS.</p>
+        <p>Alongside full-stack development, I’m expanding into DevOps and CI/CD: containerizing Flask and Django services with Docker and Docker Compose, automating Pytest gates in GitHub Actions, and publishing to Docker Hub. I completed a remote DevOps internship at Elevate Labs.</p>
+        <p>I’m seeking entry-level Software Engineer, Python Developer, or Full-Stack Developer roles and internships, and I’m comfortable working remotely.</p>
+        <div class="about-stats">
+          <div class="stat"><b>7.5 / 10</b><span>B.E. CSE CGPA</span></div>
+          <div class="stat"><b>3</b><span>Internships completed</span></div>
+          <div class="stat"><b>3</b><span>Shipped portfolio builds</span></div>
+        </div>
+      </div>
+      <div class="card side rv" style="--stagger:1">
+        <h3>Connect with me</h3>
+        <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#gh"/></svg>GitHub</a>
+        <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#in"/></svg>LinkedIn</a>
+        <a href="mailto:mythreyan.vnb@gmail.com"><svg class="i"><use href="#mail"/></svg>Email</a>
+        <div class="kv">
+          <b>Location</b>Vaniyambadi, Tamil Nadu &middot; Remote OK
+          <b>Languages</b>Tamil and English
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section id="experience"><div class="wrap">
-<h2 class="rv">Professional <span>experience</span></h2>
-<p class="sub rv">Three internships, newest first.</p>
-<ol class="tl">
-<li class="card rv"><div class="top"><div><span class="pill">Internship</span><h3>DevOps Intern</h3></div><div class="meta">From Sep 28, 2026 · 45 days<br>Remote</div></div><div class="org">Elevate Labs</div>
-<p>Learning CI/CD with GitHub Actions, containers with Docker and Docker Compose, and deployment automation. Deliverable: a GitHub Actions and Docker pipeline that publishes to Docker Hub.</p>
-<ul class="chips"><li>GitHub Actions</li><li>Docker</li><li>Docker Hub</li><li>CI/CD</li></ul></li>
-<li class="card rv"><div class="top"><div><span class="pill">Internship</span><h3>UI/UX Design Intern</h3></div><div class="meta">Dec 2025 – Jan 2026<br>Remote</div></div><div class="org">SkillSync</div>
-<p>Ran user research and turned findings into wireframes and prototypes for web apps in Figma.</p>
-<ul class="chips"><li>Figma</li><li>Wireframing</li><li>Prototyping</li><li>User research</li></ul></li>
-<li class="card rv"><div class="top"><div><span class="pill">Internship</span><h3>Web Development Intern</h3></div><div class="meta">Mar 2024 · One week<br>Chennai</div></div><div class="org">NSIC Technical Services Centre</div>
-<p>Built responsive pages with HTML, CSS and JavaScript and helped fix technical issues in web projects.</p>
-<ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul></li>
-</ol></div></section>
+<section id="experience">
+  <div class="wrap">
+    <h2 class="rv">Professional <span>experience</span></h2>
+    <p class="sub rv">Three internships across DevOps, UI/UX design, and web development.</p>
+    <ol class="tl">
+      <li class="card rv" style="--stagger:0">
+        <div class="top"><div><span class="pill">Internship</span><h3>DevOps Intern</h3></div><div class="meta">Sep – Nov 2026 &middot; 45 days<br>Remote</div></div>
+        <div class="org">Elevate Labs</div>
+        <p>Implemented automated CI/CD pipelines with GitHub Actions, Docker, and Docker Compose to run automated tests and publish container images to Docker Hub.</p>
+        <ul class="chips"><li>GitHub Actions</li><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>CI/CD</li></ul>
+      </li>
+      <li class="card rv" style="--stagger:1">
+        <div class="top"><div><span class="pill">Internship</span><h3>UI/UX Design Intern</h3></div><div class="meta">Dec 2025 – Jan 2026<br>Remote</div></div>
+        <div class="org">SkillSync</div>
+        <p>Conducted user research and translated product requirements into structured wireframes and interactive web prototypes in Figma.</p>
+        <ul class="chips"><li>Figma</li><li>Wireframing</li><li>Prototyping</li><li>User research</li></ul>
+      </li>
+      <li class="card rv" style="--stagger:2">
+        <div class="top"><div><span class="pill">Internship</span><h3>Web Development Intern</h3></div><div class="meta">Mar 2024 &middot; One week<br>Chennai</div></div>
+        <div class="org">NSIC Technical Services Centre</div>
+        <p>Developed responsive web pages using HTML, CSS, and JavaScript and collaborated to resolve front-end layout and technical issues.</p>
+        <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+      </li>
+    </ol>
+  </div>
+</section>
 
-<section id="projects"><div class="wrap">
-<h2 class="rv">All <span>projects</span></h2>
-<p class="sub rv">Three projects with public code. ShopKart is deployed, so you can use it now.</p>
-<div class="tabs rv" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="web">Full-stack</button><button aria-pressed="false" data-f="devops">DevOps</button><button aria-pressed="false" data-f="ai">AI</button></div>
-<div class="grid">
-<article class="card pc rv" data-c="web"><img src="assets/screenshots/shopkart.png" alt="ShopKart storefront" width="800" height="500" loading="lazy" onerror="this.remove()"><div class="pb"><h3>ShopKart</h3><p>An online store with a storefront, an admin portal and a JSON API.</p>
-<ul class="f"><li>Live catalogue sync: admin changes stream to the storefront without a reload (Server-Sent Events).</li><li>Cancelling an order puts its stock back.</li><li>Separate staff and customer sessions.</li><li>Problem I solved: after deploying to Render the shop came up empty, so I loaded a 179-object catalogue fixture into the Neon PostgreSQL database.</li></ul>
-<ul class="chips"><li>Python</li><li>Django</li><li>JavaScript</li><li>Tailwind CSS</li><li>Alpine.js</li><li>PostgreSQL</li></ul>
-<div class="btns"><a class="btn p" href="https://shopkart-t2mv.onrender.com/" target="_blank" rel="noopener"><svg class="i"><use href="#ext"/></svg>Live demo</a><a class="btn" href="https://github.com/mythreyan26/ShopKart" target="_blank" rel="noopener"><svg class="i"><use href="#gh"/></svg>Code</a><button class="btn mb" type="button" data-t="ShopKart" data-m="assets/screenshots/shopkart.png,assets/screenshots/shopkart-2.png,assets/screenshots/shopkart-3.png"><svg class="i"><use href="#grid"/></svg>Show media</button></div></div></article>
-<article class="card pc rv" data-c="devops"><img src="assets/screenshots/cicd.png" alt="GitHub Actions run with passing tests" width="800" height="500" loading="lazy" onerror="this.remove()"><div class="pb"><h3>CI/CD pipeline</h3><p>Every push runs tests first. Only if all pass does it build and publish the Docker image.</p>
-<ul class="f"><li>24 of 24 Pytest tests. Pull requests run tests only; a passing push to main publishes to Docker Hub.</li><li>Non-root container with a health check.</li><li>Credentials stay in GitHub Actions secrets.</li></ul>
-<ul class="chips"><li>Python 3.12</li><li>Flask</li><li>Pytest</li><li>Docker</li><li>GitHub Actions</li></ul>
-<div class="btns"><a class="btn p" href="https://github.com/mythreyan26/devops-cicd-project" target="_blank" rel="noopener"><svg class="i"><use href="#gh"/></svg>Code</a><a class="btn" href="https://hub.docker.com/u/mythreyan26" target="_blank" rel="noopener"><svg class="i"><use href="#ext"/></svg>Docker Hub</a><button class="btn mb" type="button" data-t="CI/CD pipeline" data-m="assets/screenshots/cicd.png,assets/screenshots/cicd-2.png,assets/screenshots/cicd-3.png"><svg class="i"><use href="#grid"/></svg>Show media</button></div></div></article>
-<article class="card pc rv" data-c="ai"><img src="assets/screenshots/kin.png" alt="KIN agent running a task" width="800" height="500" loading="lazy" onerror="this.remove()"><div class="pb"><h3>KIN, an AI agent</h3><p>Give it a goal in plain language. It plans steps, searches the web, runs Python and manages files inside limits I set.</p>
-<ul class="f"><li>Sandboxed code with a 10-second timeout and a 15-step cap.</li><li>Audit log of every run.</li></ul>
-<ul class="chips"><li>Python</li><li>FastAPI</li><li>Google Gemini API</li></ul>
-<div class="btns"><a class="btn p" href="https://github.com/mythreyan26/KIN" target="_blank" rel="noopener"><svg class="i"><use href="#gh"/></svg>Code</a><button class="btn mb" type="button" data-t="KIN" data-m="assets/screenshots/kin.png,assets/screenshots/kin-2.png,assets/screenshots/kin-3.png"><svg class="i"><use href="#grid"/></svg>Show media</button></div></div></article>
-</div></div></section>
+<section id="projects">
+  <div class="wrap">
+    <h2 class="rv">Featured <span>projects</span></h2>
+    <p class="sub rv">Production-oriented builds with public source code. ShopKart is live on Render.</p>
+    <div class="tabs rv" role="group" aria-label="Filter projects by category">
+      <button type="button" aria-pressed="true" data-f="all">All (3)</button>
+      <button type="button" aria-pressed="false" data-f="web">Full-stack</button>
+      <button type="button" aria-pressed="false" data-f="devops">DevOps</button>
+      <button type="button" aria-pressed="false" data-f="ai">AI</button>
+    </div>
+    <div class="grid">
+      <article class="card pc rv" data-c="web" style="--stagger:0">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <span class="browser-dots" aria-hidden="true"></span>
+            <span class="browser-title">shopkart-t2mv.onrender.com</span>
+          </div>
+          <picture>
+            <source srcset="assets/screenshots/shopkart.webp" type="image/webp">
+            <img src="assets/screenshots/shopkart.png" alt="Live ShopKart e-commerce storefront showing category navigation, fashion banner, trending items, and Live Sync badge" width="800" height="500" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="pb">
+          <h3>ShopKart</h3>
+          <p>Full-featured Django e-commerce storefront, isolated staff admin portal, REST JSON APIs under <code>/api/</code>, and installable PWA.</p>
+          <ul class="f">
+            <li>Streams live admin product, pricing, and inventory updates to the storefront via Server-Sent Events (<code>/api/live-sync/stream/</code>).</li>
+            <li>Order/item cancellation restores inventory stock; seeded Neon PostgreSQL with a clean 179-object catalogue fixture for Render production.</li>
+            <li>Supports debounced search autocomplete, color variants, coupons, 4-step order tracking, and printable invoices.</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>Django</li><li>JavaScript</li><li>Tailwind CSS</li><li>Alpine.js</li><li>PostgreSQL</li></ul>
+          <div class="btns">
+            <a class="btn p" href="https://shopkart-t2mv.onrender.com/" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#ext"/></svg>Live demo</a>
+            <a class="btn" href="https://github.com/mythreyan26/ShopKart" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#gh"/></svg>Code</a>
+            <button class="btn mb" type="button" data-t="ShopKart" data-m="assets/screenshots/shopkart.webp|Live ShopKart e-commerce storefront,assets/screenshots/shopkart-product.webp|ShopKart product detail page with pricing and stock"><svg class="i"><use href="#grid"/></svg>Show media</button>
+          </div>
+        </div>
+      </article>
 
-<section id="skills"><div class="wrap">
-<h2 class="rv">Technical <span>skills</span></h2>
-<p class="sub rv">What I work with, grouped by role.</p>
-<div class="sk">
-<div class="card rv"><div class="ic"><svg class="i"><use href="#srv"/></svg></div><h3>Backend</h3><ul class="chips"><li>Python</li><li>Java</li><li>Django</li><li>Flask</li><li>FastAPI</li><li>REST APIs</li><li>Gunicorn</li></ul></div>
-<div class="card rv"><div class="ic"><svg class="i"><use href="#code"/></svg></div><h3>Frontend</h3><ul class="chips"><li>JavaScript</li><li>React.js</li><li>Tailwind CSS</li><li>Alpine.js</li><li>HTML5</li><li>CSS3</li></ul></div>
-<div class="card rv"><div class="ic"><svg class="i"><use href="#box"/></svg></div><h3>DevOps</h3><ul class="chips"><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>Linux CLI</li></ul></div>
-<div class="card rv"><div class="ic"><svg class="i"><use href="#db"/></svg></div><h3>Databases</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>SQL</li></ul></div>
-<div class="card rv"><div class="ic"><svg class="i"><use href="#tool"/></svg></div><h3>Tools</h3><ul class="chips"><li>Pytest</li><li>Postman</li><li>Figma</li><li>VS Code</li><li>Gemini API</li></ul></div>
-</div>
-<div class="two" style="margin-top:2.6rem">
-<div class="card rv"><h3>Education</h3><p><b>B.E. Computer Science and Engineering, 2023–2027</b>P.S.V. College of Engineering and Technology · CGPA 7.5</p><p><b>Higher Secondary Certificate, May 2023</b>Adarsh Matric Hr. Sec. School, Vaniyambadi · 70.5%</p></div>
-<div class="card rv"><h3>Certificates</h3><p><b>Full Stack Developer Diploma</b>CSC Computer Education</p><p><b>Oracle Cloud Infrastructure 2025 AI Foundations Associate</b>Oracle</p><p><b>Data Analytics Hackathon</b>Adroit Technologies (Naan Mudhalvan)</p></div>
-</div></div></section>
+      <article class="card pc rv" data-c="devops" style="--stagger:1">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <span class="browser-dots" aria-hidden="true"></span>
+            <span class="browser-title">github.com/mythreyan26/devops-cicd-project</span>
+          </div>
+          <picture>
+            <source srcset="assets/screenshots/cicd.webp" type="image/webp">
+            <img src="assets/screenshots/cicd.png" alt="GitHub Actions two-stage CI/CD pipeline showing passing tests gating the Docker Hub deployment" width="800" height="500" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="pb">
+          <h3>CI/CD pipeline</h3>
+          <p>Two-stage GitHub Actions pipeline gating Docker image builds and Docker Hub publishing behind an automated Pytest suite.</p>
+          <ul class="f">
+            <li>24 of 24 Pytest tests execute on pull requests and pushes; only passing pushes to <code>main</code> trigger publishing to <code>mythreyan26/devops-cicd-service</code>.</li>
+            <li>Hardened <code>python:3.12-slim</code> container runs Flask + Gunicorn as non-root <code>appuser</code> with a <code>curl</code> Docker <code>HEALTHCHECK</code>.</li>
+            <li>Exposes <code>/health</code>, <code>/api/v1/info</code>, <code>/api/v1/calculate</code>, and a live monitoring dashboard using GitHub Actions secrets.</li>
+          </ul>
+          <div class="pipeline-slot">
+            <strong>Pipeline diagram slot:</strong> <code>assets/screenshots/pipeline.png</code> (push &rarr; tests &rarr; build &rarr; Docker Hub) — opens in <em>Show media</em> once added.
+          </div>
+          <ul class="chips"><li>Python 3.12</li><li>Flask</li><li>Pytest</li><li>Gunicorn</li><li>Docker</li><li>GitHub Actions</li></ul>
+          <div class="btns">
+            <a class="btn p" href="https://hub.docker.com/u/mythreyan26" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#ext"/></svg>Docker Hub</a>
+            <a class="btn p" href="https://github.com/mythreyan26/devops-cicd-project" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#gh"/></svg>Code</a>
+            <button class="btn mb" type="button" data-t="CI/CD pipeline" data-m="assets/screenshots/cicd.webp|GitHub Actions passing two-stage CI/CD run,assets/screenshots/pipeline.png|CI/CD pipeline flow diagram: push to tests to Docker build to Docker Hub|optional"><svg class="i"><use href="#grid"/></svg>Show media</button>
+          </div>
+        </div>
+      </article>
 
-<section id="contact"><div class="wrap">
-<h2 class="rv">Get in <span>touch</span></h2>
-<p class="sub rv">Open to entry-level roles and internships in full-stack, Python and software development.</p>
-<div class="contact">
-<div class="cinfo rv">
-<div class="card"><h3><svg class="i"><use href="#mail"/></svg>Email</h3><p>mythreyan.vnb@gmail.com</p></div>
-<div class="card"><h3><svg class="i"><use href="#phone"/></svg>Phone</h3><p><a href="tel:+918524046750">+91 85240 46750</a></p></div>
-<div class="card"><h3><svg class="i"><use href="#pin"/></svg>Location</h3><p>Vaniyambadi, Tamil Nadu, India · Remote</p></div>
-</div>
-<form class="card rv" id="cf" novalidate><h3>Send a message</h3>
-<div class="row"><label>Name<input name="n" autocomplete="name" required></label><label>Email<input name="e" type="email" autocomplete="email" required></label></div>
-<label>Subject<input name="s" required></label>
-<label>Message<textarea name="m" required></textarea></label>
-<button class="btn p" type="submit"><svg class="i"><use href="#mail"/></svg>Send message</button>
-<p id="fs" role="status" aria-live="polite">This opens your email app with the message filled in.</p></form>
-</div></div></section>
+      <article class="card pc rv" data-c="ai" style="--stagger:2">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <span class="browser-dots" aria-hidden="true"></span>
+            <span class="browser-title">github.com/mythreyan26/KIN</span>
+          </div>
+          <picture>
+            <source srcset="assets/screenshots/kin.webp" type="image/webp">
+            <img src="assets/screenshots/kin.png" alt="KIN Autonomous AI Agent GitHub repository documentation showing ReAct features and safety guardrails" width="800" height="500" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="pb">
+          <h3>KIN, an AI agent</h3>
+          <p>Autonomous Python ReAct agent across a FastAPI SSE cockpit, CLI runner, and Streamlit UI powered by Google Gemini APIs.</p>
+          <ul class="f">
+            <li>Plans multi-step tasks, queries the web with DuckDuckGo (<code>ddgs</code>), executes Python scripts in an isolated subprocess, and manages files.</li>
+            <li>Enforces <code>workspace/</code> path-traversal sandboxing, a 10-second execution timeout, and a 15-iteration cap with dated audit logs.</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>FastAPI</li><li>Google Gemini API</li><li>Streamlit</li></ul>
+          <div class="btns">
+            <a class="btn p" href="https://github.com/mythreyan26/KIN" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#gh"/></svg>Code</a>
+            <button class="btn mb" type="button" data-t="KIN, an AI agent" data-m="assets/screenshots/kin.webp|KIN Autonomous AI Agent documentation and guardrails"><svg class="i"><use href="#grid"/></svg>Show media</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="rv">Technical <span>skills</span></h2>
+    <p class="sub rv">Core languages, frameworks, containers, and databases used across my projects.</p>
+    <div class="sk">
+      <div class="card rv" style="--stagger:0"><div class="ic"><svg class="i"><use href="#srv"/></svg></div><h3>Backend</h3><ul class="chips"><li>Python</li><li>Java</li><li>Django</li><li>Flask</li><li>FastAPI</li><li>REST APIs</li><li>Gunicorn</li></ul></div>
+      <div class="card rv" style="--stagger:1"><div class="ic"><svg class="i"><use href="#code"/></svg></div><h3>Frontend</h3><ul class="chips"><li>JavaScript</li><li>React.js</li><li>Tailwind CSS</li><li>Alpine.js</li><li>HTML5</li><li>CSS3</li></ul></div>
+      <div class="card rv" style="--stagger:2"><div class="ic"><svg class="i"><use href="#box"/></svg></div><h3>DevOps</h3><ul class="chips"><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>CI/CD</li><li>Linux CLI</li></ul></div>
+      <div class="card rv" style="--stagger:3"><div class="ic"><svg class="i"><use href="#db"/></svg></div><h3>Databases</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>SQL</li></ul></div>
+      <div class="card rv" style="--stagger:4"><div class="ic"><svg class="i"><use href="#tool"/></svg></div><h3>Tools &amp; AI</h3><ul class="chips"><li>Pytest</li><li>Postman</li><li>Figma</li><li>VS Code</li><li>Google Gemini API</li></ul></div>
+    </div>
+    <div class="two" style="margin-top:2.4rem">
+      <div class="card rv" style="--stagger:0">
+        <h3>Education</h3>
+        <p><b>B.E. Computer Science and Engineering, 2023–2027</b>P.S.V. College of Engineering and Technology &middot; CGPA 7.5</p>
+        <p><b>Higher Secondary Certificate, May 2023</b>Adarsh Matric Hr. Sec. School, Vaniyambadi &middot; 70.5%</p>
+      </div>
+      <div class="card rv" style="--stagger:1">
+        <h3>Certifications</h3>
+        <p><b>Oracle Cloud Infrastructure 2025 AI Foundations Associate</b>Oracle</p>
+        <p><b>Full Stack Developer Diploma</b>CSC Computer Education</p>
+        <p><b>Data Analytics Hackathon</b>Adroit Technologies (Naan Mudhalvan)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 class="rv">Get in <span>touch</span></h2>
+    <p class="sub rv">Open to entry-level roles and internships in full-stack, Python, and software development.</p>
+    <div class="contact">
+      <div class="cinfo">
+        <div class="card rv" style="--stagger:0">
+          <div class="cinfo-row">
+            <div>
+              <h3><svg class="i"><use href="#mail"/></svg>Email</h3>
+              <p><a class="text-link" href="mailto:mythreyan.vnb@gmail.com">mythreyan.vnb@gmail.com</a></p>
+            </div>
+            <button type="button" class="btn sm" id="copy-email">Copy</button>
+          </div>
+        </div>
+        <div class="card rv" style="--stagger:1">
+          <h3><svg class="i"><use href="#phone"/></svg>Phone</h3>
+          <p><a class="text-link" href="tel:+918524046750">+91 85240 46750</a></p>
+        </div>
+        <div class="card rv" style="--stagger:2">
+          <h3><svg class="i"><use href="#in"/></svg>Profiles</h3>
+          <p><a class="text-link" href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer">linkedin.com/in/mythreyan26</a> &middot; <a class="text-link" href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer">github.com/mythreyan26</a></p>
+        </div>
+        <div class="card rv" style="--stagger:3">
+          <h3><svg class="i"><use href="#pin"/></svg>Location</h3>
+          <p>Vaniyambadi, Tamil Nadu, India &middot; Remote friendly</p>
+        </div>
+      </div>
+
+      <form class="card rv" id="cf" style="--stagger:1" novalidate>
+        <h3>Send a message</h3>
+        <div class="row">
+          <label>Name<input name="name" autocomplete="name" placeholder="Your name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        </div>
+        <label>Subject<input name="subject" placeholder="Role or project inquiry" required></label>
+        <label>Message<textarea name="message" placeholder="Write your message..." required></textarea></label>
+        <button class="btn p" type="submit" id="cf-submit"><svg class="i"><use href="#mail"/></svg>Send message</button>
+        <p id="fs" role="status" aria-live="polite">This opens your email app with the message filled in.</p>
+      </form>
+    </div>
+  </div>
+</section>
 </main>
-<footer>© 2026 Mythreyan S</footer>
 
-<nav class="dock" aria-label="Primary">
-<a href="#home" class="on" aria-label="Home"><svg class="i"><use href="#home"/></svg><span>Home</span></a>
-<a href="#about" aria-label="About"><svg class="i"><use href="#user"/></svg><span>About</span></a>
-<a href="#experience" aria-label="Experience"><svg class="i"><use href="#work"/></svg><span>Experience</span></a>
-<a href="#projects" aria-label="Projects"><svg class="i"><use href="#grid"/></svg><span>Projects</span></a>
-<a href="#contact" aria-label="Contact"><svg class="i"><use href="#mail"/></svg><span>Contact</span></a>
+<footer>
+  <div class="wrap">
+    <nav class="footer-links" aria-label="Footer links">
+      <a href="#home">Top</a>
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf">Resume</a>
+    </nav>
+    <span>&copy; 2026 Mythreyan S</span>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Section dock">
+  <a href="#home" class="on" aria-label="Home"><svg class="i"><use href="#home"/></svg><span>Home</span></a>
+  <a href="#about" aria-label="About"><svg class="i"><use href="#user"/></svg><span>About</span></a>
+  <a href="#experience" aria-label="Experience"><svg class="i"><use href="#work"/></svg><span>Experience</span></a>
+  <a href="#projects" aria-label="Projects"><svg class="i"><use href="#grid"/></svg><span>Projects</span></a>
+  <a href="#contact" aria-label="Contact"><svg class="i"><use href="#mail"/></svg><span>Contact</span></a>
 </nav>
 
-<dialog id="md" aria-labelledby="mt"><div class="dh"><h3 id="mt">Project media</h3><button class="btn" type="button" id="mc" aria-label="Close">Close</button></div><div class="dg" id="mg"></div></dialog>
+<dialog id="md" aria-labelledby="mt">
+  <div class="dh"><h3 id="mt">Project media</h3><button class="btn sm" type="button" id="mc" aria-label="Close modal">Close</button></div>
+  <div class="dg" id="mg"></div>
+</dialog>
 
 <script>
-(function(){
-var $=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
-var rv=$('.rv');
-if('IntersectionObserver' in window){
-var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}})},{threshold:.12});
-rv.forEach(function(x){o.observe(x)});
-var links=$('.dock a'),s=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
-links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)s.observe(t)});
-}else rv.forEach(function(x){x.classList.add('on')});
-(function(){
-/* Hero particle ring: WebGL2 GPU simulation (two float textures swapped each frame).
-   Behaviour and constants follow the reference hero (poisson-disk points, ring that follows the pointer,
-   simplex-noise driven scale/displacement). Simplex noise: Ashima Arts / Stefan Gustavson (MIT). */
-var cv=document.getElementById('pf');if(!cv)return;
-var hero=cv.parentNode,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-var CFG={ringWidth:.006,ringWidth2:.107,disp:.62,density:230,pscale:.59,c1:'#2c64ed',c2:'#f84242',c3:'#ffcf03'};
-var SIZE=256,TH=Math.tan(20*Math.PI/180);
-var gl=cv.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:false,depth:false,stencil:false,powerPreference:'high-performance'});
-if(!gl){cv.remove();return}
-var fmt=null;
-if(gl.getExtension('EXT_color_buffer_float'))fmt={i:gl.RGBA32F,t:gl.FLOAT};
-else if(gl.getExtension('EXT_color_buffer_half_float'))fmt={i:gl.RGBA16F,t:gl.HALF_FLOAT};
-if(!fmt){cv.remove();return}
-var NOISE='vec3 mod289(vec3 x){return x-floor(x*(1./289.))*289.;}vec4 mod289(vec4 x){return x-floor(x*(1./289.))*289.;}vec4 permute(vec4 x){return mod289(((x*34.)+1.)*x);}vec4 tis(vec4 r){return 1.79284291400159-.85373472095314*r;}'+
-'float snoise(vec3 v){const vec2 C=vec2(1./6.,1./3.);const vec4 D=vec4(0.,.5,1.,2.);vec3 i=floor(v+dot(v,C.yyy));vec3 x0=v-i+dot(i,C.xxx);vec3 g=step(x0.yzx,x0.xyz);vec3 l=1.-g;vec3 i1=min(g.xyz,l.zxy);vec3 i2=max(g.xyz,l.zxy);vec3 x1=x0-i1+C.xxx;vec3 x2=x0-i2+C.yyy;vec3 x3=x0-D.yyy;i=mod289(i);'+
-'vec4 p=permute(permute(permute(i.z+vec4(0.,i1.z,i2.z,1.))+i.y+vec4(0.,i1.y,i2.y,1.))+i.x+vec4(0.,i1.x,i2.x,1.));float n_=.142857142857;vec3 ns=n_*D.wyz-D.xzx;vec4 j=p-49.*floor(p*ns.z*ns.z);vec4 x_=floor(j*ns.z);vec4 y_=floor(j-7.*x_);vec4 x=x_*ns.x+ns.yyyy;vec4 y=y_*ns.x+ns.yyyy;vec4 h=1.-abs(x)-abs(y);'+
-'vec4 b0=vec4(x.xy,y.xy);vec4 b1=vec4(x.zw,y.zw);vec4 s0=floor(b0)*2.+1.;vec4 s1=floor(b1)*2.+1.;vec4 sh=-step(h,vec4(0.));vec4 a0=b0.xzyw+s0.xzyw*sh.xxyy;vec4 a1=b1.xzyw+s1.xzyw*sh.zzww;vec3 p0=vec3(a0.xy,h.x);vec3 p1=vec3(a0.zw,h.y);vec3 p2=vec3(a1.xy,h.z);vec3 p3=vec3(a1.zw,h.w);'+
-'vec4 nm=tis(vec4(dot(p0,p0),dot(p1,p1),dot(p2,p2),dot(p3,p3)));p0*=nm.x;p1*=nm.y;p2*=nm.z;p3*=nm.w;vec4 m=max(.6-vec4(dot(x0,x0),dot(x1,x1),dot(x2,x2),dot(x3,x3)),0.);m=m*m;return 42.*dot(m*m,vec4(dot(p0,x0),dot(p1,x1),dot(p2,x2),dot(p3,x3)));}';
-var HEAD='#version 300 es\nprecision highp float;precision highp int;precision highp sampler2D;\n';
-var SIM_VS=HEAD+'void main(){gl_Position=vec4(float(gl_VertexID&1)*2.-1.,float(gl_VertexID>>1)*2.-1.,0.,1.);}';
-var SIM_FS=HEAD+'uniform sampler2D uPos,uRef;uniform vec2 uRing;uniform float uTime,uR,uW1,uW2,uDisp;out vec4 o;\n'+NOISE+
-'void main(){ivec2 ic=ivec2(gl_FragCoord.xy);vec4 f=texelFetch(uPos,ic,0);float sc=f.z,vel=f.w;vec2 c=texelFetch(uRef,ic,0).xy;vec2 ref=c;float tm=uTime*.5;vec2 pos=f.xy*.8;'+
-'float dist=distance(c,uRing);float n0=snoise(vec3(c*.2+vec2(18.4924,72.9744),tm*.5));float d1=distance(c+n0*.005,uRing);'+
-'float t=smoothstep(uR-uW1*2.,uR,dist)-smoothstep(uR,uR+uW1,d1);float t2=smoothstep(uR-uW2*2.,uR,dist)-smoothstep(uR,uR+uW2,d1);float t3=1.-smoothstep(uR,uR+uW2,dist);'+
-'t=pow(max(t,0.),2.);t2=pow(max(t2,0.),3.);t+=t2*3.;t+=t3*.4;t+=snoise(vec3(c*30.+vec2(11.4924,12.9744),tm*.5))*t3*.5;'+
-'float nS=snoise(vec3(c*2.+vec2(18.4924,72.9744),tm*.5));t+=pow((nS+1.5)*.5,2.)*.6;'+
-'float n1=snoise(vec3(c*4.+vec2(88.494,32.4397),tm*.35));float n2=snoise(vec3(c*4.+vec2(50.904,120.947),tm*.35));'+
-'float n3=snoise(vec3(c*20.+vec2(18.4924,72.9744),tm*.5));float n4=snoise(vec3(c*20.+vec2(50.904,120.947),tm*.5));'+
-'vec2 d=vec2(n1,n2)*.03;d+=vec2(n3,n4)*.005;float cd=clamp(dist,0.,1.);d.x+=sin(ref.x*20.+tm*4.)*.02*cd;d.y+=cos(ref.y*20.+tm*3.)*.02*cd;'+
-'pos-=(uRing-(c+d))*pow(t2,.75)*uDisp;sc+=(t-sc)*.2;vec2 fp=c+d+pos*.25;vel*=.5;vel+=sc*.25;o=vec4(fp,sc,vel);}';
-var R_VS=HEAD+'uniform sampler2D uPos;uniform float uAsp,uPS,uPR;out float vS;out float vV;out vec2 vL;\n'+
-'void main(){vec4 p=texelFetch(uPos,ivec2(gl_VertexID%'+SIZE+',gl_VertexID/'+SIZE+'),0);vS=p.z;vV=p.w;vL=p.xy;float th='+TH+';gl_Position=vec4(5.*p.x/(3.1*th*uAsp),5.*p.y/(3.1*th),0.,1.);gl_PointSize=(vS*7.)*(uPR*.5)*uPS;}';
-var R_FS=HEAD+'uniform vec3 uC1,uC2,uC3;uniform vec2 uRing;uniform float uTime;in float vS;in float vV;in vec2 vL;out vec4 o;\n'+NOISE+
-'float sdRB(vec2 p,vec2 b,vec4 r){r.xy=(p.x>0.)?r.xy:r.zw;r.x=(p.y>0.)?r.x:r.y;vec2 q=abs(p)-b+r.x;return min(max(q.x,q.y),0.)+length(max(q,0.))-r.x;}'+
-'vec2 rot(vec2 v,float a){float s=sin(a),c=cos(a);return mat2(c,s,-s,c)*v;}'+
-'void main(){float nA=snoise(vec3(vL*10.+vec2(18.4924,72.9744),uTime*.85));float nC=snoise(vec3(vL*2.+vec2(74.664,91.556),uTime*.5));nC=(nC+1.)*.5;'+
-'float ang=atan(vL.y-uRing.y,vL.x-uRing.x);vec2 uv=gl_PointCoord.xy-vec2(.5);uv.y*=-1.;uv=rot(uv,-ang+nA*.5);'+
-'float h=.8;float pr=smoothstep(0.,.75,pow(nC,2.));vec3 col=mix(mix(uC1,uC2,pr/h),mix(uC2,uC3,(pr-h)/(1.-h)),step(h,pr));'+
-'float rb=smoothstep(.1,0.,sdRB(uv,vec2(.5,.2),vec4(.25)));float a=rb*smoothstep(.1,.2,vS);if(a<.01)discard;'+
-'col=clamp(col,0.,1.);col*=clamp(vV,0.,1.);o=vec4(col,clamp(a,0.,1.));}';
-function sh(type,src){var x=gl.createShader(type);gl.shaderSource(x,src);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));return x}
-function prog(vs,fs){var q=gl.createProgram();gl.attachShader(q,sh(gl.VERTEX_SHADER,vs));gl.attachShader(q,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(q);if(!gl.getProgramParameter(q,gl.LINK_STATUS)){console.error(gl.getProgramInfoLog(q));return null}
-var u={},n=gl.getProgramParameter(q,gl.ACTIVE_UNIFORMS);for(var i=0;i<n;i++){var f=gl.getActiveUniform(q,i);u[f.name]=gl.getUniformLocation(q,f.name)}return{p:q,u:u}}
-var sim=prog(SIM_VS,SIM_FS),ren=prog(R_VS,R_FS);if(!sim||!ren){cv.remove();return}
-/* Poisson-disk points over a 500x500 field (min distance mapped from density 0..300 -> 10..2) */
-function poisson(w,h,r,k){var cell=r/Math.SQRT2,gw=Math.ceil(w/cell),gh=Math.ceil(h/cell),grid=new Int32Array(gw*gh).fill(-1),pts=[],act=[];
-function add(x,y){var i=pts.length/2;pts.push(x,y);grid[(y/cell|0)*gw+(x/cell|0)]=i;act.push(i)}
-add(Math.random()*w,Math.random()*h);
-while(act.length){var ai=Math.random()*act.length|0,i=act[ai],px=pts[i*2],py=pts[i*2+1],ok0=false;
-for(var n=0;n<k;n++){var a=Math.random()*6.2832,d=r*(1+Math.random()),x=px+Math.cos(a)*d,y=py+Math.sin(a)*d;if(x<0||y<0||x>=w||y>=h)continue;
-var gx=x/cell|0,gy=y/cell|0,ok=true;
-for(var yy=Math.max(0,gy-2);yy<=Math.min(gh-1,gy+2)&&ok;yy++)for(var xx=Math.max(0,gx-2);xx<=Math.min(gw-1,gx+2);xx++){var j=grid[yy*gw+xx];if(j>=0){var dx=pts[j*2]-x,dy=pts[j*2+1]-y;if(dx*dx+dy*dy<r*r){ok=false;break}}}
-if(ok){add(x,y);ok0=true;break}}
-if(!ok0){act[ai]=act[act.length-1];act.pop()}}
-return pts}
-var dens=rm?Math.min(CFG.density,110):CFG.density;
-var pts=poisson(500,500,10-dens*8/300,rm?12:20),count=Math.min(pts.length/2,SIZE*SIZE);
-var ref=new Float32Array(SIZE*SIZE*4);for(var i=0;i<count;i++){ref[i*4]=(pts[i*2]-250)/250;ref[i*4+1]=(pts[i*2+1]-250)/250}
-function tex(data){var t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,fmt.i,SIZE,SIZE,0,gl.RGBA,fmt.t,data);
-gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return t}
-var refTex=tex(fmt.t===gl.FLOAT?ref:null);
-if(fmt.t!==gl.FLOAT){/* half-float fallback: upload as float data */gl.bindTexture(gl.TEXTURE_2D,refTex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA16F,SIZE,SIZE,0,gl.RGBA,gl.FLOAT,ref)}
-var rts=[0,1].map(function(){var t=tex(null),f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);return{t:t,f:f}});
-if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE){cv.remove();return}
-var vao=gl.createVertexArray();
-function hex(h){h=h.replace('#','');return[0,2,4].map(function(i){return parseInt(h.substr(i,2),16)/255})}
-var C1=hex(CFG.c1),C2=hex(CFG.c2),C3=hex(CFG.c3);
-/* state */
-var W=1,H=1,dpr=1,time=0,last=0,src=refTex,wi=0,rendered=false,run=false,raf=0,skip=false,frameN=0;
-var ring={x:0,y:0},ptr={x:0,y:0,moved:false},ix=0,iy=0,hit=false;
-function n1d(x){var i=Math.floor(x),f=x-i,u=f*f*(3-2*f);function hh(k){var v=Math.sin(k*127.1)*43758.5453;return v-Math.floor(v)}return hh(i)*(1-u)+hh(i+1)*u}
-function size(){var r=hero.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);dpr=Math.min(window.devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
-function step(dt){
-time+=dt;
-var n=(n1d(time*.66+94.234)-.5)*2,r=(n1d(time*.75+21.028)-.5)*2;
-if(hit){var cx=ix*.175+n*.1,cy=iy*.175+r*.1;ring.x+=(cx-ring.x)*.02;ring.y+=(cy-ring.y)*.02}
-else{ring.x+=(n*.2-ring.x)*.01;ring.y+=(r*.1-ring.y)*.01}
-}
-function pick(){
-skip=!skip;if(skip||!ptr.moved)return;
-var rc=cv.getBoundingClientRect();if(!rc.width||!rc.height)return;
-var mx=(ptr.x-rc.left)/rc.width*2-1,my=-((ptr.y-rc.top)/rc.height)*2+1;
-if(mx<-1||mx>1||my<-1||my>1){hit=false;return}
-var asp=W/H;ix=mx*TH*3.1*asp;iy=my*TH*3.1;hit=true}
-function draw(){
-var radius=.175+Math.sin(time)*.03+Math.cos(time*3)*.02;
-gl.bindVertexArray(vao);gl.disable(gl.BLEND);
-gl.bindFramebuffer(gl.FRAMEBUFFER,rts[wi].f);gl.viewport(0,0,SIZE,SIZE);
-gl.useProgram(sim.p);
-gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,src);gl.uniform1i(sim.u.uPos,0);
-gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,refTex);gl.uniform1i(sim.u.uRef,1);
-gl.uniform2f(sim.u.uRing,ring.x,ring.y);gl.uniform1f(sim.u.uTime,time);gl.uniform1f(sim.u.uR,radius);
-gl.uniform1f(sim.u.uW1,CFG.ringWidth);gl.uniform1f(sim.u.uW2,CFG.ringWidth2);gl.uniform1f(sim.u.uDisp,CFG.disp);
-gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
-gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,cv.width,cv.height);
-gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
-gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
-gl.useProgram(ren.p);
-gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,rts[wi].t);gl.uniform1i(ren.u.uPos,0);
-gl.uniform1f(ren.u.uAsp,W/H);gl.uniform1f(ren.u.uPS,W/2000*CFG.pscale);gl.uniform1f(ren.u.uPR,dpr);
-gl.uniform3f(ren.u.uC1,C1[0],C1[1],C1[2]);gl.uniform3f(ren.u.uC2,C2[0],C2[1],C2[2]);gl.uniform3f(ren.u.uC3,C3[0],C3[1],C3[2]);
-gl.uniform2f(ren.u.uRing,ring.x,ring.y);gl.uniform1f(ren.u.uTime,time);
-gl.drawArrays(gl.POINTS,0,count);
-src=rts[wi].t;wi=1-wi;
-if(!rendered){rendered=true;cv.classList.add('on')}
-}
-function frame(now){
-raf=0;if(!run||document.hidden)return;
-var dt=Math.min(Math.max((now-last)/1000||0,0),.1);last=now;
-step(dt);pick();
-frameN++;
-if(window.innerWidth<=768&&frameN%2){raf=requestAnimationFrame(frame);return}
-draw();raf=requestAnimationFrame(frame)}
-function go(){if(rm||raf||!run||document.hidden)return;last=performance.now();raf=requestAnimationFrame(frame)}
-window.addEventListener('pointermove',function(e){ptr.x=e.clientX;ptr.y=e.clientY;ptr.moved=true},{passive:true});
-if('ResizeObserver' in window)new ResizeObserver(function(){size();if(rm&&rendered)draw()}).observe(hero);
-if('IntersectionObserver' in window)new IntersectionObserver(function(e){run=e[0].isIntersecting;go()},{rootMargin:'100px'}).observe(hero);else{run=true}
-document.addEventListener('visibilitychange',go);
-cv.addEventListener('webglcontextlost',function(e){e.preventDefault();run=false;cv.classList.remove('on')});
-size();
-if(rm){run=false;for(var i=0;i<90;i++){step(1/60);if(i%2==0)pick();draw()}}
-else go();
-})();
-(function(){
-function split(el){var n=0;(function walk(node){[].slice.call(node.childNodes).forEach(function(c){
-if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(w){if(!w)return;if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(' '));return}var o=document.createElement('span');o.className='sw';var i=document.createElement('i');i.textContent=w;i.style.setProperty('--i',n++);o.appendChild(i);f.appendChild(o)});c.parentNode.replaceChild(f,c)}
-else if(c.nodeType===1&&!c.classList.contains('sw'))walk(c)})})(el)}
-[].slice.call(document.querySelectorAll('h1,h2')).forEach(split);
-requestAnimationFrame(function(){setTimeout(function(){var h=document.querySelector('h1');if(h)h.classList.add('go')},150)});
-})();
-var tabs=$('.tabs button');
-tabs.forEach(function(b){b.addEventListener('click',function(){
-tabs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-$('.pc').forEach(function(c){c.hidden=b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f});
-})});
-var dl=document.getElementById('md'),mg=document.getElementById('mg');
-$('.mb').forEach(function(b){
-var u=b.dataset.m.split(','),ok=[],n=0;
-u.forEach(function(x){var i=new Image();i.onload=function(){ok.push(x)};i.onerror=function(){};i.src=x});
-b.hidden=true;
-var iv=setInterval(function(){if(++n>20)clearInterval(iv);if(ok.length){b.hidden=false;clearInterval(iv)}},250);
-b.addEventListener('click',function(){
-mg.textContent='';document.getElementById('mt').textContent=b.dataset.t+' screenshots';
-u.filter(function(x){return ok.indexOf(x)>-1}).forEach(function(x,k){var i=new Image();i.src=x;i.alt=b.dataset.t+' screenshot '+(k+1);i.loading='lazy';mg.appendChild(i)});
-if(dl.showModal)dl.showModal();
-});
-});
-document.getElementById('mc').addEventListener('click',function(){dl.close()});
-dl.addEventListener('click',function(e){if(e.target===dl)dl.close()});
-var f=document.getElementById('cf'),st=document.getElementById('fs');
-f.addEventListener('submit',function(e){
-e.preventDefault();
-var d=new FormData(f),n=d.get('n').trim(),m=d.get('e').trim(),s=d.get('s').trim(),t=d.get('m').trim();
-if(!n||!/^\S+@\S+\.\S+$/.test(m)||!s||!t){st.textContent='Please fill in every field with a valid email address.';return}
-location.href='mailto:mythreyan.vnb@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(t+'\n\n'+n+' ('+m+')');
-st.textContent='Opening your email app…';
-});
+(function () {
+  var $ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Theme Toggle (defaults to system preference, remembers choice in localStorage)
+  var themeBtn = document.getElementById('theme-btn');
+  function syncThemeUI(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'dark' ? '#0D1017' : '#F8F9FC');
+    if (themeBtn) {
+      var isDark = t === 'dark';
+      themeBtn.setAttribute('aria-pressed', String(isDark));
+      themeBtn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+      var moon = themeBtn.querySelector('[data-th-icon="moon"]');
+      var sun = themeBtn.querySelector('[data-th-icon="sun"]');
+      if (moon && sun) { moon.hidden = isDark; sun.hidden = !isDark; }
+    }
+  }
+  syncThemeUI(document.documentElement.getAttribute('data-theme') || 'light');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      syncThemeUI(next);
+      try { localStorage.setItem('pf-theme', next); } catch (_) {}
+    });
+  }
+  if (window.matchMedia) {
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+      try { if (localStorage.getItem('pf-theme')) return; } catch (_) {}
+      syncThemeUI(e.matches ? 'dark' : 'light');
+    });
+  }
+
+  // Scroll-spy across sections (Top Nav + Bottom Dock)
+  var dockLinks = $('.dock a');
+  var topLinks = $('.top-nav a');
+  if ('IntersectionObserver' in window) {
+    var secObserver = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          var id = '#' + e.target.id;
+          topLinks.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === id); });
+          dockLinks.forEach(function (a) {
+            var dockMatch = id === '#skills' ? '#projects' : id;
+            a.classList.toggle('on', a.getAttribute('href') === dockMatch);
+          });
+        }
+      });
+    }, { rootMargin: '-32% 0px -55% 0px' });
+    ['home', 'about', 'experience', 'projects', 'skills', 'contact'].forEach(function (sid) {
+      var el = document.getElementById(sid);
+      if (el) secObserver.observe(el);
+    });
+  }
+
+  // Scroll-triggered fade & slide-up reveals (staggered ~80ms via CSS --stagger)
+  var rvs = $('.rv');
+  if ('IntersectionObserver' in window && !rm) {
+    var revealObserver = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('on');
+          revealObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+    rvs.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    rvs.forEach(function (el) { el.classList.add('on'); });
+  }
+
+  // Project filter tabs
+  var tabs = $('.tabs button');
+  tabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      tabs.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      $('.pc').forEach(function (c) {
+        c.hidden = b.dataset.f !== 'all' && c.dataset.c !== b.dataset.f;
+      });
+    });
+  });
+
+  // Project media modal (loads verified screenshots & gracefully appends optional pipeline.png if present)
+  var dl = document.getElementById('md'), mg = document.getElementById('mg');
+  $('.mb').forEach(function (b) {
+    var entries = b.dataset.m.split(',').map(function (entry) {
+      var parts = entry.split('|');
+      return { src: parts[0], alt: parts[1] || (b.dataset.t + ' screenshot'), optional: parts[2] === 'optional' };
+    });
+
+    b.addEventListener('click', function () {
+      mg.textContent = '';
+      document.getElementById('mt').textContent = b.dataset.t + ' media';
+      entries.forEach(function (item) {
+        if (!item.optional) {
+          var img = new Image();
+          img.src = item.src;
+          img.alt = item.alt;
+          img.width = 800;
+          img.height = 500;
+          img.loading = 'lazy';
+          mg.appendChild(img);
+        } else {
+          var optImg = new Image();
+          optImg.alt = item.alt;
+          optImg.width = 800;
+          optImg.height = 500;
+          optImg.onload = function () { optImg.loading = 'lazy'; mg.appendChild(optImg); };
+          optImg.onerror = function () {
+            var note = document.createElement('p');
+            note.className = 'dg-note';
+            note.textContent = 'Optional pipeline diagram (assets/screenshots/pipeline.png: push → tests → build → Docker Hub) is not uploaded yet.';
+            mg.appendChild(note);
+          };
+          optImg.src = item.src;
+        }
+      });
+      if (dl.showModal) dl.showModal();
+    });
+  });
+  document.getElementById('mc').addEventListener('click', function () { dl.close(); });
+  dl.addEventListener('click', function (e) { if (e.target === dl) dl.close(); });
+
+  // Copy email helper
+  var copyBtn = document.getElementById('copy-email');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      function setLabel(t) {
+        copyBtn.textContent = t;
+        window.setTimeout(function () { copyBtn.textContent = 'Copy'; }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('mythreyan.vnb@gmail.com').then(
+          function () { setLabel('Copied'); },
+          function () { setLabel('Failed'); }
+        );
+      } else { setLabel('Failed'); }
+    });
+  }
+
+  // Contact form with validation and prefilled mailto
+  var f = document.getElementById('cf'), st = document.getElementById('fs');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = new FormData(f);
+    var name = (d.get('name') || '').trim();
+    var email = (d.get('email') || '').trim();
+    var subject = (d.get('subject') || '').trim();
+    var message = (d.get('message') || '').trim();
+
+    var badN = !name, badE = !/^\S+@\S+\.\S+$/.test(email), badS = !subject, badM = !message;
+    f.name.setAttribute('aria-invalid', String(badN));
+    f.email.setAttribute('aria-invalid', String(badE));
+    f.subject.setAttribute('aria-invalid', String(badS));
+    f.message.setAttribute('aria-invalid', String(badM));
+
+    if (badN || badE || badS || badM) {
+      st.className = 'is-err';
+      st.textContent = 'Please complete every field with a valid email address.';
+      var firstInvalid = f.querySelector('[aria-invalid="true"]');
+      if (firstInvalid) firstInvalid.focus();
+      return;
+    }
+
+    st.className = 'is-ok';
+    st.textContent = 'Opening your email app…';
+    location.href = 'mailto:mythreyan.vnb@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message + '\n\n' + name + ' (' + email + ')');
+  });
 })();
 </script>
 </body>
