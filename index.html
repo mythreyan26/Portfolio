@@ -208,11 +208,16 @@ h2>span{color:var(--soft)}
 
 /* Hero */
 .hero{
+  position:relative;overflow:hidden;
   min-height:calc(100svh - 60px);
   display:grid;grid-template-columns:minmax(0,1fr);place-items:center;
   text-align:center;padding:3rem 0 4rem;
 }
-.hero .wrap{width:100%;min-width:0}
+#hero-particles{
+  position:absolute;inset:0;width:100%;height:100%;
+  pointer-events:none;z-index:0;display:block;
+}
+.hero .wrap{position:relative;z-index:1;width:100%;min-width:0}
 .hero-fade{animation:heroIn .55s var(--ease) both}
 .hero-fade-sub{animation:heroIn .65s var(--ease) .1s both}
 @keyframes heroIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -232,11 +237,10 @@ h2>span{color:var(--soft)}
 h1{font-size:clamp(2.6rem,8vw,4.5rem);font-weight:600;line-height:1.03;letter-spacing:-.03em}
 .role{
   font:500 clamp(1.06rem,2.4vw,1.42rem) var(--head);color:var(--mute);
-  margin:.9rem 0 .45rem;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;row-gap:.2rem;
+  margin:.9rem 0 1.05rem;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;row-gap:.2rem;
 }
 .role i{font-style:normal;color:var(--soft);margin:0 .55rem;opacity:.85}
 .role span{white-space:nowrap}
-.tag2{color:var(--soft);font-weight:600;font-size:.96rem;margin:0 0 1.05rem}
 .chip{
   display:inline-flex;align-items:center;gap:.55rem;margin:0 auto 1.65rem;max-width:100%;
   padding:.36rem .95rem;border-radius:9999px;border:1px solid var(--line);
@@ -448,6 +452,10 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
   opacity:0;pointer-events:none;transition:opacity .18s;white-space:nowrap;box-shadow:var(--shadow-sm);
 }
 .dock a:hover span,.dock a:focus-visible span{opacity:1}
+@media(min-width:901px){
+  .dock{display:none}
+  body{padding-bottom:0}
+}
 
 .sr{position:absolute;left:-9999px}
 @media(prefers-reduced-motion:reduce){
@@ -456,7 +464,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 }
 @media print{
   @page{margin:1.2cm}
-  .topbar,.dock,.tabs,.btns,.browser-frame,form,.soc,.skip,.pipeline-slot,.mailto-fallback{display:none!important}
+  .topbar,.dock,#hero-particles,.tabs,.btns,.browser-frame,form,.soc,.skip,.pipeline-slot,.mailto-fallback{display:none!important}
   body{background:#fff!important;color:#000!important;padding-bottom:0!important;font-size:10.5pt}
   section{padding:10pt 0!important}
   .hero{min-height:auto!important;padding:0 0 10pt!important;text-align:left!important}
@@ -471,7 +479,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
+<symbol id="ic-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
 <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
 <symbol id="work" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></symbol>
 <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
@@ -509,15 +517,13 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         <svg class="i" data-th-icon="moon"><use href="#moon"/></svg>
         <svg class="i" data-th-icon="sun" hidden><use href="#sun"/></svg>
       </button>
-      <a class="btn sm p" href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf">
-        <svg class="i"><use href="#dl"/></svg><span>Resume</span>
-      </a>
     </div>
   </div>
 </header>
 
 <main id="main">
 <section class="hero" id="home">
+  <canvas id="hero-particles" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="avatar-wrap hero-fade">
       <div class="avatar-fallback" aria-hidden="true">MS</div>
@@ -526,7 +532,6 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     </div>
     <h1 class="hero-fade"><span>Mythreyan S</span></h1>
     <p class="role hero-fade-sub"><span>Software Engineer (Fresher)</span><i>|</i><span>Full Stack Development</span><i>|</i><span>DevOps</span></p>
-    <p class="tag2 hero-fade-sub">Python &middot; Django &middot; React.js &middot; Docker &middot; GitHub Actions</p>
     <p class="chip hero-fade-sub"><span class="chip-dot" aria-hidden="true"></span><span>Open to entry-level roles and internships &middot; Remote friendly</span></p>
     <div class="btns hero-fade-sub">
       <a class="btn p" href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf"><svg class="i"><use href="#dl"/></svg>Download CV</a>
@@ -783,7 +788,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 </footer>
 
 <nav class="dock" aria-label="Section dock">
-  <a href="#home" class="on" aria-label="Home"><svg class="i"><use href="#home"/></svg><span>Home</span></a>
+  <a href="#home" aria-label="Home"><svg class="i"><use href="#ic-home"/></svg><span>Home</span></a>
   <a href="#about" aria-label="About"><svg class="i"><use href="#user"/></svg><span>About</span></a>
   <a href="#experience" aria-label="Experience"><svg class="i"><use href="#work"/></svg><span>Experience</span></a>
   <a href="#projects" aria-label="Projects"><svg class="i"><use href="#grid"/></svg><span>Projects</span></a>
@@ -802,6 +807,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 
   // Theme Toggle (defaults to system preference, remembers choice in localStorage)
   var themeBtn = document.getElementById('theme-btn');
+  var onThemeChange = null;
   function syncThemeUI(t) {
     document.documentElement.setAttribute('data-theme', t);
     var m = document.querySelector('meta[name="theme-color"]');
@@ -814,6 +820,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
       var sun = themeBtn.querySelector('[data-th-icon="sun"]');
       if (moon && sun) { moon.hidden = isDark; sun.hidden = !isDark; }
     }
+    if (onThemeChange) onThemeChange(t);
   }
   syncThemeUI(document.documentElement.getAttribute('data-theme') || 'light');
   if (themeBtn) {
@@ -830,20 +837,22 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     });
   }
 
-  // Scroll-spy across sections (Top Nav + Bottom Dock)
+  // Scroll-spy across sections (Top Nav + Bottom Dock; none active while at hero)
   var dockLinks = $('.dock a');
   var topLinks = $('.top-nav a');
+  function setActiveNav(id) {
+    var clearAll = !id || id === '#home';
+    topLinks.forEach(function (a) { a.classList.toggle('on', !clearAll && a.getAttribute('href') === id); });
+    dockLinks.forEach(function (a) {
+      var dockMatch = id === '#skills' ? '#projects' : id;
+      a.classList.toggle('on', !clearAll && a.getAttribute('href') === dockMatch);
+    });
+  }
+  setActiveNav('#home');
   if ('IntersectionObserver' in window) {
     var secObserver = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
-        if (e.isIntersecting) {
-          var id = '#' + e.target.id;
-          topLinks.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === id); });
-          dockLinks.forEach(function (a) {
-            var dockMatch = id === '#skills' ? '#projects' : id;
-            a.classList.toggle('on', a.getAttribute('href') === dockMatch);
-          });
-        }
+        if (e.isIntersecting) setActiveNav('#' + e.target.id);
       });
     }, { rootMargin: '-32% 0px -55% 0px' });
     ['home', 'about', 'experience', 'projects', 'skills', 'contact'].forEach(function (sid) {
@@ -851,6 +860,9 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
       if (el) secObserver.observe(el);
     });
   }
+  window.addEventListener('scroll', function () {
+    if (window.scrollY < 80) setActiveNav('#home');
+  }, { passive: true });
 
   // Scroll-triggered fade & slide-up reveals (staggered ~80ms via CSS --stagger)
   var rvs = $('.rv');
@@ -965,6 +977,281 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     st.textContent = 'Opening your email app…';
     location.href = 'mailto:mythreyan.vnb@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message + '\n\n' + name + ' (' + email + ')');
   });
+
+  // Hero Interactive Canvas 2D Particle Ring
+  (function initHeroParticles() {
+    var hero = document.getElementById('home');
+    var canvas = document.getElementById('hero-particles');
+    if (!hero || !canvas || !canvas.getContext) return;
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    var motionQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    var reducedMotion = motionQuery ? motionQuery.matches : false;
+    var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+
+    var LIGHT_STOPS = [
+      [79, 70, 229],   // #4F46E5 indigo
+      [129, 140, 248], // #818CF8 lighter indigo
+      [167, 139, 250]  // #A78BFA soft violet
+    ];
+    var DARK_STOPS = [
+      [99, 102, 241],  // #6366F1 brighter indigo
+      [165, 180, 252], // #A5B4FC bright light indigo
+      [196, 181, 253]  // #C4B5FD bright soft violet
+    ];
+
+    var width = 0, height = 0, dpr = 1;
+    var particles = [];
+    var ringX = 0, ringY = 0;
+    var targetX = 0, targetY = 0;
+    var pointerActive = false;
+    var lastPointerTime = 0;
+    var heroVisible = true;
+    var rafId = null;
+    var simTime = 0;
+    var lastFrameTime = 0;
+    var lastCountTarget = 0;
+
+    function buildParticles() {
+      particles = [];
+      if (!width || !height) return;
+      var targetCount = width < 768 ? 300 : 700;
+      var aspect = width / height;
+      var rows = Math.max(1, Math.round(Math.sqrt(targetCount / aspect)));
+      var cols = Math.max(1, Math.round(targetCount / rows));
+      var cellW = width / cols;
+      var cellH = height / rows;
+
+      for (var r = 0; r < rows; r++) {
+        for (var c = 0; c < cols; c++) {
+          var bx = (c + 0.16 + Math.random() * 0.68) * cellW;
+          var by = (r + 0.16 + Math.random() * 0.68) * cellH;
+          var nx = bx / width;
+          var ny = by / height;
+          particles.push({
+            bx: bx,
+            by: by,
+            colorMix: Math.max(0, Math.min(1, nx * 0.58 + ny * 0.42 + (Math.random() - 0.5) * 0.28)),
+            phaseX: Math.random() * Math.PI * 2,
+            phaseY: Math.random() * Math.PI * 2,
+            phaseS: Math.random() * Math.PI * 2,
+            scaleSeed: 0.86 + Math.random() * 0.32
+          });
+        }
+      }
+      lastCountTarget = targetCount;
+    }
+
+    function renderFrame(dt) {
+      if (!width || !height) return;
+      simTime += dt;
+
+      var now = performance.now ? performance.now() : Date.now();
+      var usingDrift = !pointerActive || (now - lastPointerTime > 3600);
+      if (usingDrift) {
+        var cx = width * 0.5;
+        var cy = height * 0.48;
+        var driftRx = Math.min(width * 0.22, 220);
+        var driftRy = Math.min(height * 0.18, 120);
+        targetX = cx + Math.sin(simTime * 0.42) * driftRx + Math.cos(simTime * 0.27) * (driftRx * 0.35);
+        targetY = cy + Math.cos(simTime * 0.34) * driftRy + Math.sin(simTime * 0.51) * (driftRy * 0.3);
+      }
+
+      if (dt > 0) {
+        var ease = 1 - Math.pow(0.95, Math.min(dt, 0.05) * 60);
+        ringX += (targetX - ringX) * ease;
+        ringY += (targetY - ringY) * ease;
+      }
+
+      ctx.clearRect(0, 0, width, height);
+      ctx.lineCap = 'round';
+
+      var stops = isDark ? DARK_STOPS : LIGHT_STOPS;
+      var c0 = stops[0], c1 = stops[1], c2 = stops[2];
+      var baseRadius = Math.max(88, Math.min(198, Math.min(width, height) * 0.24));
+      var ringRadius = baseRadius + Math.sin(simTime * 0.85) * 10;
+      var bandWidth = Math.max(56, ringRadius * 0.54);
+
+      for (var i = 0; i < particles.length; i++) {
+        var p = particles[i];
+        var sx = p.bx + Math.sin(simTime * 0.72 + p.phaseX) * 4.5;
+        var sy = p.by + Math.cos(simTime * 0.64 + p.phaseY) * 4.5;
+
+        var dx = sx - ringX;
+        var dy = sy - ringY;
+        var dist = Math.sqrt(dx * dx + dy * dy) || 0.001;
+        var nx = dx / dist;
+        var ny = dy / dist;
+
+        var edgeDist = Math.abs(dist - ringRadius);
+        var u = Math.max(0, 1 - edgeDist / bandWidth);
+        var ringFocus = u * u * (3 - 2 * u);
+
+        var push = ringFocus * 16;
+        var px = sx + nx * push;
+        var py = sy + ny * push;
+
+        var shimmer = 0.5 + 0.5 * Math.sin(simTime * 1.35 + p.phaseS);
+        var baseAlpha = isDark ? (0.09 + shimmer * 0.06) : (0.07 + shimmer * 0.05);
+        var boostAlpha = isDark ? 0.44 : 0.34;
+        var alpha = baseAlpha + ringFocus * boostAlpha;
+
+        var halfLen = (2.1 + ringFocus * 4.5) * p.scaleSeed;
+        var thickness = (1.6 + ringFocus * 1.55) * p.scaleSeed;
+
+        var hx = nx * halfLen;
+        var hy = ny * halfLen;
+
+        var colorShift = 0.5 + 0.5 * Math.sin(simTime * 0.32 + p.colorMix * 3.14);
+        var ct = Math.max(0, Math.min(1, p.colorMix * 0.72 + colorShift * 0.28));
+        var cr, cg, cb;
+        if (ct < 0.5) {
+          var t0 = ct * 2;
+          cr = Math.round(c0[0] + (c1[0] - c0[0]) * t0);
+          cg = Math.round(c0[1] + (c1[1] - c0[1]) * t0);
+          cb = Math.round(c0[2] + (c1[2] - c0[2]) * t0);
+        } else {
+          var t1 = (ct - 0.5) * 2;
+          cr = Math.round(c1[0] + (c2[0] - c1[0]) * t1);
+          cg = Math.round(c1[1] + (c2[1] - c1[1]) * t1);
+          cb = Math.round(c1[2] + (c2[2] - c1[2]) * t1);
+        }
+
+        ctx.lineWidth = thickness;
+        ctx.strokeStyle = 'rgba(' + cr + ',' + cg + ',' + cb + ',' + alpha.toFixed(3) + ')';
+        ctx.beginPath();
+        ctx.moveTo(px - hx, py - hy);
+        ctx.lineTo(px + hx, py + hy);
+        ctx.stroke();
+      }
+    }
+
+    function tick(ts) {
+      if (reducedMotion || !heroVisible || document.hidden) {
+        rafId = null;
+        return;
+      }
+      var dt = lastFrameTime ? Math.min(0.05, Math.max(0, (ts - lastFrameTime) / 1000)) : 0.016;
+      lastFrameTime = ts;
+      renderFrame(dt);
+      rafId = requestAnimationFrame(tick);
+    }
+
+    function start() {
+      if (reducedMotion) {
+        stop();
+        renderFrame(0);
+        return;
+      }
+      if (!heroVisible || document.hidden || rafId !== null) return;
+      lastFrameTime = 0;
+      rafId = requestAnimationFrame(tick);
+    }
+
+    function stop() {
+      if (rafId !== null) {
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+    }
+
+    function resize() {
+      var rect = hero.getBoundingClientRect();
+      var nextW = Math.max(1, Math.round(rect.width));
+      var nextH = Math.max(1, Math.round(rect.height));
+      var nextDpr = Math.min(window.devicePixelRatio || 1, 2);
+      var nextTarget = nextW < 768 ? 300 : 700;
+
+      if (width && Math.abs(nextW - width) <= 4 && Math.abs(nextH - height) <= 24 && nextDpr === dpr && nextTarget === lastCountTarget) {
+        return;
+      }
+
+      var firstInit = width === 0;
+      width = nextW;
+      height = nextH;
+      dpr = nextDpr;
+
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      if (firstInit) {
+        ringX = width * 0.5;
+        ringY = height * 0.48;
+        targetX = ringX;
+        targetY = ringY;
+      } else {
+        ringX = Math.max(0, Math.min(width, ringX));
+        ringY = Math.max(0, Math.min(height, ringY));
+      }
+
+      buildParticles();
+      if (reducedMotion) renderFrame(0);
+    }
+
+    hero.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch' || reducedMotion) return;
+      var rect = hero.getBoundingClientRect();
+      targetX = e.clientX - rect.left;
+      targetY = e.clientY - rect.top;
+      pointerActive = true;
+      lastPointerTime = performance.now ? performance.now() : Date.now();
+    }, { passive: true });
+
+    hero.addEventListener('pointerleave', function () {
+      pointerActive = false;
+    }, { passive: true });
+
+    onThemeChange = function (t) {
+      isDark = t === 'dark';
+      if (reducedMotion || rafId === null) renderFrame(0);
+    };
+
+    if ('IntersectionObserver' in window) {
+      var heroObserver = new IntersectionObserver(function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          heroVisible = entries[i].isIntersecting;
+        }
+        if (heroVisible && !document.hidden) start();
+        else stop();
+      }, { threshold: 0 });
+      heroObserver.observe(hero);
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop();
+      else if (heroVisible) start();
+    });
+
+    if (motionQuery && motionQuery.addEventListener) {
+      motionQuery.addEventListener('change', function (e) {
+        reducedMotion = e.matches;
+        if (reducedMotion) {
+          stop();
+          renderFrame(0);
+        } else {
+          start();
+        }
+      });
+    }
+
+    var resizeTimer = null;
+    if ('ResizeObserver' in window) {
+      var heroResizeObserver = new ResizeObserver(function () {
+        if (resizeTimer) clearTimeout(resizeTimer);
+        resizeTimer = window.setTimeout(resize, 60);
+      });
+      heroResizeObserver.observe(hero);
+    }
+    window.addEventListener('resize', function () {
+      if (resizeTimer) clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(resize, 120);
+    }, { passive: true });
+
+    resize();
+    start();
+  })();
 })();
 </script>
 </body>
