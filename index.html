@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mythreyan S | Software Engineer | Full-Stack Development &amp; DevOps</title>
-<meta name="description" content="Mythreyan S is a final-year B.E. Computer Science student and aspiring Software Engineer building full-stack web apps with Python, Django, FastAPI and React.js, and shipping them with Docker and GitHub Actions.">
+<title>Mythreyan S | Full Stack Software Engineer</title>
+<meta name="description" content="Mythreyan S is a final-year B.E. Computer Science student and Full Stack Software Engineer building full-stack web apps with Python, Django, FastAPI and React, and shipping them with Docker and GitHub Actions.">
 <meta name="author" content="Mythreyan S">
 <link rel="canonical" href="https://mythreyan26.github.io/Portfolio/">
 <meta name="theme-color" content="#F8F9FC">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mythreyan S | Software Engineer | Full-Stack Development &amp; DevOps">
-<meta property="og:description" content="Full-stack web apps in Python, Django and React.js shipped with Docker and GitHub Actions CI/CD. Explore ShopKart, CI/CD Pipeline and KIN.">
+<meta property="og:title" content="Mythreyan S | Full Stack Software Engineer">
+<meta property="og:description" content="Full-stack web apps in Python, Django and React shipped with Docker and GitHub Actions CI/CD. Explore ShopKart, CI/CD Pipeline and KIN.">
 <meta property="og:url" content="https://mythreyan26.github.io/Portfolio/">
 <meta property="og:image" content="https://mythreyan26.github.io/Portfolio/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mythreyan S — Software Engineer portfolio preview">
+<meta property="og:image:alt" content="Mythreyan S — Full Stack Software Engineer portfolio preview">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mythreyan S | Software Engineer | Full-Stack Development &amp; DevOps">
+<meta name="twitter:title" content="Mythreyan S | Full Stack Software Engineer">
 <meta name="twitter:description" content="Python, Django, React.js, Docker and GitHub Actions CI/CD. Live project: ShopKart.">
 <meta name="twitter:image" content="https://mythreyan26.github.io/Portfolio/assets/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E42DB'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
@@ -38,7 +38,7 @@ try {
   "@type": "Person",
   "name": "Mythreyan S",
   "url": "https://mythreyan26.github.io/Portfolio/",
-  "jobTitle": "Software Engineer",
+  "jobTitle": "Full Stack Software Engineer",
   "email": "mailto:mythreyan.vnb@gmail.com",
   "address": {
     "@type": "PostalAddress",
@@ -106,14 +106,14 @@ try {
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:78px}
+html{scroll-behavior:smooth}
 body{
   margin:0;
   background:var(--bg);
   color:var(--ink);
   font:400 1rem/1.62 var(--body);
   -webkit-font-smoothing:antialiased;
-  padding-bottom:104px;
+  padding-bottom:96px;
   overflow-x:hidden;
   transition:background-color .25s var(--ease),color .25s var(--ease);
 }
@@ -130,8 +130,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 }
 .skip:focus{left:1rem}
 svg.i{width:1.12em;height:1.12em;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
-section{padding:clamp(3.25rem,7.5vw,5.5rem) 0;scroll-margin-top:68px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+section{padding:clamp(56px,7vw,88px) 0;scroll-margin-top:76px}
 h1,h2,h3{font-family:var(--head);margin:0;letter-spacing:-.025em;line-height:1.08}
 h2{font-size:clamp(1.95rem,4.8vw,2.9rem);font-weight:600;text-align:center;margin-bottom:2rem}
 h1>span:not(.sw){color:var(--ink)}
@@ -164,8 +164,9 @@ h2>span:not(.sw){color:var(--soft)}
   transition:background-color .16s,color .16s;
 }
 .top-nav a:hover,.top-nav a.on{background:var(--accent-soft);color:var(--accent)}
-@media(min-width:820px){.top-nav{display:flex}}
 .top-actions{display:flex;align-items:center;gap:.5rem}
+.top-actions .btn{white-space:nowrap}
+@media(max-width:420px){.topbar .btn.sm{padding:.42rem .75rem;font-size:.82rem}}
 .icon-btn{
   display:grid;place-items:center;width:40px;height:40px;border-radius:50%;
   border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;
@@ -197,7 +198,7 @@ h2>span:not(.sw){color:var(--soft)}
 .hero{
   min-height:calc(100svh - 60px);
   display:grid;grid-template-columns:minmax(0,1fr);place-items:center;
-  text-align:center;position:relative;overflow:hidden;padding:3rem 0 5.5rem;
+  text-align:center;position:relative;overflow:hidden;padding:32px 0;
 }
 .hero .wrap{position:relative;z-index:1;width:100%;min-width:0}
 #pf{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0;transition:opacity .8s ease}
@@ -207,40 +208,43 @@ h2>span:not(.sw){color:var(--soft)}
 .sw>i{display:inline-block;font-style:normal;transform:translateY(108%);transition:transform .85s var(--ease);transition-delay:calc(var(--i)*50ms)}
 .go .sw>i,.on .sw>i{transform:none}
 
-.avatar-wrap{margin:0 auto 1.25rem;width:108px;height:108px;position:relative}
+.avatar-wrap{margin:0 auto 24px;width:120px;height:120px;position:relative}
 .avatar-fallback{
-  width:108px;height:108px;border-radius:50%;display:grid;place-items:center;
+  width:120px;height:120px;border-radius:50%;display:grid;place-items:center;
   background:var(--accent-soft);border:2px solid var(--accent);
-  color:var(--accent);font:700 2rem var(--head);letter-spacing:-.03em;
+  color:var(--accent);font:700 2.15rem var(--head);letter-spacing:-.03em;
   box-shadow:var(--shadow-sm);
 }
 .photo{
-  position:absolute;inset:0;width:108px;height:108px;border-radius:50%;
+  width:120px;height:120px;border-radius:50%;
   object-fit:cover;border:3px solid var(--accent);display:block;
+  box-shadow:var(--shadow-sm);
 }
-h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;letter-spacing:-.03em}
+h1{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:600;line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
 .role{
-  font:500 clamp(1.06rem,2.4vw,1.45rem) var(--head);color:var(--mute);
-  margin:.9rem 0 .45rem;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;row-gap:.2rem;
+  font:500 clamp(1.0625rem,2.2vw,1.375rem) var(--head);color:var(--mute);
+  margin:16px auto 8px;max-width:60ch;
 }
-.role i{font-style:normal;color:var(--accent);margin:0 .55rem;opacity:.85}
-.role span{white-space:nowrap}
-.tag2{color:var(--soft);font-weight:600;font-size:.96rem;margin:0 0 1.05rem}
+.tag2{color:var(--soft);font-weight:600;font-size:.96rem;margin:0 auto 24px;max-width:60ch}
 .chip{
-  display:inline-flex;align-items:center;gap:.55rem;margin:0 auto 1.65rem;max-width:100%;
-  padding:.36rem .95rem;border-radius:9999px;border:1px solid var(--line);
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;margin:0 auto 24px;max-width:100%;
+  padding:.38rem .95rem;border-radius:9999px;border:1px solid var(--line);
   background:var(--card);font-size:.9rem;color:var(--mute);box-shadow:var(--shadow-sm);
 }
+@media(min-width:768px){.chip{white-space:nowrap}}
 .chip-dot{width:.52rem;height:.52rem;border-radius:50%;background:var(--ok);flex-shrink:0;box-shadow:0 0 0 3px rgba(34,197,94,.2)}
-.btns{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
-.soc{display:flex;gap:.75rem;justify-content:center;margin-top:1.4rem}
+.btns{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.hero .btns .btn{min-height:48px;min-width:176px;padding:12px 24px}
+.soc{display:flex;gap:16px;justify-content:center;margin-top:24px}
 .soc a{
   display:grid;place-items:center;width:44px;height:44px;border-radius:50%;
   border:1px solid var(--line);background:var(--card);color:var(--ink);
   transition:border-color .18s,color .18s,transform .18s var(--ease);
 }
 .soc a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
-@media(max-width:480px){.hero{padding:1.25rem 0 6rem}.avatar-wrap,.avatar-fallback,.photo{width:84px;height:84px}.avatar-wrap{margin-bottom:.85rem}.avatar-fallback{font-size:1.55rem}.chip{margin-bottom:1.1rem}.hero .btns{gap:.45rem}.hero .btn{padding:.5rem .78rem;font-size:.85rem;gap:.38rem}.soc{margin-top:.95rem}}
+@media(max-width:767px){.hero{padding:24px 0 96px}.avatar-wrap,.avatar-fallback,.photo{width:96px;height:96px}.avatar-wrap{margin-bottom:16px}.avatar-fallback{font-size:1.75rem}.tag2,.chip{margin-bottom:16px}.soc{margin-top:16px}}
+@media(max-width:480px){.hero .btns{flex-direction:column;gap:12px;max-width:320px;margin:0 auto}.hero .btns .btn{width:100%;min-width:0}}
+@media(max-height:500px){.hero{padding:16px 0}.avatar-wrap,.avatar-fallback,.photo{width:72px;height:72px}.avatar-wrap{margin-bottom:8px}.avatar-fallback{font-size:1.35rem}h1{font-size:clamp(2rem,4.5vw,2.75rem)}.role{margin:8px auto 4px}.tag2,.chip{margin-bottom:12px}.hero .btns .btn{min-height:42px;padding:8px 20px}.soc{margin-top:12px}}
 
 .in>*{animation:up .65s var(--ease) both}
 .in>*:nth-child(2){animation-delay:.06s}.in>*:nth-child(3){animation-delay:.12s}
@@ -253,10 +257,12 @@ h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;lette
 .rv.on{opacity:1;transform:none}
 
 /* About */
-.about{display:grid;grid-template-columns:1.85fr 1fr;gap:1.25rem}
+.about{display:grid;grid-template-columns:1.85fr 1fr;gap:20px;align-items:stretch}
 @media(max-width:780px){.about{grid-template-columns:1fr}}
+.about>.card{height:100%}
 .about h3,.side h3{font-size:1.2rem;color:var(--accent);margin-bottom:.75rem}
 .about p{margin:0 0 .9rem}
+.about p:last-of-type{margin-bottom:0}
 .about-stats{
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin-top:1.2rem;
   padding-top:1.1rem;border-top:1px solid var(--line);
@@ -268,7 +274,7 @@ h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;lette
 .kv b{display:block;color:var(--ink);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.15rem}
 
 /* Experience Timeline */
-.tl{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line);display:grid;gap:1.25rem}
+.tl{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line);display:grid;gap:20px}
 .tl>li{position:relative}
 .tl>li:before{
   content:"";position:absolute;left:calc(-1.6rem - 7px);top:1.55rem;
@@ -279,6 +285,7 @@ h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;lette
 .meta{color:var(--mute);font-size:.9rem;text-align:right}
 @media(max-width:560px){.meta{text-align:left}}
 .org{font:600 1.02rem var(--head);color:var(--accent);margin:.2rem 0 .5rem}
+.tl p{margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0;padding:0;list-style:none}
 .chips li{
   font-size:.82rem;font-weight:600;padding:.22rem .68rem;border-radius:9999px;
@@ -286,8 +293,8 @@ h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;lette
 }
 
 /* Projects */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.25rem}
-.pc{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px;align-items:stretch}
+.pc{display:flex;flex-direction:column;padding:0;overflow:hidden;height:100%}
 .pc-media{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:var(--surface-alt)}
 .pc picture,.pc img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;transition:transform .45s var(--ease)}
 .pc:hover .pc-media img{transform:scale(1.03)}
@@ -305,31 +312,40 @@ dialog{
   border-radius:20px;background:var(--card);color:var(--ink);box-shadow:var(--shadow-md);
 }
 dialog::backdrop{background:rgba(10,12,18,.68);backdrop-filter:blur(5px)}
-.dh{display:flex;justify-content:space-between;align-items:center;padding:.95rem 1.25rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.35rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
 .dh h3{font-size:1.1rem}
+.dh-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
 .dg{display:grid;gap:1rem;padding:1.2rem}
 .dg img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+dialog.resume-modal{
+  width:min(960px,94vw);height:min(88svh,880px);max-height:92svh;
+  border-radius:36px;overflow:hidden;display:none;flex-direction:column;
+}
+dialog.resume-modal[open]{display:flex}
+.resume-frame{width:100%;flex:1;border:0;background:var(--surface-alt);display:block}
 
 /* Skills & Education */
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1.15rem}
-.sk .card{text-align:center}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px;align-items:stretch}
+.sk .card{text-align:center;height:100%}
 .sk .ic{
   width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
   margin:0 auto .85rem;background:var(--accent-soft);color:var(--accent);
 }
 .sk h3{font-size:1.08rem;margin-bottom:.7rem}
 .sk .chips{justify-content:center;margin:0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
 @media(max-width:780px){.two{grid-template-columns:1fr}}
+.two .card{height:100%}
 .two h3{font-size:1.15rem;color:var(--accent);margin-bottom:.6rem}
 .two p{margin:.15rem 0 .95rem;color:var(--mute)}
 .two p:last-child{margin-bottom:0}
 .two p b{color:var(--ink);display:block}
 
 /* Contact */
-.contact{display:grid;grid-template-columns:1fr 1.65fr;gap:1.25rem}
+.contact{display:grid;grid-template-columns:1fr 1.65fr;gap:20px;align-items:stretch}
 @media(max-width:820px){.contact{grid-template-columns:1fr}}
-.cinfo{display:grid;gap:1rem;align-content:start}
+.cinfo{display:grid;gap:16px;align-content:start}
+.contact>form{height:100%}
 .cinfo-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
 .cinfo .card h3{display:flex;align-items:center;gap:.55rem;font-size:1.02rem;margin-bottom:.25rem}
 .cinfo .card h3 svg{color:var(--accent)}
@@ -378,6 +394,8 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
   opacity:0;pointer-events:none;transition:opacity .18s;white-space:nowrap;box-shadow:var(--shadow-sm);
 }
 .dock a:hover span,.dock a:focus-visible span{opacity:1}
+@media(min-width:768px){body{padding-bottom:0}.top-nav{display:flex}.dock{display:none}}
+@media(min-width:768px) and (max-width:900px){.topbar-in{gap:.5rem}.top-nav a{padding:.36rem .55rem;font-size:.86rem}.top-actions .btn.sm{padding:.38rem .72rem;font-size:.84rem}}
 
 .sr{position:absolute;left:-9999px}
 @media(prefers-reduced-motion:reduce){
@@ -402,7 +420,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
+<symbol id="ic-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
 <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
 <symbol id="work" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></symbol>
 <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
@@ -410,7 +428,8 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
 <symbol id="gh" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 00-1-2.6c3.1-.3 6.4-1.5 6.4-7A5.4 5.4 0 0020 4.8 5 5 0 0019.9 1S18.7.7 16 2.5a13.4 13.4 0 00-7 0C6.3.7 5.1 1 5.1 1A5 5 0 005 4.8a5.4 5.4 0 00-1.4 3.7c0 5.4 3.3 6.7 6.4 7a3.4 3.4 0 00-1 2.6V22"/></symbol>
 <symbol id="in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 110 4 2 2 0 010-4z"/></symbol>
-<symbol id="dl" viewBox="0 0 24 24"><path d="M12 3v12m-5-4l5 5 5-5M4 21h16"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
 <symbol id="ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></symbol>
 <symbol id="code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
 <symbol id="srv" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01"/></symbol>
@@ -439,8 +458,8 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         <svg class="i" data-th-icon="moon"><use href="#moon"/></svg>
         <svg class="i" data-th-icon="sun" hidden><use href="#sun"/></svg>
       </button>
-      <a class="btn sm p" href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf">
-        <svg class="i"><use href="#dl"/></svg><span>Resume</span>
+      <a class="btn sm p js-resume" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener">
+        <svg class="i" aria-hidden="true"><use href="#eye"/></svg><span>View Resume</span>
       </a>
     </div>
   </div>
@@ -451,18 +470,16 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
   <canvas id="pf" aria-hidden="true"></canvas>
   <div class="wrap in">
     <div class="avatar-wrap">
-      <div class="avatar-fallback" aria-hidden="true">MS</div>
-      <!-- Optional portrait slot: drop photo at assets/me.jpg and uncomment below -->
-      <!-- <img class="photo" src="assets/me.jpg" alt="Portrait of Mythreyan S" width="108" height="108"> -->
+      <div class="avatar-fallback" aria-hidden="true" hidden>MS</div>
+      <img class="photo" src="assets/me.jpg" alt="Portrait of Mythreyan S" width="120" height="120" decoding="async" onload="this.hidden=false;this.previousElementSibling.hidden=true" onerror="this.hidden=true;this.previousElementSibling.hidden=false">
     </div>
     <h1><span>Mythreyan S</span></h1>
-    <p class="role"><span>Software Engineer</span><i>|</i><span>Full Stack Development</span><i>|</i><span>DevOps</span></p>
-    <p class="tag2">Python &middot; Django &middot; React.js &middot; Docker &middot; GitHub Actions</p>
+    <p class="role">Full Stack Software Engineer</p>
+    <p class="tag2">Python &middot; Django &middot; React &middot; Docker &middot; GitHub Actions</p>
     <p class="chip"><span class="chip-dot" aria-hidden="true"></span><span>Open to entry-level roles and internships &middot; Remote friendly</span></p>
     <div class="btns">
-      <a class="btn p" href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf"><svg class="i"><use href="#dl"/></svg>Download CV</a>
-      <a class="btn" href="#projects"><svg class="i"><use href="#grid"/></svg>View projects</a>
-      <a class="btn" href="#contact"><svg class="i"><use href="#mail"/></svg>Get in touch</a>
+      <a class="btn p js-resume" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#eye"/></svg>View Resume</a>
+      <a class="btn" href="#contact"><svg class="i" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
     </div>
     <div class="soc">
       <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="i"><use href="#gh"/></svg></a>
@@ -606,7 +623,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
   <div class="wrap">
     <h2 class="rv">Technical <span>skills</span></h2>
     <div class="sk">
-      <div class="card rv"><div class="ic"><svg class="i"><use href="#srv"/></svg></div><h3>Backend</h3><ul class="chips"><li>Python</li><li>Java</li><li>Django</li><li>Flask</li><li>FastAPI</li><li>REST APIs</li><li>Gunicorn</li></ul></div>
+      <div class="card rv"><div class="ic"><svg class="i"><use href="#srv"/></svg></div><h3>Backend</h3><ul class="chips"><li>Python</li><li>Django</li><li>Flask</li><li>FastAPI</li><li>REST APIs</li><li>Gunicorn</li></ul></div>
       <div class="card rv"><div class="ic"><svg class="i"><use href="#code"/></svg></div><h3>Frontend</h3><ul class="chips"><li>JavaScript</li><li>React.js</li><li>Tailwind CSS</li><li>Alpine.js</li><li>HTML5</li><li>CSS3</li></ul></div>
       <div class="card rv"><div class="ic"><svg class="i"><use href="#box"/></svg></div><h3>DevOps</h3><ul class="chips"><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>CI/CD</li><li>Linux CLI</li></ul></div>
       <div class="card rv"><div class="ic"><svg class="i"><use href="#db"/></svg></div><h3>Databases</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>SQL</li></ul></div>
@@ -657,6 +674,15 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
           <h3><svg class="i"><use href="#pin"/></svg>Location</h3>
           <p>Vaniyambadi, Tamil Nadu, India &middot; Remote friendly</p>
         </div>
+        <div class="card">
+          <div class="cinfo-row">
+            <div>
+              <h3><svg class="i" aria-hidden="true"><use href="#doc"/></svg>Resume</h3>
+              <p>Updated curriculum vitae</p>
+            </div>
+            <a class="btn sm p js-resume" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#eye"/></svg>View Resume</a>
+          </div>
+        </div>
       </div>
       <form class="card rv" id="cf" novalidate>
         <h3>Send a message</h3>
@@ -681,14 +707,14 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
       <a href="#projects">Projects</a>
       <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="assets/MYTHREYAN_S_ResumeNew.pdf" download="MYTHREYAN_S_ResumeNew.pdf">Resume</a>
+      <a class="js-resume" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener">View Resume</a>
     </nav>
     <span>&copy; 2026 Mythreyan S</span>
   </div>
 </footer>
 
 <nav class="dock" aria-label="Section dock">
-  <a href="#home" class="on" aria-label="Home"><svg class="i"><use href="#home"/></svg><span>Home</span></a>
+  <a href="#home" aria-label="Home"><svg class="i"><use href="#ic-home"/></svg><span>Home</span></a>
   <a href="#about" aria-label="About"><svg class="i"><use href="#user"/></svg><span>About</span></a>
   <a href="#experience" aria-label="Experience"><svg class="i"><use href="#work"/></svg><span>Experience</span></a>
   <a href="#projects" aria-label="Projects"><svg class="i"><use href="#grid"/></svg><span>Projects</span></a>
@@ -698,6 +724,17 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <dialog id="md" aria-labelledby="mt">
   <div class="dh"><h3 id="mt">Project gallery</h3><button class="btn sm" type="button" id="mc" aria-label="Close gallery">Close</button></div>
   <div class="dg" id="mg"></div>
+</dialog>
+
+<dialog id="rd" class="resume-modal" aria-labelledby="rt">
+  <div class="dh">
+    <h3 id="rt">Resume</h3>
+    <div class="dh-actions">
+      <a class="btn sm" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener">Open in new tab</a>
+      <button class="btn sm" type="button" id="rc" aria-label="Close resume">Close</button>
+    </div>
+  </div>
+  <iframe class="resume-frame" id="rf" title="Resume of Mythreyan S" loading="lazy"></iframe>
 </dialog>
 
 <script>
@@ -758,28 +795,52 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     });
   })();
 
-  // Scroll-spy for both Top Nav and Bottom Dock (includes #skills for Top Nav)
+  // Portrait fallback check if broken before listener init
+  var photoEl = document.querySelector('.photo');
+  if (photoEl && photoEl.complete && photoEl.naturalWidth === 0) {
+    photoEl.hidden = true;
+    if (photoEl.previousElementSibling) photoEl.previousElementSibling.hidden = false;
+  }
+
+  // Scroll-spy matched to visible section with sticky header offset (none active at top of hero)
   var dockLinks = $('.dock a');
   var topLinks = $('.top-nav a');
-  if ('IntersectionObserver' in window) {
-    var secObserver = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (e.isIntersecting) {
-          var id = '#' + e.target.id;
-          topLinks.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === id); });
-          if (id === '#skills') {
-            dockLinks.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#projects'); });
-          } else {
-            dockLinks.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === id); });
-          }
+  var spySections = ['about', 'experience', 'projects', 'skills', 'education', 'contact']
+    .map(function (sid) { return document.getElementById(sid); })
+    .filter(Boolean);
+  function updateNavActive() {
+    var headerEl = document.querySelector('.topbar');
+    var offset = (headerEl ? headerEl.getBoundingClientRect().height : 60) + 48;
+    var scrollY = window.scrollY || window.pageYOffset || 0;
+    var activeId = '';
+    if (scrollY > 40 && scrollY + window.innerHeight >= document.documentElement.scrollHeight - 80) {
+      activeId = '#contact';
+    } else {
+      for (var idx = spySections.length - 1; idx >= 0; idx--) {
+        if (spySections[idx].getBoundingClientRect().top <= offset) {
+          activeId = '#' + spySections[idx].id;
+          break;
         }
-      });
-    }, { rootMargin: '-32% 0px -55% 0px' });
-    ['home', 'about', 'experience', 'projects', 'skills', 'contact'].forEach(function (sid) {
-      var el = document.getElementById(sid);
-      if (el) secObserver.observe(el);
+      }
+    }
+    topLinks.forEach(function (a) {
+      var href = a.getAttribute('href');
+      a.classList.toggle('on', href === activeId || (activeId === '#education' && href === '#skills'));
+    });
+    dockLinks.forEach(function (a) {
+      var href = a.getAttribute('href');
+      a.classList.toggle('on', Boolean(activeId) && (href === activeId || ((activeId === '#skills' || activeId === '#education') && href === '#projects')));
     });
   }
+  var spyTicking = false;
+  function scheduleSpy() {
+    if (spyTicking) return;
+    spyTicking = true;
+    requestAnimationFrame(function () { spyTicking = false; updateNavActive(); });
+  }
+  window.addEventListener('scroll', scheduleSpy, { passive: true });
+  window.addEventListener('resize', scheduleSpy, { passive: true });
+  updateNavActive();
 
   // Immediate smooth IntersectionObserver reveal (ensures zero stuck-hidden headings/cards)
   var rvs = $('.rv');
@@ -943,6 +1004,33 @@ else go();
   });
   document.getElementById('mc').addEventListener('click', function () { dl.close(); });
   dl.addEventListener('click', function (e) { if (e.target === dl) dl.close(); });
+
+  // Resume View Modal (>= 768px opens dialog, < 768px opens PDF in new tab)
+  var rd = document.getElementById('rd'), rf = document.getElementById('rf'), rc = document.getElementById('rc');
+  var lastResumeTrigger = null;
+  function setScrollLock(locked) {
+    document.documentElement.style.overflow = locked ? 'hidden' : '';
+    document.body.style.overflow = locked ? 'hidden' : '';
+  }
+  if (rd && rf) {
+    $('.js-resume').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        if (window.innerWidth >= 768 && rd.showModal) {
+          e.preventDefault();
+          lastResumeTrigger = btn;
+          if (!rf.getAttribute('src')) rf.setAttribute('src', 'assets/MYTHREYAN_S_ResumeNew.pdf#view=FitH&toolbar=0');
+          setScrollLock(true);
+          rd.showModal();
+        }
+      });
+    });
+    if (rc) rc.addEventListener('click', function () { rd.close(); });
+    rd.addEventListener('click', function (e) { if (e.target === rd) rd.close(); });
+    rd.addEventListener('close', function () {
+      setScrollLock(false);
+      if (lastResumeTrigger && lastResumeTrigger.focus) lastResumeTrigger.focus();
+    });
+  }
 
   // Copy Email Button
   var copyBtn = document.getElementById('copy-email');
