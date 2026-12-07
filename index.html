@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="Mythreyan S | Full Stack Software Engineer">
 <meta name="twitter:description" content="Python, Django, React.js, Docker and GitHub Actions CI/CD. Live project: ShopKart.">
 <meta name="twitter:image" content="https://mythreyan26.github.io/Portfolio/assets/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E42DB'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%232E42DB'/%3E%3C/svg%3E">
 <script>
 try {
   var t = localStorage.getItem('pf-theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
@@ -150,12 +150,8 @@ h2>span:not(.sw){color:var(--soft)}
   min-height:60px;padding-top:env(safe-area-inset-top);
 }
 .brand{
-  display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;
+  display:inline-flex;align-items:center;text-decoration:none;
   font:700 .98rem var(--head);letter-spacing:-.01em;flex-shrink:0;
-}
-.brand-badge{
-  display:grid;place-items:center;width:32px;height:32px;border-radius:10px;
-  background:var(--accent);color:var(--accent-ink);font-size:.82rem;font-weight:800;
 }
 .top-nav{display:none;align-items:center;gap:.2rem}
 .top-nav a{
@@ -209,12 +205,6 @@ h2>span:not(.sw){color:var(--soft)}
 .go .sw>i,.on .sw>i{transform:none}
 
 .avatar-wrap{margin:0 auto 24px;width:120px;height:120px;position:relative}
-.avatar-fallback{
-  width:120px;height:120px;border-radius:50%;display:grid;place-items:center;
-  background:var(--accent-soft);border:2px solid var(--accent);
-  color:var(--accent);font:700 2.15rem var(--head);letter-spacing:-.03em;
-  box-shadow:var(--shadow-sm);
-}
 .photo{
   width:120px;height:120px;border-radius:50%;
   object-fit:cover;border:3px solid var(--accent);display:block;
@@ -242,9 +232,9 @@ h1{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:600;line-height:1.05;letter-sp
   transition:border-color .18s,color .18s,transform .18s var(--ease);
 }
 .soc a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
-@media(max-width:767px){.hero{padding:24px 0 96px}.avatar-wrap,.avatar-fallback,.photo{width:96px;height:96px}.avatar-wrap{margin-bottom:16px}.avatar-fallback{font-size:1.75rem}.tag2,.chip{margin-bottom:16px}.soc{margin-top:16px}}
+@media(max-width:767px){.hero{padding:24px 0 96px}.avatar-wrap,.photo{width:96px;height:96px}.avatar-wrap{margin-bottom:16px}.tag2,.chip{margin-bottom:16px}.soc{margin-top:16px}}
 @media(max-width:480px){.hero .btns{flex-direction:column;gap:12px;max-width:320px;margin:0 auto}.hero .btns .btn{width:100%;min-width:0}}
-@media(max-height:500px){.hero{padding:16px 0}.avatar-wrap,.avatar-fallback,.photo{width:72px;height:72px}.avatar-wrap{margin-bottom:8px}.avatar-fallback{font-size:1.35rem}h1{font-size:clamp(2rem,4.5vw,2.75rem)}.role{margin:8px auto 4px}.tag2,.chip{margin-bottom:12px}.hero .btns .btn{min-height:42px;padding:8px 20px}.soc{margin-top:12px}}
+@media(max-height:500px){.hero{padding:16px 0}.avatar-wrap,.photo{width:72px;height:72px}.avatar-wrap{margin-bottom:8px}h1{font-size:clamp(2rem,4.5vw,2.75rem)}.role{margin:8px auto 4px}.tag2,.chip{margin-bottom:12px}.hero .btns .btn{min-height:42px;padding:8px 20px}.soc{margin-top:12px}}
 
 .in>*{animation:up .65s var(--ease) both}
 .in>*:nth-child(2){animation-delay:.06s}.in>*:nth-child(3){animation-delay:.12s}
@@ -286,6 +276,8 @@ h1{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:600;line-height:1.05;letter-sp
 @media(max-width:560px){.meta{text-align:left}}
 .org{font:600 1.02rem var(--head);color:var(--accent);margin:.2rem 0 .5rem}
 .tl p{margin:0}
+.tl ul.f{margin:.45rem 0 0;padding-left:1.15rem;color:var(--mute);font-size:.96rem}
+.tl ul.f li{margin:.28rem 0}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0;padding:0;list-style:none}
 .chips li{
   font-size:.82rem;font-weight:600;padding:.22rem .68rem;border-radius:9999px;
@@ -342,6 +334,8 @@ dialog.resume-modal[open]{display:flex}
 .two p b{color:var(--ink);display:block}
 
 /* Contact */
+.contact-status{text-align:center;margin-bottom:16px}
+.contact-status .chip{margin:0 auto}
 .contact{display:grid;grid-template-columns:1fr 1.65fr;gap:20px;align-items:stretch}
 @media(max-width:820px){.contact{grid-template-columns:1fr}}
 .cinfo{display:grid;gap:16px;align-content:start}
@@ -443,7 +437,6 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="#home" aria-label="Mythreyan S home">
-      <span class="brand-badge" aria-hidden="true">MS</span>
       <span>Mythreyan S</span>
     </a>
     <nav class="top-nav" aria-label="Top navigation">
@@ -458,7 +451,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         <svg class="i" data-th-icon="moon"><use href="#moon"/></svg>
         <svg class="i" data-th-icon="sun" hidden><use href="#sun"/></svg>
       </button>
-      <a class="btn sm p js-resume" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener">
+      <a class="btn sm p js-resume" href="assets/Mythreyan_S_Resume.pdf" target="_blank" rel="noopener">
         <svg class="i" aria-hidden="true"><use href="#eye"/></svg><span>View Resume</span>
       </a>
     </div>
@@ -469,16 +462,15 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <section class="hero" id="home">
   <canvas id="pf" aria-hidden="true"></canvas>
   <div class="wrap in">
-    <div class="avatar-wrap">
-      <div class="avatar-fallback" aria-hidden="true" hidden>MS</div>
-      <img class="photo" src="assets/me.jpg" alt="Portrait of Mythreyan S" width="120" height="120" decoding="async" onload="this.hidden=false;this.previousElementSibling.hidden=true" onerror="this.hidden=true;this.previousElementSibling.hidden=false">
+    <div class="avatar-wrap" hidden>
+      <img class="photo" src="assets/me.jpg" alt="Portrait of Mythreyan S" width="120" height="120" decoding="async" onload="this.parentNode.hidden=false" onerror="this.parentNode.remove()">
     </div>
     <h1><span>Mythreyan S</span></h1>
     <p class="role">Full Stack Software Engineer</p>
     <p class="tag2">Python &middot; Django &middot; React &middot; Docker &middot; GitHub Actions</p>
     <p class="chip"><span class="chip-dot" aria-hidden="true"></span><span>Open to entry-level roles and internships &middot; Remote friendly</span></p>
     <div class="btns">
-      <a class="btn p js-resume" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#eye"/></svg>View Resume</a>
+      <a class="btn p js-resume" href="assets/Mythreyan_S_Resume.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#eye"/></svg>View Resume</a>
       <a class="btn" href="#contact"><svg class="i" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
     </div>
     <div class="soc">
@@ -495,8 +487,8 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     <div class="about rv">
       <div class="card">
         <h3>Professional summary</h3>
-        <p>I’m a final-year B.E. Computer Science and Engineering student at P.S.V. College of Engineering and Technology (2023–2027, CGPA 7.5). I build full-stack web applications end to end—from relational schemas and REST APIs to responsive user interfaces—using Python, Django, FastAPI, React.js, and Tailwind CSS.</p>
-        <p>Alongside full-stack development, I’m expanding into DevOps and CI/CD: containerizing Flask/Django services with Docker and Docker Compose, automating Pytest gates in GitHub Actions, and publishing to Docker Hub while completing a remote DevOps internship at Elevate Labs.</p>
+        <p>I’m a final-year B.E. Computer Science student (2023–2027, P.S.V. College of Engineering and Technology, CGPA 7.5). I build and deploy full-stack applications with Python, Django, and JavaScript, including REST APIs, PostgreSQL databases, and responsive UIs, and I automate delivery with GitHub Actions and Docker CI/CD.</p>
+        <p>I shipped ShopKart, a live e-commerce platform, and a tested CI/CD pipeline that publishes to Docker Hub alongside completing a DevOps internship at Elevate Labs.</p>
         <div class="about-stats">
           <div class="stat"><b>7.5 / 10</b><span>B.E. CSE CGPA</span></div>
           <div class="stat"><b>3</b><span>Internships completed / active</span></div>
@@ -520,21 +512,25 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     <h2 class="rv">Professional <span>experience</span></h2>
     <ol class="tl">
       <li class="card rv">
-        <div class="top"><h3>DevOps Intern</h3><div class="meta">From Sep 28, 2026 &middot; 45 days<br>Remote</div></div>
+        <div class="top"><h3>DevOps Intern</h3><div class="meta">28 Sep – 20 Nov 2026<br>Remote</div></div>
         <div class="org">Elevate Labs</div>
-        <p>Implemented automated CI/CD pipelines with GitHub Actions, Docker, and Docker Compose to run automated tests and publish container images to Docker Hub.</p>
+        <ul class="f">
+          <li>Implemented a two-stage CI/CD pipeline (GitHub Actions, Docker) that publishes to Docker Hub.</li>
+          <li>Applied Docker, containerization, and deployment automation to deliver the pipeline end to end.</li>
+          <li>Wrote efficient queries, designed database structures, and optimized data retrieval.</li>
+        </ul>
         <ul class="chips"><li>GitHub Actions</li><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>CI/CD</li></ul>
       </li>
       <li class="card rv">
         <div class="top"><h3>UI/UX Design Intern</h3><div class="meta">Dec 2025 – Jan 2026<br>Remote</div></div>
         <div class="org">SkillSync</div>
-        <p>Conducted user research and translated product requirements into structured wireframes and interactive web prototypes in Figma.</p>
+        <p>Ran user research and turned findings into wireframes and prototypes for web apps with designers.</p>
         <ul class="chips"><li>Figma</li><li>Wireframing</li><li>Prototyping</li><li>User research</li></ul>
       </li>
       <li class="card rv">
-        <div class="top"><h3>Web Development Intern</h3><div class="meta">Mar 2024 &middot; One week<br>Chennai</div></div>
+        <div class="top"><h3>Web Development Intern</h3><div class="meta">March 2024<br>Chennai, Tamil Nadu</div></div>
         <div class="org">NSIC Technical Services Centre</div>
-        <p>Developed responsive web pages using HTML, CSS, and JavaScript and collaborated to resolve front-end layout and technical issues.</p>
+        <p>Built responsive web pages with HTML, CSS, and JavaScript; helped troubleshoot team web projects.</p>
         <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
       </li>
     </ol>
@@ -555,11 +551,11 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         </div>
         <div class="pb">
           <h3>ShopKart</h3>
-          <p>Full-featured Django e-commerce storefront, isolated staff admin portal, REST JSON APIs under <code>/api/</code>, and installable PWA.</p>
+          <p>Full-Stack E-Commerce Platform &amp; Admin Suite.</p>
           <ul class="f">
-            <li>Streams live admin product, pricing, and inventory updates to the storefront via Server-Sent Events (<code>/api/live-sync/stream/</code>).</li>
-            <li>Order/item cancellation restores inventory stock; seeded Neon PostgreSQL with a clean 179-object catalogue fixture for Render production.</li>
-            <li>Supports debounced search autocomplete, color variants, coupons, 4-step order tracking, and printable invoices.</li>
+            <li>Built a Django storefront with live search, cart, coupons, checkout, reviews, and order tracking, with separate staff and customer sessions.</li>
+            <li>Engineered an admin portal for inventory, orders, and sales analytics; admin changes sync live to the storefront and cancelled orders restore stock.</li>
+            <li>Exposed a REST JSON API (<code>/api/</code>); deployed on Render with Neon PostgreSQL and shipped an installable PWA with service-worker caching and an offline fallback.</li>
           </ul>
           <ul class="chips"><li>Python</li><li>Django</li><li>JavaScript</li><li>Tailwind CSS</li><li>Alpine.js</li><li>PostgreSQL</li></ul>
           <div class="btns">
@@ -579,11 +575,11 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         </div>
         <div class="pb">
           <h3>CI/CD pipeline</h3>
-          <p>Two-stage GitHub Actions pipeline gating Docker image builds and Docker Hub publishing behind an automated Pytest suite.</p>
+          <p>CI/CD Pipeline with GitHub Actions &amp; Docker.</p>
           <ul class="f">
-            <li>24 of 24 Pytest tests execute on pull requests and pushes; only passing pushes to <code>main</code> trigger publishing to <code>mythreyan26/devops-cicd-service</code>.</li>
-            <li>Hardened <code>python:3.12-slim</code> container runs Flask + Gunicorn as non-root <code>appuser</code> with a <code>curl</code> Docker <code>HEALTHCHECK</code>.</li>
-            <li>Exposes <code>/health</code>, <code>/api/v1/info</code>, <code>/api/v1/calculate</code>, and a live monitoring dashboard using GitHub Actions secrets.</li>
+            <li>Automated build and release with a two-stage GitHub Actions pipeline: a Pytest suite (24/24 passing) gates the Docker image build and its publish to Docker Hub.</li>
+            <li>Built a Flask REST API with health and info endpoints and a dashboard for health monitoring and API testing.</li>
+            <li>Hardened deployment: secrets in GitHub Actions, non-root container user, and Docker health check.</li>
           </ul>
           <ul class="chips"><li>Python 3.12</li><li>Flask</li><li>Pytest</li><li>Gunicorn</li><li>Docker</li><li>GitHub Actions</li></ul>
           <div class="btns">
@@ -603,10 +599,9 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         </div>
         <div class="pb">
           <h3>KIN, an AI agent</h3>
-          <p>Autonomous Python ReAct agent across a FastAPI SSE cockpit, CLI runner, and Streamlit UI powered by Google Gemini APIs.</p>
+          <p>Autonomous AI Agent powered by Google Gemini API.</p>
           <ul class="f">
-            <li>Plans multi-step tasks, queries the web with DuckDuckGo (<code>ddgs</code>), executes Python scripts in an isolated subprocess, and manages files.</li>
-            <li>Enforces <code>workspace/</code> path-traversal sandboxing, a 10-second execution timeout, and a 15-iteration cap with dated audit logs.</li>
+            <li>Built an agent that plans tasks, searches the web, runs Python, and manages files, with safeguards: sandboxed execution, 10-second timeout, 15-step cap, and audit logging.</li>
           </ul>
           <ul class="chips"><li>Python</li><li>FastAPI</li><li>Google Gemini API</li><li>Streamlit</li></ul>
           <div class="btns">
@@ -623,11 +618,12 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
   <div class="wrap">
     <h2 class="rv">Technical <span>skills</span></h2>
     <div class="sk">
-      <div class="card rv"><div class="ic"><svg class="i"><use href="#srv"/></svg></div><h3>Backend</h3><ul class="chips"><li>Python</li><li>Django</li><li>Flask</li><li>FastAPI</li><li>REST APIs</li><li>Gunicorn</li></ul></div>
-      <div class="card rv"><div class="ic"><svg class="i"><use href="#code"/></svg></div><h3>Frontend</h3><ul class="chips"><li>JavaScript</li><li>React.js</li><li>Tailwind CSS</li><li>Alpine.js</li><li>HTML5</li><li>CSS3</li></ul></div>
-      <div class="card rv"><div class="ic"><svg class="i"><use href="#box"/></svg></div><h3>DevOps</h3><ul class="chips"><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>CI/CD</li><li>Linux CLI</li></ul></div>
-      <div class="card rv"><div class="ic"><svg class="i"><use href="#db"/></svg></div><h3>Databases</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>SQL</li></ul></div>
-      <div class="card rv"><div class="ic"><svg class="i"><use href="#tool"/></svg></div><h3>Tools &amp; AI</h3><ul class="chips"><li>Pytest</li><li>Postman</li><li>Figma</li><li>VS Code</li><li>Google Gemini API</li></ul></div>
+      <div class="card rv"><div class="ic"><svg class="i"><use href="#code"/></svg></div><h3>Languages</h3><ul class="chips"><li>Python</li><li>JavaScript</li><li>SQL</li><li>HTML5</li><li>CSS3</li></ul></div>
+      <div class="card rv"><div class="ic"><svg class="i"><use href="#srv"/></svg></div><h3>Backend</h3><ul class="chips"><li>Django</li><li>Flask</li><li>FastAPI</li><li>REST API Development</li></ul></div>
+      <div class="card rv"><div class="ic"><svg class="i"><use href="#grid"/></svg></div><h3>Frontend</h3><ul class="chips"><li>React.js</li><li>Tailwind CSS</li><li>Alpine.js</li><li>Responsive Web Design</li></ul></div>
+      <div class="card rv"><div class="ic"><svg class="i"><use href="#db"/></svg></div><h3>Database</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li></ul></div>
+      <div class="card rv"><div class="ic"><svg class="i"><use href="#box"/></svg></div><h3>DevOps &amp; Testing</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>CI/CD</li><li>Pytest</li></ul></div>
+      <div class="card rv"><div class="ic"><svg class="i"><use href="#tool"/></svg></div><h3>Tools &amp; Design</h3><ul class="chips"><li>VS Code</li><li>Postman</li><li>Linux CLI</li><li>Figma</li><li>Wireframing</li><li>Prototyping</li></ul></div>
     </div>
   </div>
 </section>
@@ -638,14 +634,15 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     <div class="two">
       <div class="card rv">
         <h3>Education</h3>
-        <p><b>B.E. Computer Science and Engineering, 2023–2027</b>P.S.V. College of Engineering and Technology &middot; CGPA 7.5</p>
-        <p><b>Higher Secondary Certificate, May 2023</b>Adarsh Matric Hr. Sec. School, Vaniyambadi &middot; 70.5%</p>
+        <p><b>B.E. Computer Science and Engineering, 2023–2027</b>P.S.V. College of Engineering and Technology &middot; CGPA: 7.5</p>
+        <p><b>Higher Secondary Certificate (HSC), 2023</b>Adarsh Matric Hr. Sec. School, Vaniyambadi &middot; Score: 70.5%</p>
       </div>
       <div class="card rv">
         <h3>Certifications</h3>
         <p><b>Oracle Cloud Infrastructure 2025 AI Foundations Associate</b>Oracle</p>
-        <p><b>Full Stack Developer Diploma</b>CSC Computer Education</p>
-        <p><b>Data Analytics Hackathon</b>Adroit Technologies (Naan Mudhalvan)</p>
+        <p><b>Full Stack Developer Diploma (HDFD)</b>CSC Computer Education</p>
+        <p><b>Data Analytics Hackathon</b>AdroIT Technologies (Naan Mudhalvan) &middot; Certificate of Participation</p>
+        <p><b>DevOps Internship</b>Elevate Labs &middot; Certificate of Completion (28 Sep – 20 Nov 2026)</p>
       </div>
     </div>
   </div>
@@ -653,6 +650,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 
 <section id="contact">
   <div class="wrap">
+    <div class="contact-status rv"><p class="chip"><span class="chip-dot" aria-hidden="true"></span><span>Open to entry-level roles and internships &middot; Remote friendly</span></p></div>
     <h2 class="rv">Get in <span>touch</span></h2>
     <p class="sub rv">Open to entry-level roles and internships in full-stack, Python, and software development.</p>
     <div class="contact">
@@ -680,7 +678,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
               <h3><svg class="i" aria-hidden="true"><use href="#doc"/></svg>Resume</h3>
               <p>Updated curriculum vitae</p>
             </div>
-            <a class="btn sm p js-resume" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#eye"/></svg>View Resume</a>
+            <a class="btn sm p js-resume" href="assets/Mythreyan_S_Resume.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#eye"/></svg>View Resume</a>
           </div>
         </div>
       </div>
@@ -707,7 +705,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
       <a href="#projects">Projects</a>
       <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a class="js-resume" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener">View Resume</a>
+      <a class="js-resume" href="assets/Mythreyan_S_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
     </nav>
     <span>&copy; 2026 Mythreyan S</span>
   </div>
@@ -730,7 +728,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
   <div class="dh">
     <h3 id="rt">Resume</h3>
     <div class="dh-actions">
-      <a class="btn sm" href="assets/MYTHREYAN_S_ResumeNew.pdf" target="_blank" rel="noopener">Open in new tab</a>
+      <a class="btn sm" href="assets/Mythreyan_S_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
       <button class="btn sm" type="button" id="rc" aria-label="Close resume">Close</button>
     </div>
   </div>
@@ -795,11 +793,11 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     });
   })();
 
-  // Portrait fallback check if broken before listener init
-  var photoEl = document.querySelector('.photo');
-  if (photoEl && photoEl.complete && photoEl.naturalWidth === 0) {
-    photoEl.hidden = true;
-    if (photoEl.previousElementSibling) photoEl.previousElementSibling.hidden = false;
+  // Portrait check: show .avatar-wrap if assets/me.jpg loads, remove cleanly if missing
+  var photoWrap = document.querySelector('.avatar-wrap'), photoEl = document.querySelector('.photo');
+  if (photoWrap && photoEl && photoEl.complete) {
+    if (photoEl.naturalWidth > 0) photoWrap.hidden = false;
+    else photoWrap.remove();
   }
 
   // Scroll-spy matched to visible section with sticky header offset (none active at top of hero)
@@ -1018,7 +1016,7 @@ else go();
         if (window.innerWidth >= 768 && rd.showModal) {
           e.preventDefault();
           lastResumeTrigger = btn;
-          if (!rf.getAttribute('src')) rf.setAttribute('src', 'assets/MYTHREYAN_S_ResumeNew.pdf#view=FitH&toolbar=0');
+          if (!rf.getAttribute('src')) rf.setAttribute('src', 'assets/Mythreyan_S_Resume.pdf#view=FitH&toolbar=0');
           setScrollLock(true);
           rd.showModal();
         }
