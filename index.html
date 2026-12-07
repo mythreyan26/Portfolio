@@ -40,7 +40,6 @@ try {
   "url": "https://mythreyan26.github.io/Portfolio/",
   "jobTitle": "Software Engineer",
   "email": "mailto:mythreyan.vnb@gmail.com",
-  "telephone": "+91 8524046750",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Vaniyambadi",
@@ -134,10 +133,10 @@ svg.i{width:1.12em;height:1.12em;fill:none;stroke:currentColor;stroke-width:1.85
 .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
 section{padding:clamp(3.25rem,7.5vw,5.5rem) 0;scroll-margin-top:68px}
 h1,h2,h3{font-family:var(--head);margin:0;letter-spacing:-.025em;line-height:1.08}
-h2{font-size:clamp(1.95rem,4.8vw,2.9rem);font-weight:600;text-align:center;margin-bottom:.55rem}
+h2{font-size:clamp(1.95rem,4.8vw,2.9rem);font-weight:600;text-align:center;margin-bottom:2rem}
 h1>span:not(.sw){color:var(--ink)}
 h2>span:not(.sw){color:var(--soft)}
-.sub{text-align:center;color:var(--mute);max-width:56ch;margin:0 auto 2.5rem;font-size:1.03rem}
+.sub{text-align:center;color:var(--mute);max-width:56ch;margin:-1.45rem auto 2.2rem;font-size:1.03rem}
 
 /* Top Header */
 .topbar{
@@ -241,15 +240,7 @@ h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;lette
   transition:border-color .18s,color .18s,transform .18s var(--ease);
 }
 .soc a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
-
-.scroll{
-  position:absolute;bottom:84px;left:50%;transform:translateX(-50%);z-index:1;
-  color:var(--soft);font-size:.82rem;display:grid;justify-items:center;gap:.35rem;
-}
-.scroll b{width:20px;height:32px;border:2px solid var(--line-strong);border-radius:9999px;position:relative}
-.scroll b:after{content:"";position:absolute;left:50%;top:5px;width:3px;height:6px;margin-left:-1.5px;border-radius:2px;background:var(--accent);animation:wheel 1.8s infinite}
-@keyframes wheel{50%{transform:translateY(8px);opacity:.3}}
-@media(max-height:660px){.scroll{display:none}}
+@media(max-width:480px){.hero{padding:1.25rem 0 6rem}.avatar-wrap,.avatar-fallback,.photo{width:84px;height:84px}.avatar-wrap{margin-bottom:.85rem}.avatar-fallback{font-size:1.55rem}.chip{margin-bottom:1.1rem}.hero .btns{gap:.45rem}.hero .btn{padding:.5rem .78rem;font-size:.85rem;gap:.38rem}.soc{margin-top:.95rem}}
 
 .in>*{animation:up .65s var(--ease) both}
 .in>*:nth-child(2){animation-delay:.06s}.in>*:nth-child(3){animation-delay:.12s}
@@ -273,15 +264,8 @@ h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;lette
 @media(max-width:480px){.about-stats{grid-template-columns:1fr}}
 .stat b{display:block;font:700 1.35rem var(--head);color:var(--accent)}
 .stat span{font-size:.86rem;color:var(--mute)}
-.side a{
-  display:flex;align-items:center;gap:.6rem;min-height:42px;
-  padding:.55rem .9rem;border-radius:9999px;text-decoration:none;
-  background:var(--surface-alt);margin-bottom:.5rem;font-weight:600;font-size:.94rem;
-  transition:background-color .16s,color .16s;
-}
-.side a:hover{background:var(--accent-soft);color:var(--accent)}
-.kv{margin-top:1rem;font-size:.94rem;color:var(--mute)}
-.kv b{display:block;color:var(--ink);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;margin-top:.7rem}
+.kv{display:grid;gap:.85rem;font-size:.94rem;color:var(--mute)}
+.kv b{display:block;color:var(--ink);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.15rem}
 
 /* Experience Timeline */
 .tl{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line);display:grid;gap:1.25rem}
@@ -294,10 +278,6 @@ h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;lette
 .top h3{font-size:1.22rem;color:var(--ink)}
 .meta{color:var(--mute);font-size:.9rem;text-align:right}
 @media(max-width:560px){.meta{text-align:left}}
-.pill{
-  display:inline-block;font-size:.76rem;font-weight:700;padding:.18rem .65rem;
-  border-radius:9999px;background:var(--accent-soft);color:var(--accent);margin-bottom:.35rem;
-}
 .org{font:600 1.02rem var(--head);color:var(--accent);margin:.2rem 0 .5rem}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0;padding:0;list-style:none}
 .chips li{
@@ -306,23 +286,12 @@ h1{font-size:clamp(2.75rem,8.5vw,4.75rem);font-weight:600;line-height:1.03;lette
 }
 
 /* Projects */
-.tabs{
-  display:flex;gap:.3rem;padding:.32rem;background:var(--card);border:1px solid var(--line);
-  border-radius:9999px;width:max-content;max-width:100%;overflow-x:auto;margin:0 auto 1.8rem;
-}
-.tabs button{
-  border:0;background:none;color:var(--mute);font:600 .92rem var(--body);
-  padding:.48rem 1rem;border-radius:9999px;cursor:pointer;white-space:nowrap;
-  transition:background-color .16s,color .16s;
-}
-.tabs button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.25rem}
 .pc{display:flex;flex-direction:column;padding:0;overflow:hidden}
-.pc[hidden]{display:none}
 .pc-media{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:var(--surface-alt)}
 .pc picture,.pc img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;transition:transform .45s var(--ease)}
 .pc:hover .pc-media img{transform:scale(1.03)}
-.pb{padding:1.35rem;display:flex;flex-direction:column;flex:1}
+.pb{padding:clamp(1.35rem,3vw,1.9rem);display:flex;flex-direction:column;flex:1}
 .pb h3{font-size:1.28rem;margin-bottom:.45rem}
 .pb p{margin:0 0 .55rem;color:var(--mute);font-size:.98rem}
 .pb ul.f{margin:.2rem 0 0;padding-left:1.15rem;color:var(--mute);font-size:.94rem}
@@ -342,7 +311,7 @@ dialog::backdrop{background:rgba(10,12,18,.68);backdrop-filter:blur(5px)}
 .dg img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
 
 /* Skills & Education */
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.15rem}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1.15rem}
 .sk .card{text-align:center}
 .sk .ic{
   width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
@@ -350,17 +319,17 @@ dialog::backdrop{background:rgba(10,12,18,.68);backdrop-filter:blur(5px)}
 }
 .sk h3{font-size:1.08rem;margin-bottom:.7rem}
 .sk .chips{justify-content:center;margin:0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
 @media(max-width:780px){.two{grid-template-columns:1fr}}
 .two h3{font-size:1.15rem;color:var(--accent);margin-bottom:.6rem}
 .two p{margin:.15rem 0 .95rem;color:var(--mute)}
+.two p:last-child{margin-bottom:0}
 .two p b{color:var(--ink);display:block}
 
 /* Contact */
 .contact{display:grid;grid-template-columns:1fr 1.65fr;gap:1.25rem}
 @media(max-width:820px){.contact{grid-template-columns:1fr}}
-.cinfo{display:grid;gap:.9rem;align-content:start}
-.cinfo .card{padding:1.15rem 1.3rem}
+.cinfo{display:grid;gap:1rem;align-content:start}
 .cinfo-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
 .cinfo .card h3{display:flex;align-items:center;gap:.55rem;font-size:1.02rem;margin-bottom:.25rem}
 .cinfo .card h3 svg{color:var(--accent)}
@@ -376,7 +345,7 @@ input,textarea{
   color:var(--ink);font:400 .98rem var(--body);
   transition:border-color .16s,background-color .16s;
 }
-input:focus,textarea:focus{border-color:var(--accent);background:var(--card);outline:none}
+input:focus,textarea:focus{border-color:var(--accent);background:var(--card)}
 input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:var(--err)}
 textarea{min-height:124px;resize:vertical}
 form .btn{width:100%;justify-content:center}
@@ -418,7 +387,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 }
 @media print{
   @page{margin:1.2cm}
-  .topbar,.dock,.scroll,#pf,.tabs,.btns,.pc-media,form,.soc,.skip{display:none!important}
+  .topbar,.dock,#pf,.btns,.pc-media,form,.soc,.skip{display:none!important}
   body{background:#fff!important;color:#000!important;padding-bottom:0!important;font-size:10.5pt}
   section{padding:10pt 0!important}
   .hero{min-height:auto!important;padding:0 0 10pt!important;text-align:left!important}
@@ -438,7 +407,6 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <symbol id="work" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></symbol>
 <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
 <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
-<symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
 <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
 <symbol id="gh" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 00-1-2.6c3.1-.3 6.4-1.5 6.4-7A5.4 5.4 0 0020 4.8 5 5 0 0019.9 1S18.7.7 16 2.5a13.4 13.4 0 00-7 0C6.3.7 5.1 1 5.1 1A5 5 0 005 4.8a5.4 5.4 0 00-1.4 3.7c0 5.4 3.3 6.7 6.4 7a3.4 3.4 0 00-1 2.6V22"/></symbol>
 <symbol id="in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 110 4 2 2 0 010-4z"/></symbol>
@@ -502,19 +470,16 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
       <a href="mailto:mythreyan.vnb@gmail.com" aria-label="Send email"><svg class="i"><use href="#mail"/></svg></a>
     </div>
   </div>
-  <div class="scroll" aria-hidden="true"><b></b>Scroll down</div>
 </section>
 
 <section id="about">
   <div class="wrap">
     <h2 class="rv">About <span>me</span></h2>
-    <p class="sub rv">Full-stack engineering paired with practical automation: build clearly, test thoroughly, ship reliably.</p>
     <div class="about rv">
       <div class="card">
         <h3>Professional summary</h3>
         <p>I’m a final-year B.E. Computer Science and Engineering student at P.S.V. College of Engineering and Technology (2023–2027, CGPA 7.5). I build full-stack web applications end to end—from relational schemas and REST APIs to responsive user interfaces—using Python, Django, FastAPI, React.js, and Tailwind CSS.</p>
         <p>Alongside full-stack development, I’m expanding into DevOps and CI/CD: containerizing Flask/Django services with Docker and Docker Compose, automating Pytest gates in GitHub Actions, and publishing to Docker Hub while completing a remote DevOps internship at Elevate Labs.</p>
-        <p>I’m seeking entry-level Software Engineer, Python Developer, or Full-Stack Developer roles and internships, and I’m comfortable working remotely.</p>
         <div class="about-stats">
           <div class="stat"><b>7.5 / 10</b><span>B.E. CSE CGPA</span></div>
           <div class="stat"><b>3</b><span>Internships completed / active</span></div>
@@ -522,13 +487,11 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         </div>
       </div>
       <div class="card side">
-        <h3>Connect with me</h3>
-        <a href="https://github.com/mythreyan26" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#gh"/></svg>GitHub</a>
-        <a href="https://linkedin.com/in/mythreyan26" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#in"/></svg>LinkedIn</a>
-        <a href="mailto:mythreyan.vnb@gmail.com"><svg class="i"><use href="#mail"/></svg>Email</a>
+        <h3>Profile details</h3>
         <div class="kv">
-          <b>Location</b>Vaniyambadi, Tamil Nadu &middot; Remote OK
-          <b>Languages</b>Tamil and English
+          <div><b>Location</b>Vaniyambadi, Tamil Nadu, India</div>
+          <div><b>Languages</b>Tamil and English</div>
+          <div><b>Availability</b>Open to entry-level roles and internships &middot; Remote friendly</div>
         </div>
       </div>
     </div>
@@ -538,22 +501,21 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <section id="experience">
   <div class="wrap">
     <h2 class="rv">Professional <span>experience</span></h2>
-    <p class="sub rv">Three internships across DevOps, UI/UX design, and web development.</p>
     <ol class="tl">
       <li class="card rv">
-        <div class="top"><div><span class="pill">Internship</span><h3>DevOps Intern</h3></div><div class="meta">From Sep 28, 2026 &middot; 45 days<br>Remote</div></div>
+        <div class="top"><h3>DevOps Intern</h3><div class="meta">From Sep 28, 2026 &middot; 45 days<br>Remote</div></div>
         <div class="org">Elevate Labs</div>
         <p>Implemented automated CI/CD pipelines with GitHub Actions, Docker, and Docker Compose to run automated tests and publish container images to Docker Hub.</p>
         <ul class="chips"><li>GitHub Actions</li><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>CI/CD</li></ul>
       </li>
       <li class="card rv">
-        <div class="top"><div><span class="pill">Internship</span><h3>UI/UX Design Intern</h3></div><div class="meta">Dec 2025 – Jan 2026<br>Remote</div></div>
+        <div class="top"><h3>UI/UX Design Intern</h3><div class="meta">Dec 2025 – Jan 2026<br>Remote</div></div>
         <div class="org">SkillSync</div>
         <p>Conducted user research and translated product requirements into structured wireframes and interactive web prototypes in Figma.</p>
         <ul class="chips"><li>Figma</li><li>Wireframing</li><li>Prototyping</li><li>User research</li></ul>
       </li>
       <li class="card rv">
-        <div class="top"><div><span class="pill">Internship</span><h3>Web Development Intern</h3></div><div class="meta">Mar 2024 &middot; One week<br>Chennai</div></div>
+        <div class="top"><h3>Web Development Intern</h3><div class="meta">Mar 2024 &middot; One week<br>Chennai</div></div>
         <div class="org">NSIC Technical Services Centre</div>
         <p>Developed responsive web pages using HTML, CSS, and JavaScript and collaborated to resolve front-end layout and technical issues.</p>
         <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
@@ -566,14 +528,8 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
   <div class="wrap">
     <h2 class="rv">Featured <span>projects</span></h2>
     <p class="sub rv">Production-oriented builds with public source code. ShopKart is live on Render.</p>
-    <div class="tabs rv" role="group" aria-label="Filter projects by category">
-      <button type="button" aria-pressed="true" data-f="all">All (3)</button>
-      <button type="button" aria-pressed="false" data-f="web">Full-stack</button>
-      <button type="button" aria-pressed="false" data-f="devops">DevOps</button>
-      <button type="button" aria-pressed="false" data-f="ai">AI</button>
-    </div>
     <div class="grid">
-      <article class="card pc rv" data-c="web">
+      <article class="card pc rv">
         <div class="pc-media">
           <picture>
             <source srcset="assets/screenshots/shopkart.webp" type="image/webp">
@@ -597,7 +553,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         </div>
       </article>
 
-      <article class="card pc rv" data-c="devops">
+      <article class="card pc rv">
         <div class="pc-media">
           <picture>
             <source srcset="assets/screenshots/cicd.webp" type="image/webp">
@@ -621,7 +577,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
         </div>
       </article>
 
-      <article class="card pc rv" data-c="ai">
+      <article class="card pc rv">
         <div class="pc-media">
           <picture>
             <source srcset="assets/screenshots/kin.webp" type="image/webp">
@@ -649,7 +605,6 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <section id="skills">
   <div class="wrap">
     <h2 class="rv">Technical <span>skills</span></h2>
-    <p class="sub rv">Core languages, frameworks, containers, and databases used across my projects.</p>
     <div class="sk">
       <div class="card rv"><div class="ic"><svg class="i"><use href="#srv"/></svg></div><h3>Backend</h3><ul class="chips"><li>Python</li><li>Java</li><li>Django</li><li>Flask</li><li>FastAPI</li><li>REST APIs</li><li>Gunicorn</li></ul></div>
       <div class="card rv"><div class="ic"><svg class="i"><use href="#code"/></svg></div><h3>Frontend</h3><ul class="chips"><li>JavaScript</li><li>React.js</li><li>Tailwind CSS</li><li>Alpine.js</li><li>HTML5</li><li>CSS3</li></ul></div>
@@ -657,7 +612,13 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
       <div class="card rv"><div class="ic"><svg class="i"><use href="#db"/></svg></div><h3>Databases</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>SQL</li></ul></div>
       <div class="card rv"><div class="ic"><svg class="i"><use href="#tool"/></svg></div><h3>Tools &amp; AI</h3><ul class="chips"><li>Pytest</li><li>Postman</li><li>Figma</li><li>VS Code</li><li>Google Gemini API</li></ul></div>
     </div>
-    <div class="two" style="margin-top:2.4rem">
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2 class="rv">Education &amp; <span>certifications</span></h2>
+    <div class="two">
       <div class="card rv">
         <h3>Education</h3>
         <p><b>B.E. Computer Science and Engineering, 2023–2027</b>P.S.V. College of Engineering and Technology &middot; CGPA 7.5</p>
@@ -687,10 +648,6 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
             </div>
             <button type="button" class="btn sm" id="copy-email">Copy</button>
           </div>
-        </div>
-        <div class="card">
-          <h3><svg class="i"><use href="#phone"/></svg>Phone</h3>
-          <p><a href="tel:+918524046750">+91 85240 46750</a></p>
         </div>
         <div class="card">
           <h3><svg class="i"><use href="#in"/></svg>Profiles</h3>
@@ -837,36 +794,6 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
     rvs.forEach(function (x) { x.classList.add('on'); });
   }
 
-  // Optional deferred GSAP + ScrollTrigger enhancement (parallax + smooth motion without blocking TBT)
-  function initGsapEnhancements() {
-    if (rm || window.__gsapLoaded) return;
-    window.__gsapLoaded = true;
-    var s1 = document.createElement('script');
-    s1.src = 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js';
-    s1.onload = function () {
-      var s2 = document.createElement('script');
-      s2.src = 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js';
-      s2.onload = function () {
-        if (!window.gsap || !window.ScrollTrigger) return;
-        window.gsap.registerPlugin(window.ScrollTrigger);
-        var scrollHint = document.querySelector('.scroll');
-        if (scrollHint) {
-          window.gsap.to(scrollHint, {
-            y: -16, opacity: 0, ease: 'none',
-            scrollTrigger: { trigger: '.hero', start: 'top top', end: '35% top', scrub: true }
-          });
-        }
-      };
-      document.head.appendChild(s2);
-    };
-    document.head.appendChild(s1);
-  }
-
-  window.addEventListener('scroll', initGsapEnhancements, { once: true, passive: true });
-  window.addEventListener('load', function () {
-    window.setTimeout(initGsapEnhancements, 2200);
-  });
-
 (function(){
 /* Hero particle ring: WebGL2 GPU simulation (two float textures swapped each frame).
    Behaviour and constants follow the reference hero (poisson-disk points, ring that follows the pointer,
@@ -991,16 +918,6 @@ size();
 if(rm){run=false;for(var i=0;i<90;i++){step(1/60);if(i%2==0)pick();draw()}}
 else go();
 })();
-
-  // Project Filter Tabs
-  var tabs = $('.tabs button');
-  tabs.forEach(function (b) {
-    b.addEventListener('click', function () {
-      tabs.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-      $('.pc').forEach(function (c) { c.hidden = b.dataset.f !== 'all' && c.dataset.c !== b.dataset.f; });
-      if (window.ScrollTrigger) window.ScrollTrigger.refresh();
-    });
-  });
 
   // Project Gallery Modal (verified existing screenshots only -> zero 404 console spam)
   var dl = document.getElementById('md'), mg = document.getElementById('mg');
