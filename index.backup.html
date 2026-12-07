@@ -280,7 +280,43 @@ h1{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:600;line-height:1.05;letter-sp
 }
 
 /* Projects */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px;align-items:stretch}
+.feat{margin-bottom:20px;padding:0;overflow:hidden}
+.feat-in{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(20px,3vw,32px);padding:clamp(1.35rem,3vw,2rem);align-items:center}
+@media(max-width:767px){.feat-in{grid-template-columns:1fr}}
+.feat-media{display:flex;flex-direction:column;gap:12px;min-width:0}
+.bframe{border-radius:36px;border:1px solid var(--line);background:var(--surface-alt);overflow:hidden;box-shadow:var(--shadow-sm)}
+.bbar{display:flex;align-items:center;gap:10px;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+.bdots{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.bdots i{width:9px;height:9px;border-radius:50%;background:var(--line-strong);display:block}
+.burl{font-size:.78rem;font-weight:600;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot-trigger{display:block;width:100%;padding:0;border:0;background:var(--surface-alt);cursor:zoom-in;text-align:left}
+.shot-trigger:focus-visible{outline-offset:-3px;border-radius:0 0 36px 36px}
+.shot-stage{position:relative;aspect-ratio:1024/640;overflow:hidden;background:var(--surface-alt)}
+.shot-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;display:block;opacity:0;pointer-events:none;transition:opacity .28s var(--ease)}
+.shot-img.is-active{opacity:1;pointer-events:auto}
+.gallery-tabs{display:flex;gap:8px;overflow-x:auto;max-width:100%;padding:2px 2px 4px;scrollbar-width:thin}
+.gallery-tabs button{
+  flex:1 0 auto;min-height:38px;padding:6px 14px;border-radius:9999px;
+  border:1px solid var(--line);background:var(--card);color:var(--mute);
+  font:600 .86rem var(--body);cursor:pointer;white-space:nowrap;
+  transition:background-color .16s,border-color .16s,color .16s;
+}
+.gallery-tabs button:hover{border-color:var(--accent);color:var(--ink)}
+.gallery-tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.feat-body{display:flex;flex-direction:column;min-width:0}
+.feat-body h3{font-size:clamp(1.45rem,2.6vw,1.85rem);margin-bottom:.35rem}
+.feat-sub{margin:0 0 .85rem;color:var(--accent);font-weight:600;font-size:.98rem}
+.feat-highlights{display:flex;flex-wrap:wrap;gap:8px 16px;margin:1rem 0 0;padding:0;list-style:none}
+.feat-highlights li{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;font-weight:600;color:var(--ink)}
+.feat-highlights svg{color:var(--accent)}
+.feat-body ul.f,.pb ul.f{margin:.2rem 0 0;padding-left:1.15rem;color:var(--mute);font-size:.94rem}
+.feat-body ul.f li,.pb ul.f li{margin:.3rem 0}
+.feat-body .btns{justify-content:flex-start;margin-top:1.1rem}
+.render-note{margin:.65rem 0 0;font-size:.82rem;color:var(--soft)}
+@media(max-width:767px){.feat-body .btns,.pb .btns{flex-direction:column;width:100%}.feat-body .btns .btn,.pb .btns .btn{width:100%}}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+@media(max-width:767px){.grid{grid-template-columns:1fr}}
 .pc{display:flex;flex-direction:column;padding:0;overflow:hidden;height:100%}
 .pc-media{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:var(--surface-alt)}
 .pc picture,.pc img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;transition:transform .45s var(--ease)}
@@ -288,10 +324,16 @@ h1{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:600;line-height:1.05;letter-sp
 .pb{padding:clamp(1.35rem,3vw,1.9rem);display:flex;flex-direction:column;flex:1}
 .pb h3{font-size:1.28rem;margin-bottom:.45rem}
 .pb p{margin:0 0 .55rem;color:var(--mute);font-size:.98rem}
-.pb ul.f{margin:.2rem 0 0;padding-left:1.15rem;color:var(--mute);font-size:.94rem}
-.pb ul.f li{margin:.28rem 0}
-.pb .btns{justify-content:flex-start;margin-top:auto;padding-top:1.1rem}
+.pb .chips{margin-top:auto;padding-top:1rem}
+.pb .btns{justify-content:flex-start;margin-top:1.05rem}
 .pb .btn{padding:.48rem .95rem;min-height:40px;font-size:.9rem}
+@media(min-width:768px){@supports(grid-template-rows:subgrid){
+  .grid{row-gap:0;grid-template-rows:auto auto auto 1fr auto auto}
+  .pc{display:grid;grid-row:1 / -1;grid-template-rows:subgrid}
+  .pb{display:grid;grid-row:2 / -1;grid-template-rows:subgrid}
+  .pb .chips{margin-top:0;align-self:start}
+  .pb .btns{align-self:start}
+}}
 
 /* Media Modal */
 dialog{
@@ -310,6 +352,13 @@ dialog.resume-modal{
 }
 dialog.resume-modal[open]{display:flex}
 .resume-frame{width:100%;flex:1;border:0;background:var(--surface-alt);display:block}
+dialog.lightbox{
+  width:min(1060px,95vw);max-height:92svh;border-radius:24px;overflow:hidden;
+  display:none;flex-direction:column;
+}
+dialog.lightbox[open]{display:flex}
+.lb-body{padding:1rem 1.25rem 1.25rem;background:var(--surface-alt);overflow:auto;display:grid;place-items:center}
+.lb-body img{width:100%;height:auto;max-height:76svh;object-fit:contain;border-radius:14px;border:1px solid var(--line);display:block}
 
 /* Skills & Education */
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px;align-items:stretch}
@@ -392,7 +441,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 }
 @media print{
   @page{margin:1.2cm}
-  .topbar,.dock,#pf,.btns,.pc-media,form,.soc,.skip{display:none!important}
+  .topbar,.dock,#pf,.btns,.pc-media,.feat-media,form,.soc,.skip{display:none!important}
   body{background:#fff!important;color:#000!important;padding-bottom:0!important;font-size:10.5pt}
   section{padding:10pt 0!important}
   .hero{min-height:auto!important;padding:0 0 10pt!important;text-align:left!important}
@@ -426,6 +475,8 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <symbol id="tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 005 5L21 12.6 12.6 21 3 11.4 11.4 3zM6 15l3 3"/></symbol>
 <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
 <symbol id="moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 009 9 9 9 0 11-9-9z"/></symbol>
+<symbol id="chev-l" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+<symbol id="chev-r" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
 </defs></svg>
 
 <header class="topbar">
@@ -534,31 +585,52 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
   <div class="wrap">
     <h2 class="rv">Featured <span>projects</span></h2>
     <p class="sub rv">Production-oriented builds with public source code. ShopKart is live on Render.</p>
-    <div class="grid">
-      <article class="card pc rv">
-        <div class="pc-media">
-          <picture>
-            <source srcset="assets/screenshots/shopkart.webp" type="image/webp">
-            <img src="assets/screenshots/shopkart.png" alt="Live ShopKart storefront displaying categories, trending products, and Live Sync indicator" width="800" height="500" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <div class="pb">
-          <h3>ShopKart</h3>
-          <p>Full-Stack E-Commerce Platform &amp; Admin Suite.</p>
-          <ul class="f">
-            <li>Built a Django storefront with live search, cart, coupons, checkout, reviews, and order tracking, with separate staff and customer sessions.</li>
-            <li>Engineered an admin portal for inventory, orders, and sales analytics; admin changes sync live to the storefront and cancelled orders restore stock.</li>
-            <li>Exposed a REST JSON API (<code>/api/</code>); deployed on Render with Neon PostgreSQL and shipped an installable PWA with service-worker caching and an offline fallback.</li>
-          </ul>
-          <ul class="chips"><li>Python</li><li>Django</li><li>JavaScript</li><li>Tailwind CSS</li><li>Alpine.js</li><li>PostgreSQL</li></ul>
-          <div class="btns">
-            <a class="btn p" href="https://shopkart-t2mv.onrender.com/" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#ext"/></svg>Live demo</a>
-            <a class="btn" href="https://github.com/mythreyan26/ShopKart" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#gh"/></svg>Code</a>
-            <button class="btn mb" type="button" data-t="ShopKart" data-m="assets/screenshots/shopkart.webp|ShopKart storefront view,assets/screenshots/shopkart-product.webp|ShopKart product detail view"><svg class="i"><use href="#grid"/></svg>Gallery</button>
+    <article class="card feat rv">
+      <div class="feat-in">
+        <div class="feat-media">
+          <div class="bframe">
+            <div class="bbar">
+              <div class="bdots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span class="burl" id="sk-burl">shopkart-t2mv.onrender.com</span>
+            </div>
+            <button type="button" class="shot-trigger" id="sk-zoom" aria-label="Open larger ShopKart Storefront screenshot">
+              <div class="shot-stage" id="sk-stage">
+                <img class="shot-img is-active" src="assets/screenshots/shopkart-storefront.webp" alt="ShopKart storefront home page with banner, categories, Trending Now products, Live Sync badge, and Ask ShopKart AI assistant" width="1024" height="640" fetchpriority="high" decoding="async" data-label="Storefront" data-url="shopkart-t2mv.onrender.com">
+                <img class="shot-img" src="assets/screenshots/shopkart-product.webp" alt="ShopKart iPhone 17 product page with image gallery, pricing, delivery details, Add to Cart, Live Sync badge, and Ask ShopKart AI assistant" width="1024" height="640" loading="lazy" decoding="async" data-label="Product page" data-url="shopkart-t2mv.onrender.com/collections/apple/iphone-17">
+                <img class="shot-img" src="assets/screenshots/shopkart-admin.webp" alt="ShopKart admin dashboard with sidebar navigation modules, stat cards, Revenue Analytics bar chart, and Top Categories chart" width="1024" height="640" loading="lazy" decoding="async" data-label="Admin dashboard" data-url="shopkart-t2mv.onrender.com/admin/">
+              </div>
+            </button>
+          </div>
+          <div class="gallery-tabs" role="tablist" aria-label="ShopKart screenshots">
+            <button type="button" role="tab" id="sk-tab-0" aria-selected="true" aria-controls="sk-stage" data-idx="0" tabindex="0">Storefront</button>
+            <button type="button" role="tab" id="sk-tab-1" aria-selected="false" aria-controls="sk-stage" data-idx="1" tabindex="-1">Product page</button>
+            <button type="button" role="tab" id="sk-tab-2" aria-selected="false" aria-controls="sk-stage" data-idx="2" tabindex="-1">Admin dashboard</button>
           </div>
         </div>
-      </article>
+        <div class="feat-body">
+          <h3>ShopKart</h3>
+          <p class="feat-sub">Full-Stack E-Commerce Platform &amp; Admin Suite</p>
+          <ul class="f">
+            <li>Built a Django storefront with live search, cart, coupons, checkout, reviews, and order tracking, separate staff and customer sessions, a Live Sync indicator, and the Ask ShopKart AI (Gemini) assistant.</li>
+            <li>Engineered an admin portal for inventory, orders, and sales analytics; admin changes sync live to the storefront and cancelled orders restore stock.</li>
+            <li>Exposed a REST JSON API under <code>/api/</code>; deployed on Render with Neon PostgreSQL and shipped an installable PWA with an offline fallback.</li>
+          </ul>
+          <ul class="feat-highlights" aria-label="ShopKart key modules">
+            <li><svg class="i" aria-hidden="true"><use href="#grid"/></svg>Storefront</li>
+            <li><svg class="i" aria-hidden="true"><use href="#srv"/></svg>Admin portal</li>
+            <li><svg class="i" aria-hidden="true"><use href="#code"/></svg>REST API + PWA</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>Django</li><li>JavaScript</li><li>Tailwind CSS</li><li>Alpine.js</li><li>PostgreSQL (Neon)</li><li>Render</li></ul>
+          <div class="btns">
+            <a class="btn p" href="https://shopkart-t2mv.onrender.com/" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#ext"/></svg>Live demo</a>
+            <a class="btn" href="https://github.com/mythreyan26/ShopKart" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#gh"/></svg>Code</a>
+          </div>
+          <p class="render-note">Hosted on a free Render plan, so the first load may take about a minute.</p>
+        </div>
+      </div>
+    </article>
 
+    <div class="grid">
       <article class="card pc rv">
         <div class="pc-media">
           <picture>
@@ -714,6 +786,20 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <dialog id="md" aria-labelledby="mt">
   <div class="dh"><h3 id="mt">Project gallery</h3><button class="btn sm" type="button" id="mc" aria-label="Close gallery">Close</button></div>
   <div class="dg" id="mg"></div>
+</dialog>
+
+<dialog id="lb" class="lightbox" aria-labelledby="lbt">
+  <div class="dh">
+    <h3 id="lbt">ShopKart — Storefront (1 / 3)</h3>
+    <div class="dh-actions">
+      <button class="btn sm" type="button" id="lbp" aria-label="Previous screenshot"><svg class="i" aria-hidden="true"><use href="#chev-l"/></svg></button>
+      <button class="btn sm" type="button" id="lbn" aria-label="Next screenshot"><svg class="i" aria-hidden="true"><use href="#chev-r"/></svg></button>
+      <button class="btn sm" type="button" id="lbc" aria-label="Close lightbox">Close</button>
+    </div>
+  </div>
+  <div class="lb-body">
+    <img id="lbi" src="assets/screenshots/shopkart-storefront.webp" alt="ShopKart storefront home page" width="1024" height="640" decoding="async">
+  </div>
 </dialog>
 
 <dialog id="rd" class="resume-modal" aria-labelledby="rt">
@@ -970,7 +1056,67 @@ if(rm){run=false;for(var i=0;i<90;i++){step(1/60);if(i%2==0)pick();draw()}}
 else go();
 })();
 
-  // Project Gallery Modal (verified existing screenshots only -> zero 404 console spam)
+  // ShopKart Featured Gallery Tabs & Lightbox
+  var skTabs = $('.gallery-tabs button[role="tab"]');
+  var skImgs = $('#sk-stage .shot-img');
+  var skZoom = document.getElementById('sk-zoom');
+  var skBurl = document.getElementById('sk-burl');
+  var lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbt = document.getElementById('lbt');
+  var lbp = document.getElementById('lbp'), lbn = document.getElementById('lbn'), lbc = document.getElementById('lbc');
+  var skIdx = 0;
+
+  function setSkSlide(idx, moveTabFocus) {
+    if (!skImgs.length) return;
+    skIdx = (idx + skImgs.length) % skImgs.length;
+    skImgs.forEach(function (img, i) { img.classList.toggle('is-active', i === skIdx); });
+    skTabs.forEach(function (t, i) {
+      var active = i === skIdx;
+      t.setAttribute('aria-selected', String(active));
+      t.setAttribute('tabindex', active ? '0' : '-1');
+      if (active && moveTabFocus) t.focus();
+    });
+    var cur = skImgs[skIdx];
+    var label = cur.dataset.label || '';
+    if (skBurl && cur.dataset.url) skBurl.textContent = cur.dataset.url;
+    if (skZoom) skZoom.setAttribute('aria-label', 'Open larger ShopKart ' + label + ' screenshot');
+    if (lbi && cur) { lbi.src = cur.getAttribute('src'); lbi.alt = cur.getAttribute('alt'); }
+    if (lbt) lbt.textContent = 'ShopKart — ' + label + ' (' + (skIdx + 1) + ' / ' + skImgs.length + ')';
+  }
+
+  skTabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { setSkSlide(i, false); });
+    tab.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); setSkSlide(i + 1, true); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); setSkSlide(i - 1, true); }
+      else if (e.key === 'Home') { e.preventDefault(); setSkSlide(0, true); }
+      else if (e.key === 'End') { e.preventDefault(); setSkSlide(skImgs.length - 1, true); }
+      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setSkSlide(i, false); }
+    });
+  });
+
+  if (skZoom && lb) {
+    skZoom.addEventListener('click', function () {
+      setSkSlide(skIdx, false);
+      document.documentElement.style.overflow = 'hidden';
+      document.body.style.overflow = 'hidden';
+      if (lb.showModal) lb.showModal();
+    });
+    if (lbp) lbp.addEventListener('click', function () { setSkSlide(skIdx - 1, false); });
+    if (lbn) lbn.addEventListener('click', function () { setSkSlide(skIdx + 1, false); });
+    if (lbc) lbc.addEventListener('click', function () { lb.close(); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+    lb.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); setSkSlide(skIdx - 1, false); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); setSkSlide(skIdx + 1, false); }
+    });
+    lb.addEventListener('close', function () {
+      document.documentElement.style.overflow = '';
+      document.body.style.overflow = '';
+      if (skZoom && skZoom.focus) skZoom.focus();
+    });
+  }
+
+  // Project Gallery Modal for CI/CD and KIN
   var dl = document.getElementById('md'), mg = document.getElementById('mg');
   $('.mb').forEach(function (b) {
     var items = b.dataset.m.split(',').map(function (entry) {
