@@ -204,12 +204,6 @@ h2>span:not(.sw){color:var(--soft)}
 .sw>i{display:inline-block;font-style:normal;transform:translateY(108%);transition:transform .85s var(--ease);transition-delay:calc(var(--i)*50ms)}
 .go .sw>i,.on .sw>i{transform:none}
 
-.avatar-wrap{margin:0 auto 24px;width:120px;height:120px;position:relative}
-.photo{
-  width:120px;height:120px;border-radius:50%;
-  object-fit:cover;border:3px solid var(--accent);display:block;
-  box-shadow:var(--shadow-sm);
-}
 h1{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:600;line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
 .role{
   font:500 clamp(1.0625rem,2.2vw,1.375rem) var(--head);color:var(--mute);
@@ -227,9 +221,9 @@ h1{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:600;line-height:1.05;letter-sp
   transition:border-color .18s,color .18s,transform .18s var(--ease);
 }
 .soc a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
-@media(max-width:767px){.hero{padding:24px 0 96px}.avatar-wrap,.photo{width:96px;height:96px}.avatar-wrap{margin-bottom:16px}.tag2{margin-bottom:16px}.soc{margin-top:16px}}
+@media(max-width:767px){.hero{padding:24px 0 96px}.tag2{margin-bottom:16px}.soc{margin-top:16px}}
 @media(max-width:480px){.hero .btns{flex-direction:column;gap:12px;max-width:320px;margin:0 auto}.hero .btns .btn{width:100%;min-width:0}}
-@media(max-height:500px){.hero{padding:16px 0}.avatar-wrap,.photo{width:72px;height:72px}.avatar-wrap{margin-bottom:8px}h1{font-size:clamp(2rem,4.5vw,2.75rem)}.role{margin:8px auto 4px}.tag2{margin-bottom:16px}.hero .btns .btn{min-height:42px;padding:8px 20px}.soc{margin-top:12px}}
+@media(max-height:500px){.hero{padding:16px 0}h1{font-size:clamp(2rem,4.5vw,2.75rem)}.role{margin:8px auto 4px}.tag2{margin-bottom:16px}.hero .btns .btn{min-height:42px;padding:8px 20px}.soc{margin-top:12px}}
 
 .in>*{animation:up .65s var(--ease) both}
 .in>*:nth-child(2){animation-delay:.06s}.in>*:nth-child(3){animation-delay:.12s}
@@ -534,9 +528,6 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
 <section class="hero" id="home">
   <canvas id="pf" aria-hidden="true"></canvas>
   <div class="wrap in">
-    <div class="avatar-wrap" hidden>
-      <img class="photo" src="assets/me.jpg" alt="Portrait of Mythreyan S" width="120" height="120" decoding="async" onload="this.parentNode.hidden=false" onerror="this.parentNode.remove()">
-    </div>
     <h1><span>Mythreyan S</span></h1>
     <p class="role"><span>Software Engineer</span><i>|</i><span>Full Stack Development</span><i>|</i><span>DevOps</span></p>
     <p class="tag2">Python &middot; Django &middot; React &middot; Docker &middot; GitHub Actions</p>
@@ -957,13 +948,6 @@ footer{text-align:center;color:var(--mute);padding:2rem 1rem;border-top:1px soli
       }, 100);
     });
   })();
-
-  // Portrait check: show .avatar-wrap if assets/me.jpg loads, remove cleanly if missing
-  var photoWrap = document.querySelector('.avatar-wrap'), photoEl = document.querySelector('.photo');
-  if (photoWrap && photoEl && photoEl.complete) {
-    if (photoEl.naturalWidth > 0) photoWrap.hidden = false;
-    else photoWrap.remove();
-  }
 
   // Scroll-spy matched to visible section with sticky header offset (none active at top of hero)
   var dockLinks = $('.dock a');
